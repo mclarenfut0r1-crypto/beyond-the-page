@@ -62,6 +62,8 @@ export type InvokeParams = {
   tool_choice?: ToolChoice;
   maxTokens?: number;
   max_tokens?: number;
+  max_completion_tokens?: number;
+  tutorRequest?: boolean;
   outputSchema?: OutputSchema;
   output_schema?: OutputSchema;
   responseFormat?: ResponseFormat;
@@ -357,6 +359,8 @@ export async function invokeLLM(params: InvokeParams): Promise<InvokeResult> {
     reasoning,
     maxTokens,
     max_tokens,
+    max_completion_tokens,
+    tutorRequest,
   } = params;
 
   const payload: Record<string, unknown> = {
@@ -383,6 +387,7 @@ export async function invokeLLM(params: InvokeParams): Promise<InvokeResult> {
   if (typeof resolvedMaxTokens === "number") {
     payload.max_tokens = resolvedMaxTokens;
   }
+  if (typeof max_completion_tokens === 'number') payload.max_completion_tokens = max_completion_tokens;
 
   if (thinking) {
     payload.thinking = thinking;
@@ -402,8 +407,9 @@ export async function invokeLLM(params: InvokeParams): Promise<InvokeResult> {
     payload.response_format = normalizedResponseFormat;
   }
 
-  const response = await fetchWithBackoff(resolveApiUrl(), {
+  const response = await (tutorRequest ? fetch : fetchWithBackoff)(resolveApiUrl(), {
     method: "POST",
+    ...(tutorRequest ? { signal: AbortSignal.timeout(38_000) } : {}),
     headers: {
       "content-type": "application/json",
       authorization: `Bearer ${ENV.forgeApiKey}`,

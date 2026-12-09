@@ -1,14 +1,9 @@
 # 书页之外｜A Man of the People
 
-React / Express / tRPC / Drizzle starter, adapted from the Sandbox web-db-user template.
+为 Cambridge IGCSE World Literature（0408）Paper 3 写的中文精读指南。原作和考题用英文。书为 2027、2028 和 2029 年的指定阅读。本站为独立学习工具。
 
-- `pnpm dev`: development server; honors `PORT` (default 3000).
-- `pnpm build` / `pnpm start`: build and serve `dist/index.js` and `dist/public/`.
-- `pnpm db:migrate`: apply checked-in migrations. `pnpm db:push`: generate and apply new schema changes.
-- `pnpm check` / `pnpm test`: types and application tests.
+想练选段题，先到「章节精读」点击蓝色高亮。比较两种读法，再用「前后文连接」找作者如何安排信息。然后在「考场练习」打开 Section A 隐藏答案作答，最后按 AO1–AO4 看自己有没有写出作者手法怎样影响读者。Section B 可结合「主题地图」练习全书论证。校内考试请以老师的通知为准。
 
-Start with the Webdev skill's default-template guide. Platform login, storage, payments and service contracts live in its shared references; read the relevant capability before extending its helper.
+首章收录少量注明位置的原作短引。其余选段为原创教学改写，用来练习分析人物、场景安排和叙述视角；从改写中找出的词不当作原文。可在「我的笔记」粘贴有权使用的原文，按每两三句为一组做批注。个人选段、笔记、草稿和浏览进度默认用当前浏览器的本地存储，不跨设备同步。用「打印 / PDF」保存副本。只有向导师发送消息时，才会将当前选段及此次聊天交给 AI；关闭对话后不保留其记录。
 
-`server/_core/publicConfig.ts` exposes only named public runtime values. Private keys stay server-side. The platform serves managed `/manus-storage/` assets; the application does not register a second proxy.
-
-Platform configuration is readable and editable through `webdev.config`. Default settings are initial values, not enforced constraints. The agent may modify the files, commands and configuration or follow the flexible guide for another stack.
+开发：`pnpm dev`；静态类型检查：`pnpm check`；测试：`pnpm test`；构建：`pnpm build`。`/api/tutor` 使用服务端网站凭证接入 Manus 文本模型，开发或发布均不将密钥暴露给浏览器。来源见 `SOURCES.md`。
