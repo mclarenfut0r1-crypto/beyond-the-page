@@ -3,9 +3,7 @@ import { useLocation, Link } from "wouter";
 import {
   ArrowRight,
   ArrowUpRight,
-  BookMarked,
   BookOpen,
-  ChevronDown,
   ChevronRight,
   CircleHelp,
   GraduationCap,
@@ -44,7 +42,7 @@ import {
   specimen2028,
   specimenMark,
 } from "../study/exam";
-import { Reader } from "../study/Reader";
+import { Reader, focusReader } from "../study/Reader";
 import { Workspace, NoteEditor } from "../study/Workspace";
 import { Practice } from "../study/Practice";
 import { Tutor } from "../study/Tutor";
@@ -82,11 +80,11 @@ function scrollToReader() {
 export default function Home() {
   const [location, navigate] = useLocation();
   const path = location.replace(/\/$/, "") || "/";
-  const [chapter, setChapter] = useState(1);
-  const [entry, setEntry] = useState(0);
-  const [currentBlock, setCurrentBlock] = useState(0);
+  const [chapter, setChapter] = useState<number | null>(null);
+  const [readerVisit, setReaderVisit] = useState(0);
+  const [entry, setEntry] = useState<number | null>(null);
+  const [currentBlock, setCurrentBlock] = useState<number | null>(null);
   const [filter, setFilter] = useState<Theme | null>(null);
-  const [indexOpen, setIndexOpen] = useState(false);
   const [syllabus, setSyllabus] = useState(false);
   const [tutor, setTutor] = useState<Discussion | null>(null);
   const [noteEditor, setNoteEditor] = useState<{
@@ -103,17 +101,19 @@ export default function Home() {
     []
   );
   const [selected, setSelected] = useState("");
-  const [visited, setVisited] = useLocal<number[]>("visited", [1]);
   const scene = scenes.find(s => s.chapter === chapter) ?? scenes[0];
   const chapterKey = `chapter:${scene.chapter}`;
-  function openChapter(n: number, forTheme: Theme | null = null, block = 0) {
+  function openChapter(
+    n: number,
+    forTheme: Theme | null = null,
+    block: number | null = null
+  ) {
     if (!scenes.some(s => s.chapter === n)) return;
+    setReaderVisit(v => v + 1);
     setChapter(n);
     setEntry(block);
     setCurrentBlock(block);
     setFilter(forTheme);
-    setIndexOpen(false);
-    setVisited(v => (v.includes(n) ? v : [...v, n]));
     if (path !== "/") navigate("/");
     scrollToReader();
   }
@@ -204,8 +204,42 @@ export default function Home() {
     setPassages(list => list.filter(x => x.id !== p.id));
     if (selected === p.id) setSelected("");
   }
+  function openOverview() {
+    setChapter(null);
+    setEntry(null);
+    setCurrentBlock(null);
+    setFilter(null);
+  }
+  function startReading() {
+    openOverview();
+    focusReader("reader-rack-title");
+    scrollToReader();
+  }
   function openTutor() {
-    setTutor(chapterDiscussion(scene, currentBlock));
+    if (chapter != null && currentBlock != null) {
+      setTutor(chapterDiscussion(scene, currentBlock));
+      return;
+    }
+    setTutor({
+      title:
+        chapter == null
+          ? "A Man of the People · Reading discussion"
+          : `${chapterName(chapter)} · ${scene.title}`,
+      kind: "study-paraphrase",
+      passage:
+        chapter == null
+          ? "Choose a chapter and a precise detail to build a supported interpretation of Achebe’s political satire."
+          : scene.description,
+      evidence: "",
+      context:
+        chapter == null
+          ? "Discuss the novel without inventing quotations or page numbers. Ask the reader which chapter or detail they want to explore."
+          : `Before: ${scene.before}\nAfter: ${scene.after}`,
+      prompt:
+        chapter == null
+          ? "Which chapter or moment would you like to explore?"
+          : scene.question,
+    });
   }
   return (
     <div className="site">
@@ -264,7 +298,7 @@ export default function Home() {
         {path === "/" && (
           <>
             <StudyHero
-              onStartReading={scrollToReader}
+              onStartReading={startReading}
               onChooseChapter={openChapter}
             />
             <section
@@ -291,72 +325,20 @@ export default function Home() {
               </button>
             </section>
             <section
-              className="study-grid"
+              className="sequential-reader-section"
               aria-label="Close reading by chapter"
             >
-              <aside
-                className={`chapter-index ${indexOpen ? "expanded" : ""}`}
-                aria-label="Chapters"
-              >
-                <div className="index-head">
-                  <div className="eyebrow">
-                    <span className="index-stripe" /> READING INDEX
-                  </div>
-                  <div className="index-title">
-                    <h2>Chapters</h2>
-                    <span>01—13</span>
-                  </div>
-                  <p>Twenty annotations per chapter</p>
-                </div>
-                <button
-                  className="mobile-index button outline"
-                  onClick={() => setIndexOpen(!indexOpen)}
-                  aria-expanded={indexOpen}
-                >
-                  <BookMarked size={17} /> {chapterName(scene.chapter)} ·{" "}
-                  {scene.title}
-                  <ChevronDown size={17} />
-                </button>
-                <ol className="chapter-list">
-                  {scenes.map(s => (
-                    <li key={s.chapter}>
-                      <button
-                        className={scene.chapter === s.chapter ? "current" : ""}
-                        aria-current={
-                          scene.chapter === s.chapter ? "step" : undefined
-                        }
-                        onClick={() => openChapter(s.chapter)}
-                      >
-                        <span>{String(s.chapter).padStart(2, "0")}</span>
-                        <span>{s.title}</span>
-                        {scene.chapter === s.chapter && (
-                          <ChevronRight size={14} />
-                        )}
-                      </button>
-                    </li>
-                  ))}
-                </ol>
-                <div className="index-progress">
-                  <span>
-                    Visited <strong>{visited.length} / 13</strong>
-                  </span>
-                  <progress
-                    value={visited.length}
-                    max={13}
-                    aria-label="Chapters visited"
-                  />
-                </div>
-              </aside>
               <Reader
-                key={`${scene.chapter}:${entry}`}
-                scene={scene}
+                key={`${chapter ?? "rack"}:${entry ?? "evidence"}:${readerVisit}`}
+                scene={chapter == null ? null : scene}
                 filter={filter}
                 setFilter={setFilter}
                 initialBlock={entry}
                 onEvidenceChange={setCurrentBlock}
                 onChapter={openChapter}
+                onOverview={openOverview}
                 onTutor={setTutor}
-                notes={notes[chapterKey] ?? []}
+                notes={chapter == null ? [] : (notes[chapterKey] ?? [])}
                 onNote={(q, t, i) => editNote(chapterKey, q, t, i)}
                 onEdit={n => editNote(chapterKey, n.quote, n.themes, n.at, n)}
               />

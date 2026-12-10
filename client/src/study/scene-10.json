@@ -7,204 +7,162 @@
   "source": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
   "blocks": [
     {
-      "group": "Christmas persuasion and Edna's boundaries",
-      "passage": "Odili goes to Mrs Nanga's house on Christmas morning because he expects Edna there. He waits two hours before she arrives.",
-      "evidence": "waits two hours",
-      "themes": ["voice", "gender"],
-      "readingA": "The delay interrupts Odili's carefully arranged pursuit. Achebe lets an ordinary inconvenience expose the distance between the narrator's intentions and other people's movements, weakening his confidence that he can direct the encounter.",
-      "readingB": "His willingness to wait can also suggest sustained interest rather than a passing scheme. Yet the visit's concealed purpose means readers encounter Mrs Nanga's hospitality through his calculation about gaining access to Edna.",
-      "verdict": "The waiting supports commitment, but its setting makes self-interested persistence the stronger immediate reading.",
-      "link": "The bicycle accident in Chapter 9 already frustrated his prepared approach; this further delay encourages readers to distrust the ease of his revenge plan."
+      "kind": "primary",
+      "group": "Giving suffering a purpose",
+      "passage": "Suffering should be creative",
+      "evidence": "Suffering should be creative",
+      "themes": [
+        "voice",
+        "morality"
+      ],
+      "locator": "Chapter 10; SuperSummary, Important Quotes, entry labelled Chapter 10 (edition not identified).",
+      "readingA": "Odili's generalising statement uses the modal should to prescribe a moral purpose for suffering. In a chapter that records harassment and dismissal, creative reframes vulnerability as potentially productive, inviting readers to consider what his resistance might achieve.",
+      "readingB": "The statement is Odili's ideal, not proof of its fulfilment. Because the same chapter places campaigning beside his pursuit of Edna, the maxim may dignify personal rivalry as principled sacrifice.",
+      "verdict": "Odili's assertion that suffering should be creative gives his campaign hardships a moral purpose, but Achebe's pairing of resistance with the pursuit of Edna leaves that purpose open to scrutiny.",
+      "link": "https://www.supersummary.com/a-man-of-the-people/important-quotes/ verifies the exact four-word extract and labels it Chapter 10; the Chapter 10 Summary at https://www.supersummary.com/a-man-of-the-people/chapter-9-13/ locates the campaign hardships and pursuit of Edna. The comparison is original study analysis.",
+      "sources": [
+        {
+          "title": "A Man of the People — Important Quotes",
+          "author": "Chinua Achebe, quoted by SuperSummary (guide writer uncredited)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/important-quotes/",
+          "locator": "Important Quotes; entry labelled Chapter 10, beginning with Odili's rule about suffering",
+          "support": "The public guide reproduces the four-word extract inside a longer quotation and explicitly assigns it to Chapter 10. Its page number is omitted because the displayed page does not identify an edition."
+        },
+        {
+          "title": "A Man of the People — Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (individual writer uncredited)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 10 Summary, paragraphs on campaigning and dismissal",
+          "support": "The summary places harassment, protection and dismissal in this chapter, alongside attempts to persuade Edna. It supports scene context; the modal and moral-purpose reading is this card's application."
+        }
+      ],
+      "original": true
     },
     {
-      "group": "Christmas persuasion and Edna's boundaries",
-      "passage": "Nanga's drunken brother tells Odili about the four-storey house Nanga is building. He expects to share in his brother's prosperity.",
-      "evidence": "four-storey house",
-      "themes": ["power", "morality"],
-      "readingA": "Achebe introduces political wealth through a family visitor rather than an official account. The brother's expectation makes Nanga's prosperity appear to generate claims from relatives, showing how public prominence becomes a private household resource.",
-      "readingB": "The drunken visitor may be an unreliable measure of Nanga's obligations. His entitlement also directs satire towards those who expect benefits from a powerful connection, widening responsibility beyond the minister alone.",
-      "verdict": "The house establishes conspicuous wealth; the brother's behaviour more securely exposes expectations of patronage than any specific misuse of funds.",
-      "link": "The subsequent corruption revelations give this domestic boast a darker context, inviting readers to reconsider what political prosperity costs others."
+      "kind": "scene",
+      "group": "Advice meets a boundary",
+      "passage": "Edna explains that Nanga paid for her education and that her father presses her to marry him; when Odili tries to put his arm around her, she pushes him away.",
+      "evidence": "she pushes him away",
+      "themes": [
+        "gender",
+        "morality",
+        "power"
+      ],
+      "locator": "Chapter 10, Christmas visit to Mrs Nanga; BookRags, Summary, first paragraph.",
+      "readingA": "Achebe follows verbal advice about delaying marriage with Edna's physical rejection of Odili's advance. This contrast makes freedom a practical question of consent: Odili can criticise Nanga's claims while making an unwanted approach of his own.",
+      "readingB": "His advice can still identify genuine constraints on Edna's choice. Rejecting the embrace establishes her boundary at that moment; it does not settle her judgement of every argument he makes.",
+      "verdict": "By placing Edna's rejection of Odili's embrace after her explanation of educational debt, Achebe tests his concern for her freedom against her immediate right to refuse him.",
+      "link": "https://www.bookrags.com/studyguide-a-man-of-the-people/chapanal010.html explicitly locates educational obligation, paternal pressure and the rejected embrace in Chapter 10. The contrast between advice and consent is original analysis, not a quotation from Achebe or the guide.",
+      "sources": [
+        {
+          "title": "A Man of the People — Chapter 10 Summary & Analysis",
+          "author": "BookRags (individual writer uncredited)",
+          "url": "https://www.bookrags.com/studyguide-a-man-of-the-people/chapanal010.html",
+          "locator": "Summary, first paragraph, Christmas conversation",
+          "support": "The freely readable summary reports both Edna's reasons for feeling obligated to marry Nanga and her rejection of Odili's arm. It verifies actions and sequence, not the novel's precise wording."
+        }
+      ]
     },
     {
-      "group": "Christmas persuasion and Edna's boundaries",
-      "passage": "Odili tells Edna to delay marrying Nanga and see more of the world. He objects to her rushing into marriage with a polygamist.",
-      "evidence": "see more of the world",
-      "themes": ["gender", "morality"],
-      "readingA": "Odili's advice identifies a real inequality: Edna's youth and limited opportunities contrast with Nanga's established marital and political power. Achebe allows a compromised character to voice an argument that could still benefit her.",
-      "readingB": "The proposed wider experience places Odili in the role of knowledgeable guide. His earlier revenge plan makes that authority suspect, since delaying the marriage also advances his contest with Nanga.",
-      "verdict": "The advice deserves evaluation separately from its speaker, but his motive prevents readers from accepting it as disinterested counsel.",
-      "link": "Edna's explanation of financial and paternal pressure immediately complicates his proposal: postponement requires more than recognising the marriage's disadvantages."
+      "kind": "scene",
+      "group": "Reform at the recruitment gate",
+      "passage": "Josiah offers to join Odili's campaign; Odili turns him away because his reputation would embarrass the campaign, and Josiah threatens vengeance.",
+      "evidence": "his reputation would embarrass the campaign",
+      "themes": [
+        "morality",
+        "power"
+      ],
+      "locator": "Chapter 10, Josiah's offer after Odili announces his challenge.",
+      "readingA": "Achebe constructs a short offer–refusal–threat sequence that tests reform through a recruitment decision. Odili declines potentially useful support, but the stated concern with reputation makes the distinction between ethical principle and electoral image uncertain.",
+      "readingB": "Protecting a new campaign from a disgraced recruit can be both morally and strategically defensible. A reputational reason need not cancel the ethical value of refusing him.",
+      "verdict": "Odili's rejection of Josiah gives opposition a practical boundary, while its reputational basis and Josiah's retaliatory threat expose the uneasy relation between integrity and electoral survival.",
+      "link": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/ supplies the motive and subsequent threat in its Chapter 10 Summary; https://literaturepadi.com.ng/2026/02/28/chapter-10-to-13-summary-and-analysis-of-a-man-of-the-people-by-chinua-achebe/ independently corroborates the offer and refusal. The ethical-versus-reputational distinction is this card's argument.",
+      "sources": [
+        {
+          "title": "A Man of the People — Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (individual writer uncredited)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 10 Summary, paragraph beginning with Odili's announced challenge",
+          "support": "Reports Josiah's offer, Odili's fear of embarrassment from his reputation, and Josiah's vengeance threat. These are paraphrased scene facts, not primary wording."
+        },
+        {
+          "title": "Chapter 10 to 13 Summary and Analysis of A Man of the People by Chinua Achebe",
+          "author": "Ridwan Adedeji",
+          "url": "https://literaturepadi.com.ng/2026/02/28/chapter-10-to-13-summary-and-analysis-of-a-man-of-the-people-by-chinua-achebe/",
+          "locator": "Chapter 10 Summary of A Man of the People, paragraph on the C.P.C. launch and campaign hostility",
+          "support": "Independently reports that the disgraced Josiah offers support and Odili refuses because his reputation would taint the party. Used for scene corroboration, not as scholarly criticism."
+        }
+      ]
     },
     {
-      "group": "Christmas persuasion and Edna's boundaries",
-      "passage": "Edna explains that Nanga paid for her education and that her father presses her to marry him. She feels obliged to accept the marriage.",
-      "evidence": "paid for her education",
-      "themes": ["gender", "power", "morality"],
-      "readingA": "Education, which might promise independence, becomes a reason for obligation to a powerful man. Achebe complicates the value of Nanga's generosity by showing how a benefit can restrict the recipient's future choices.",
-      "readingB": "Edna's account also shows why Odili's advice cannot simply replace her own judgement. She understands pressures he can criticise without personally bearing, so her apparent resignation may reflect practical awareness rather than approval of Nanga.",
-      "verdict": "The connection between schooling and marriage makes unequal bargaining power more persuasive than any reading of freely chosen gratitude.",
-      "link": "Her Chapter 11 letter returns to her father's financial dependence, making readers reassess how much room she actually has to follow Odili's advice."
+      "kind": "scene",
+      "group": "Opposition loses its livelihood",
+      "passage": "Campaign harassment in Anata makes Odili seek a bodyguard and plan a move; before he leaves, Mr Nwege dismisses him from his teaching job with a month's salary.",
+      "evidence": "Mr Nwege dismisses him from his teaching job",
+      "themes": [
+        "power",
+        "morality"
+      ],
+      "locator": "Chapter 10, campaign hostility and departure from Anata.",
+      "readingA": "Achebe accumulates personal insecurity and employment loss around Odili's political challenge. Linking campaign danger with the loss of teaching makes opposition costly outside formal elections; the dissenter's ordinary means of independence is exposed.",
+      "readingB": "The timing links dismissal to hostility, but the summary does not establish an order from Nanga to Mr Nwege. Defensive protection also creates dependence on force, although its cause differs from initiating intimidation.",
+      "verdict": "By adding Mr Nwege's dismissal to the harassment that drives Odili to seek protection, Achebe presents political exclusion as a threat to livelihood as well as bodily safety.",
+      "link": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/ locates harassment, a bodyguard and dismissal in Chapter 10; https://literaturepadi.com.ng/2026/02/28/chapter-10-to-13-summary-and-analysis-of-a-man-of-the-people-by-chinua-achebe/ independently reports campaign obstruction and dismissal by Mr Nwege. Their accounts support cumulative costs, not a proven instruction from Nanga.",
+      "sources": [
+        {
+          "title": "A Man of the People — Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (individual writer uncredited)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 10 Summary, paragraph covering Josiah, harassment and dismissal",
+          "support": "Reports that harassment leads Odili to hire protection and decide to return home, followed by dismissal with a month's salary. This supports the scene sequence; structural exclusion is the card's inference."
+        },
+        {
+          "title": "Chapter 10 to 13 Summary and Analysis of A Man of the People by Chinua Achebe",
+          "author": "Ridwan Adedeji",
+          "url": "https://literaturepadi.com.ng/2026/02/28/chapter-10-to-13-summary-and-analysis-of-a-man-of-the-people-by-chinua-achebe/",
+          "locator": "Chapter 10 Summary of A Man of the People, paragraph on the C.P.C. launch and campaign hostility",
+          "support": "Reports a locked school meeting venue, an assault and dismissal by Mr Nwege. Used to corroborate obstruction and loss of employment; its additional details are not presented as verified primary wording."
+        }
+      ]
     },
     {
-      "group": "Christmas persuasion and Edna's boundaries",
-      "passage": "During their conversation, Edna pushes away Odili's arm when he tries to put it around her.",
-      "evidence": "pushes away Odili's arm",
-      "themes": ["gender", "morality", "power"],
-      "readingA": "Edna's physical response establishes a boundary that her marriage obligations have not erased. Achebe gives her an action capable of interrupting Odili's pursuit, preventing the conversation from becoming only his account of rescuing her.",
-      "readingB": "The attempted embrace exposes a gap between offering advice and seeking intimacy. Odili's concern for her freedom coexists with an assumption that he may approach her physically, inviting comparison with the possessiveness he condemns.",
-      "verdict": "Her refusal is the decisive detail; sympathy for Odili's advice cannot supply consent to his advance.",
-      "link": "Her offer of friendship in Chapter 11 continues this boundary-setting, asking readers to distinguish her chosen relationship from Odili's hoped-for romance."
-    },
-    {
-      "group": "Public scandal and the electoral challenge",
-      "passage": "Press revelations expose corruption involving major politicians, including Nanga. Political turmoil follows Odili's private argument with Edna.",
-      "evidence": "Press revelations expose corruption",
-      "themes": ["voice", "power", "postcolonial"],
-      "readingA": "The press creates an opening that Odili's personal resentment could not produce alone. Achebe broadens the chapter from a difficult conversation to a national crisis, giving opposition a public cause beyond the quarrel over women.",
-      "readingB": "Because the scandal follows the courtship dispute, readers continue to carry private rivalry into the political story. A valid cause can supply Odili with justification without resolving the motives that first brought him into conflict with Nanga.",
-      "verdict": "The changed scale establishes real public stakes, while the sequence keeps his personal investment visible.",
-      "link": "The earlier suppression of unwelcome newspaper coverage contrasts with these revelations, showing why control over public information matters to Nanga's power."
-    },
-    {
-      "group": "Public scandal and the electoral challenge",
-      "passage": "Max summons Odili to Bori to help launch the new political party. Odili leaves Anata to take part in organised opposition.",
-      "evidence": "Max summons Odili to Bori",
-      "themes": ["power", "morality"],
-      "readingA": "Max's summons turns an individual grievance into collective activity. Achebe gives Odili a role in an organisation, making the possibility of political change depend on cooperation rather than the narrator's confidence alone.",
-      "readingB": "The summons also suggests that Odili responds to an opportunity created by others. His involvement becomes more serious, but it remains possible that collective reform serves a personal ambition already centred on defeating Nanga.",
-      "verdict": "Participation establishes practical commitment; judging its purpose requires attention to what Odili does beyond opposing his rival.",
-      "link": "Max's earlier invitation in Chapter 8 becomes action here, encouraging readers to recognise continuity in the opposition rather than treating the scandal as its sole origin."
-    },
-    {
-      "group": "Public scandal and the electoral challenge",
-      "passage": "After helping launch the party in Bori, Odili returns to Anata with a car and money.",
-      "evidence": "with a car and money",
-      "themes": ["power", "morality"],
-      "readingA": "The resources make political opposition materially possible. Achebe makes Odili's changed position visible through transport and funding, so readers can see how organising a campaign requires more than moral indignation.",
-      "readingB": "The same resources bring him closer to the outward advantages associated with Nanga. This resemblance unsettles the easy distinction between a principled challenger and a politician whose authority depends on visible prosperity.",
-      "verdict": "Possessing resources does not establish corruption, but the contrast asks readers to judge their use rather than admire their arrival.",
-      "link": "Edna's Chapter 11 congratulations on the car show that his new status enters private relationships too, complicating any claim that material display belongs only to Nanga."
-    },
-    {
-      "group": "Public scandal and the electoral challenge",
-      "passage": "Edna is away visiting her grandmother when Odili calls at her home. He writes a letter explaining why she should not marry Nanga.",
-      "evidence": "writes a letter",
-      "themes": ["voice", "gender"],
-      "readingA": "The letter lets Odili continue a conversation that circumstances have interrupted. Achebe shows persistence in his attempt to offer an alternative, while Edna's absence prevents him from testing his reasoning against her immediate response.",
-      "readingB": "Moving from argument to correspondence temporarily gives him uninterrupted control over the case he presents. His insistence may therefore express a desire to direct her decision as much as concern for her welfare.",
-      "verdict": "The shift in communication is decisive: the reader must wait for Edna's answer before judging whether persuasion becomes mutual understanding.",
-      "link": "Her reply in Chapter 11 restores the missing perspective, replacing his proposed solution with an account of the constraints he has not removed."
-    },
-    {
-      "group": "Public scandal and the electoral challenge",
-      "passage": "Odili announces that he will contest Nanga's parliamentary seat. His political challenge accompanies his attempt to prevent Nanga's marriage to Edna.",
-      "evidence": "contest Nanga's parliamentary seat",
-      "themes": ["morality", "power", "gender"],
-      "readingA": "The announcement moves Odili from criticism into a contest whose consequences he must bear. Achebe gives his opposition an institutional form, allowing readers to recognise courage even while questioning his judgement.",
-      "readingB": "The pairing of electoral and marital challenges makes the same man his opponent in both spheres. Political reform can therefore appear to enlarge the private rivalry rather than displace it.",
-      "verdict": "The concrete candidacy strengthens his claim to seriousness, but the paired targets keep moral authority unsettled.",
-      "link": "Chapter 11 explicitly brings love, ambition and revenge together in Odili's self-assessment; that admission encourages readers to interpret this announcement through mixed motives rather than a single explanation."
-    },
-    {
-      "group": "Campaign alliances and the costs of dissent",
-      "passage": "Josiah returns after Odili announces his challenge and offers to join him. The disgraced trader seeks a place in the new campaign.",
-      "evidence": "offers to join him",
-      "themes": ["power", "morality"],
-      "readingA": "Josiah's approach shows that a new political organisation attracts people with interests other than reform. Achebe tests opposition at the point of recruitment, when an apparent increase in support may also bring compromised loyalties.",
-      "readingB": "A disgraced outsider might see the challenger as a route back into public life. This makes the offer a question about inclusion as well as opportunism: must a reforming party exclude everyone damaged by earlier wrongdoing?",
-      "verdict": "Josiah's known exploitation makes caution persuasive, although his arrival alone does not prove how he would behave as a supporter.",
-      "link": "The boycott in Chapter 9 supplies the moral history behind this approach, preventing readers from judging his offer as politically neutral help."
-    },
-    {
-      "group": "Campaign alliances and the costs of dissent",
-      "passage": "Odili turns Josiah away because he fears the trader's reputation would embarrass the campaign.",
-      "evidence": "reputation would embarrass the campaign",
-      "themes": ["morality", "voice"],
-      "readingA": "Refusing a potentially useful supporter establishes a limit on Odili's pursuit of victory. Achebe gives readers a practical instance in which the challenger declines assistance associated with wrongdoing.",
-      "readingB": "The emphasis on embarrassment can make public appearance, rather than the victim's suffering, seem the governing concern. Odili may protect the campaign's image without fully explaining the ethical principle behind his decision.",
-      "verdict": "The refusal has a defensible outcome, but its reputational basis leaves room to question how deep his moral boundary runs.",
-      "link": "His later reliance on hired protection tests a different kind of association, encouraging readers to distinguish necessary support from alliances chosen merely because they might secure victory."
-    },
-    {
-      "group": "Campaign alliances and the costs of dissent",
-      "passage": "After Odili refuses his help, Josiah swears vengeance before leaving.",
-      "evidence": "Josiah swears vengeance",
-      "themes": ["morality", "power"],
-      "readingA": "The threat reveals how quickly an offer of cooperation can become coercion. Achebe turns a recruitment decision into a personal danger, showing that maintaining a boundary can create enemies rather than win respect.",
-      "readingB": "Josiah's response also echoes Odili's own movement from humiliation towards revenge. The comparison unsettles the narrator's position without making their grievances equivalent: both men allow wounded pride to shape subsequent action.",
-      "verdict": "The explicit threat makes Josiah's retaliation immediate, while the echo asks readers to examine revenge as a recurring motive.",
-      "link": "Josiah recognises and exposes Odili at Nanga's meeting in Chapter 13, turning this earlier rejection into a consequential callback rather than an isolated quarrel."
-    },
-    {
-      "group": "Campaign alliances and the costs of dissent",
-      "passage": "Harassment in Anata leads Odili to hire a bodyguard and decide to return to his home village.",
-      "evidence": "hire a bodyguard",
-      "themes": ["power", "morality"],
-      "readingA": "Physical insecurity makes the costs of opposition concrete. Achebe shifts attention from the announcement of candidacy to the conditions under which a challenger can actually campaign, showing how intimidation restricts political freedom.",
-      "readingB": "Hiring protection introduces a dependence on force into Odili's reforming project. Readers may worry about the resemblance to powerful men's entourages, even though the immediate cause is his need for safety.",
-      "verdict": "The order of harassment before protection matters: defensive action carries different responsibility from initiating intimidation.",
-      "link": "Chapter 11 expands the bodyguard team and raises questions about weapons and retaliation, developing the ethical problem first created by this apparently necessary decision."
-    },
-    {
-      "group": "Campaign alliances and the costs of dissent",
-      "passage": "Before leaving Anata, Odili loses his teaching job. Mr Nwege dismisses him with a month's salary.",
-      "evidence": "loses his teaching job",
-      "themes": ["power", "morality"],
-      "readingA": "Dismissal extends the campaign's costs into Odili's ordinary livelihood. Achebe places economic loss after intimidation, making exclusion appear cumulative rather than confined to confrontations on the campaign trail.",
-      "readingB": "The month's salary gives the dismissal a procedural appearance. Readers may attend to how a formally managed employment decision can still leave a dissenter exposed, without needing a dramatic act of violence.",
-      "verdict": "The timing strongly connects employment insecurity with his public challenge; the payment does little to soften that structural vulnerability.",
-      "link": "Odili earlier chose teaching partly for its independence from government employment, so losing this post revises readers' confidence that he possessed a secure alternative to political dependence."
-    },
-    {
-      "group": "Hostile farewells and uncertain hope",
-      "passage": "Odili visits Mrs Nanga to say goodbye and hopes to see Edna. Mrs Nanga angrily drives him away.",
-      "evidence": "angrily drives him away",
-      "themes": ["power", "gender"],
-      "readingA": "The reversal of hospitality shows political conflict entering domestic relations. Achebe makes the loss personal: a household that once welcomed Odili now excludes him as his challenge threatens Nanga.",
-      "readingB": "Mrs Nanga's response can also express loyalty and judgement of her own. Seeing her only as her husband's instrument would overlook her active rejection of a visitor whose declared intentions conceal a private attack on the household.",
-      "verdict": "The contrast establishes Odili's isolation, but her action admits a household perspective that his disappointed viewpoint cannot fully contain.",
-      "link": "Her assistance in Chapter 9 helped him reach Edna; withdrawing that welcome exposes how much his supposedly independent pursuit relied on others' trust."
-    },
-    {
-      "group": "Hostile farewells and uncertain hope",
-      "passage": "Odili searches for Edna at the hospital, but her mother has already been discharged. He goes on to Edna's home.",
-      "evidence": "mother has already been discharged",
-      "themes": ["voice", "gender"],
-      "readingA": "The failed hospital visit again makes Edna's family life move independently of Odili's plans. Achebe uses an ordinary change in circumstances to interrupt the narrator's pursuit and redirect him towards a less welcoming setting.",
-      "readingB": "His continued search can suggest emotional persistence despite public rejection. Yet readers see that persistence mainly through his desire to find her, rather than through any invitation from Edna herself.",
-      "verdict": "The redirection keeps his determination visible while leaving the welcome he expects uncertain.",
-      "link": "In Chapter 9 the hospital journey allowed shared conversation and practical help; its absence here removes that comparatively open setting and brings paternal authority into the encounter."
-    },
-    {
-      "group": "Hostile farewells and uncertain hope",
-      "passage": "At her home, Edna warns Odili that her father will threaten his life if he finds him there.",
-      "evidence": "Edna warns Odili",
-      "themes": ["gender", "power"],
-      "readingA": "The warning shows Edna managing a danger she understands within her own household. Achebe gives her a protective role, complicating Odili's assumption that he is the person best placed to guide and safeguard her.",
-      "readingB": "Her warning could also establish a practical boundary around his visits. Concern for his safety and a wish to prevent confrontation can coexist, so readers need not translate the warning directly into romantic encouragement.",
-      "verdict": "The immediate threat supports care and caution; deciding between friendship and love requires evidence beyond this warning.",
-      "link": "Her Chapter 11 letter describes fear of her father's reaction to refusing Nanga, connecting the danger to Odili with the pressure governing her own choices."
-    },
-    {
-      "group": "Hostile farewells and uncertain hope",
-      "passage": "Odo threatens Odili, but Odili asks for his vote. Odo then advises him not to stand against Nanga.",
-      "evidence": "asks for his vote",
-      "themes": ["power", "voice"],
-      "readingA": "The request redirects a hostile domestic encounter into electoral conversation. Achebe lets Odili assert the possibility of ordinary political participation where Odo has initially responded through intimidation.",
-      "readingB": "Odo's advice reveals how Nanga's influence makes the contest seem impractical. His move from threat to warning can suggest fear for the challenger as well as loyalty to the minister, leaving the household's political reasoning mixed.",
-      "verdict": "The change in response is more revealing than the threat alone: formal voter choice exists beside expectations that challenging power is dangerous.",
-      "link": "Nanga's later offer that Odili withdraw repeats the pressure to abandon the contest, encouraging readers to connect domestic warning with the wider effort to prevent effective opposition."
-    },
-    {
-      "group": "Hostile farewells and uncertain hope",
-      "passage": "Edna bids Odili farewell after the confrontation with her father. Odili answers her farewell with a smile.",
-      "evidence": "answers her farewell with a smile",
-      "themes": ["voice", "gender", "morality"],
-      "readingA": "The restrained exchange softens a chapter dominated by rejection. Achebe places a small personal response after political and domestic hostility, allowing the reader to retain the possibility of affection without a declared romantic resolution.",
-      "readingB": "Odili's smile may tell us more about his hope than about Edna's feelings. The first-person viewpoint makes the moment emotionally significant while leaving readers to distinguish his interpretation from her actual commitment.",
-      "verdict": "The contrast justifies hope, but the limited exchange supports no settled conclusion about a future relationship.",
-      "link": "Chapter 11 immediately develops his recognition of genuine affection, then supplies Edna's offer of friendship; that ordering both deepens and checks the expectation raised by this farewell."
+      "kind": "critic",
+      "group": "The challenger and the car",
+      "passage": "Pascal H. Ally argues that Odili's attachment to his new Volkswagen exposes contradictions between his rejection of privilege and his behaviour, weakening his claim to moral detachment.",
+      "evidence": "Odili's attachment to his new Volkswagen",
+      "themes": [
+        "voice",
+        "morality",
+        "power"
+      ],
+      "locator": "Ally, The Journal of Pan African Studies 8(6), September 2015, printed p. 23; chapter application: Chapter 10, Odili's return from Bori with a car and campaign money.",
+      "readingA": "Ally's novel-wide argument concerns ironic self-exposure through gaps between Odili's values and conduct. Applied here, Achebe's introduction of a car alongside campaign funding makes the challenger visibly resemble the privileged class he opposes, complicating an easy moral contrast with Nanga.",
+      "readingB": "The car also provides useful campaign transport. This chapter's acquisition alone does not establish corruption; Ally's wider argument draws on Odili's attachment and reflections across the novel.",
+      "verdict": "Read through Pascal H. Ally's account of Odili's contradictory attachment to privilege, the campaign car in Chapter 10 complicates the challenger’s moral difference from Nanga, even as it enables his opposition.",
+      "link": "https://www.researchgate.net/publication/282980238_Flying_from_the_Enchanter_From_Narrative_Empathy_to_the_Questioning_of_Narratorial_Reliability_in_Chinua_Achebe's_A_Man_of_the_People provides the author-uploaded published article, with the car discussion on printed p. 23; https://www.supersummary.com/a-man-of-the-people/chapter-9-13/ verifies the Chapter 10 arrival with car and money. Ally supplies the critical lens; the interpretation of that arrival is this card's chapter-specific application.",
+      "sources": [
+        {
+          "title": "Flying from the Enchanter: From Narrative Empathy to the Questioning of Narratorial Reliability in Chinua Achebe’s A Man of the People",
+          "author": "Pascal H. Ally",
+          "url": "https://www.researchgate.net/publication/282980238_Flying_from_the_Enchanter_From_Narrative_Empathy_to_the_Questioning_of_Narratorial_Reliability_in_Chinua_Achebe's_A_Man_of_the_People",
+          "locator": "The Journal of Pan African Studies, vol. 8, no. 6, September 2015, printed p. 23, paragraph discussing the Volkswagen",
+          "support": "The author-uploaded article links Odili's attachment to his Volkswagen with his professed rejection of bourgeois privilege and treats such behaviour as self-exposure. It is a novel-wide claim; the article does not assign that discussion to Chapter 10."
+        },
+        {
+          "title": "A Man of the People — Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (individual writer uncredited)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 10 Summary, paragraph beginning with the corruption revelations",
+          "support": "Reports that Odili returns from the party launch in Bori with a car and money, establishing the chapter location used for the application."
+        },
+        {
+          "title": "Chapter 10 to 13 Summary and Analysis of A Man of the People by Chinua Achebe",
+          "author": "Ridwan Adedeji",
+          "url": "https://literaturepadi.com.ng/2026/02/28/chapter-10-to-13-summary-and-analysis-of-a-man-of-the-people-by-chinua-achebe/",
+          "locator": "Chapter 10 Summary of A Man of the People, paragraph on the C.P.C. launch",
+          "support": "Independently identifies the returned car as a Volkswagen and the money as campaign funding. This is scene corroboration, separate from Ally's scholarship."
+        }
+      ]
     }
   ],
   "question": "How does Achebe make readers question Odili's moral authority while presenting the costs of his resistance to Nanga in Chapter 10?",

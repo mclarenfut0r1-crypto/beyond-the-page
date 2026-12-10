@@ -265,7 +265,18 @@ export function HoverBook({
     }
     function bounds() {
       if (!trigger.current) return;
-      Object.assign(m, geometry(trigger.current));
+      const bounds = geometry(trigger.current);
+      Object.assign(m, bounds);
+      // Scrolling can move the resting jacket past a stationary pointer. Do not
+      // leave its hover overlay on top of the reader after the jacket is offscreen.
+      if (
+        m.mode === "hover" &&
+        (bounds.origin.y + bounds.origin.h <= 0 ||
+          bounds.origin.y >= window.innerHeight)
+      ) {
+        reverse(true);
+        return;
+      }
       wake();
     }
     function conceal() {

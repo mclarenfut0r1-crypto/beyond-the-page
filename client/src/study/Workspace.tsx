@@ -15,7 +15,7 @@ import {
 import { useRef, useState, type FormEvent } from "react";
 import {
   chapterName,
-  openingAttribution,
+  blockKind,
   scenes,
   splitPassage,
   themes,
@@ -26,6 +26,8 @@ import {
   type Theme,
 } from "./catalog";
 import { Sheet, Tag } from "./ui";
+import { sourceLabels } from "@shared/study";
+import { noteCard, noteLocation } from "./notebookLocation";
 
 type WorkspaceProps = {
   passages: PrivatePassage[];
@@ -50,15 +52,18 @@ export function SourceNotes({
   list,
   onEdit,
   onRemove,
+  label,
 }: {
   list: Note[];
   onEdit: (n: Note) => void;
   onRemove: (n: Note) => void;
+  label?: (n: Note) => string;
 }) {
   return (
     <div className="note-list">
       {list.map(note => (
         <article className="saved-note" key={note.id}>
+          {label && <p className="eyebrow">{label(note)}</p>}
           <div className="saved-note-head">
             <blockquote>{note.quote}</blockquote>
             <button
@@ -421,6 +426,10 @@ export function Workspace({
             </div>
             <SourceNotes
               list={list}
+              label={n => {
+                const block = noteCard(s, n);
+                return `${block ? sourceLabels[blockKind(block)] : "Retired guide note · Saved text only"} · ${noteLocation(`chapter:${s.chapter}`, n, passages)}`;
+              }}
               onEdit={n =>
                 onNote(`chapter:${s.chapter}`, n.quote, n.themes, n.at, n)
               }
@@ -458,17 +467,21 @@ export function Workspace({
             <h2>
               {chapterName(s.chapter)} · {s.title}
             </h2>
-            {list.some(n =>
-              s.blocks.some(b => b.original && b.evidence === n.quote)
-            ) && <p>{openingAttribution}</p>}
             {list.map(n => (
               <div className="print-note" key={n.id}>
                 <div>
-                  {s.blocks.some(b => b.original && b.evidence === n.quote)
-                    ? "Achebe quotation"
-                    : "Study detail"}
+                  {noteCard(s, n)
+                    ? sourceLabels[blockKind(noteCard(s, n)!)]
+                    : "Retired guide note · Saved text only"}
                 </div>
                 <strong>{n.quote}</strong>
+                <p>{noteLocation(`chapter:${s.chapter}`, n, passages)}</p>
+                {(noteCard(s, n)?.sources ?? []).map((source, i) => (
+                  <p key={i}>
+                    {source.author}, {source.title} · {source.locator} ·{" "}
+                    {source.url} · {source.support}
+                  </p>
+                ))}
                 <div>{n.themes.map(t => themes[t].en).join(" · ")}</div>
                 <p>{n.text}</p>
               </div>

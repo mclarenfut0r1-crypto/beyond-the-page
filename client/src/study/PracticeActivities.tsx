@@ -9,7 +9,8 @@ import {
   RotateCcw,
   Sparkles,
 } from "lucide-react";
-import type { Discussion } from "./catalog";
+import { blockKind, type Discussion } from "./catalog";
+import { sourceLabels } from "@shared/study";
 import { objectives } from "./exam";
 import { useLocal } from "./ui";
 import { SubmitPractice } from "./classroom/Classroom";
@@ -79,9 +80,14 @@ export function PracticeActivities({
         ? `${task.check.stem}\n\n${task.check.choices.map((c, i) => `${"ABCD"[i]}. ${c}`).join("\n")}\n\nExplain or revise your reasoning.`
         : task.question;
   const response = showCheck ? checkResponse(task, state) : state.draft;
-  const completedDays = Object.entries(daily).filter(
-    ([, p]) => p.completed
-  ).length;
+  const completedDays = new Set(
+    Object.entries(daily)
+      .filter(([, p]) => p.completed)
+      .map(([id]) => id.split(":")[1])
+  ).size;
+  const previousDrafts = Object.entries(saved).filter(
+    ([id, progress]) => id !== key && !!progress.draft?.trim()
+  );
   const words = state.draft.trim() ? state.draft.trim().split(/\s+/).length : 0;
   const feedbackTask = mode === "understanding" ? { ...task, question } : task;
   return (
@@ -178,6 +184,22 @@ export function PracticeActivities({
         <span>Site-authored practice</span>
       </div>
       <PracticeText task={task} onStudy={onStudy} />
+      {previousDrafts.length > 0 && (
+        <details className="paper-details">
+          <summary>Previous practice drafts · Saved text only</summary>
+          <p>
+            These drafts belong to earlier practice tasks. Their original
+            questions and choices are not available here; they are not answers
+            to the current card.
+          </p>
+          {previousDrafts.map(([id, progress]) => (
+            <article key={id}>
+              <p className="eyebrow">{id}</p>
+              <p style={{ whiteSpace: "pre-wrap" }}>{progress.draft}</p>
+            </article>
+          ))}
+        </details>
+      )}
       {showCheck && (
         <fieldset className="practice-understanding">
           <legend>
@@ -326,7 +348,8 @@ export function PracticeActivities({
             <blockquote>{task.model}</blockquote>
             <p className="muted">
               One possible reading from the catalog, not a Cambridge model
-              answer. Study paraphrases must not be quoted as Achebe's wording.
+              answer. Scene and critical paraphrases must not be quoted as
+              Achebe's wording.
             </p>
           </details>
           <div className="ao-checks">
@@ -412,14 +435,27 @@ function PracticeText({
     <article className="practice-source-card">
       <div className="eyebrow">
         <BookOpen size={15} />
-        {task.block.original
-          ? "ACHEBE QUOTATION · SEPARATE FRAGMENT"
-          : "STUDY PARAPHRASE · NOT A QUOTATION"}
+        {sourceLabels[blockKind(task.block)]}
       </div>
-      <h3>{task.scene.title}</h3>
+      <h3>{task.block.group}</h3>
+      <p className="muted">{task.block.locator}</p>
       <p className="passage-text">
-        {task.block.original ? `“${task.block.passage}”` : task.block.passage}
+        {blockKind(task.block) === "achebe-quotation"
+          ? `“${task.block.passage}”`
+          : task.block.passage}
       </p>
+      <ul className="muted">
+        {(task.block.sources ?? []).map((source, i) => (
+          <li key={i}>
+            <a href={source.url} target="_blank" rel="noreferrer">
+              {source.author} · {source.title}
+            </a>{" "}
+            · {source.locator}
+            <br />
+            {source.support}
+          </li>
+        ))}
+      </ul>
       <details className="paper-details">
         <summary>
           Scene context <ChevronDown size={16} />

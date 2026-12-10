@@ -81,8 +81,8 @@ export function Tutor({
         body: JSON.stringify({
           ...session,
           passage: session.passage,
-          evidence: session.evidence.slice(0, 1450),
-          context: session.context.slice(0, 1400),
+          evidence: session.evidence,
+          context: session.context,
           messages: [...history.slice(-8), user],
         }),
         signal: AbortSignal.any([
@@ -131,10 +131,11 @@ export function Tutor({
         <span className="eyebrow">{sourceLabels[session.kind]}</span>
         <div lang="en">
           {session.evidence
-            ? session.kind === "study-paraphrase"
+            ? session.kind === "study-paraphrase" ||
+              session.kind === "critical-paraphrase"
               ? session.evidence
               : `“${session.evidence}”`
-            : session.passage.slice(0, 160)}
+            : session.passage}
         </div>
       </div>
       <div className="chat-log" role="log" aria-label="Tutor conversation">

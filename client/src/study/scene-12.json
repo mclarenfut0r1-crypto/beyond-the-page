@@ -7,204 +7,201 @@
   "source": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
   "blocks": [
     {
-      "group": "The campaign arrives in Urua",
-      "passage": "Odili's father criticises him for rejecting Nanga's money. Odili answers that they belong to different parties.",
-      "evidence": "belong to different parties",
-      "themes": ["morality", "power"],
-      "readingA": "Odili treats party membership as a commitment that should govern conduct, whereas his father treats the offer as a practical opportunity. Achebe opens the chapter with disagreement inside the household, making political resistance costly before the public campaign begins.",
-      "readingB": "Odili's reply also distances him from a father whose experience he dislikes. The appeal to separate parties may protect his independence without fully answering the older man's concern about wasted advantages.",
-      "verdict": "The refusal establishes a real ethical difference, but the defensive exchange leaves family pride entangled with principle.",
-      "link": "Max's later advice to accept such money repeats the father's practical argument, making Odili's isolation extend beyond his family."
+      "kind": "scene",
+      "group": "A welcome on different terms",
+      "passage": "At the Urua launch, listeners defend politicians' enrichment when local lives improve; an elder welcomes Odili because Urua could benefit as Anata has under Nanga.",
+      "evidence": "Urua could benefit as Anata has under Nanga",
+      "themes": [
+        "power",
+        "morality"
+      ],
+      "locator": "Chapter 12, audience responses to Max's launch speech",
+      "readingA": "Achebe places the listeners' responses after Max's attack on corruption. This juxtaposition makes the apparent welcome ironic: support for Odili rests on access to benefits, rather than acceptance of his party's reforming standards.",
+      "readingB": "The listeners' concern with improvements has a practical basis. A community seeking services may welcome local representation without approving every form of theft; the scene does not give every listener an identical motive.",
+      "verdict": "By following Max's anti-corruption speech with the elder's hope that Urua will benefit like Anata, Achebe makes Odili's welcome expose the patronage expectations his party seeks to challenge.",
+      "link": "BookRags' Chapter 12 Summary independently confirms both the defence of enrichment and the desire for a local share; SuperSummary confirms the specific Urua/Anata comparison. The irony is this card's application.",
+      "sources": [
+        {
+          "title": "A Man of the People — Chapter 12 Summary & Analysis",
+          "author": "BookRags (unsigned study guide)",
+          "url": "https://www.bookrags.com/studyguide-a-man-of-the-people/chapanal012.html",
+          "locator": "Summary, publicly readable opening paragraph",
+          "support": "Reports that villagers tolerate growing political wealth when their own lives improve and that one villager wants a local candidate to secure more money for the village."
+        },
+        {
+          "title": "A Man of the People — Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 12 Summary, paragraph beginning Max makes a speech",
+          "support": "Identifies an elder's support for Odili as Urua's opportunity to flourish in the way Anata has with Chief Nanga. This supports the scene fact, not the card's interpretation of irony."
+        }
+      ]
     },
     {
-      "group": "The campaign arrives in Urua",
-      "passage": "Although he holds office in the ruling party, Odili's father permits the rival campaign to launch at his home.",
-      "evidence": "permits the rival campaign",
-      "themes": ["power", "morality"],
-      "readingA": "The father's permission gives political disagreement room within family life. Achebe makes his behaviour more generous than his earlier criticism might suggest, preventing readers from equating his party position with unquestioning obedience to Nanga.",
-      "readingB": "His tolerance may also reflect confidence that political affiliation need not divide kinship or threaten his security. The household can accommodate both parties while he still assumes that power will respect its established boundaries.",
-      "verdict": "His hospitality is concrete evidence of tolerance; the later retaliation reveals how little protection his own party membership provides.",
-      "link": "The radio announcement removing him from office turns this permission into a punishable act, recasting domestic generosity as political risk."
+      "kind": "primary",
+      "group": "Max makes compromise practical",
+      "passage": "soiling your hands",
+      "evidence": "soiling your hands",
+      "themes": [
+        "morality",
+        "power",
+        "postcolonial"
+      ],
+      "locator": "Chapter 12, Max's private justification of accepting Chief Koko's money after the Urua launch",
+      "readingA": "Max's dirt metaphor turns moral compromise into a practical consequence of political action. After admitting that he took a thousand pounds but will keep campaigning, he invokes the ruling party's foreign financial backing. Placing this argument after the confident launch makes its resources newly troubling.",
+      "readingB": "Max has not granted Koko the withdrawal he paid for. His tactical use of an opponent's money can look resistant, and unequal funding makes his argument plausible; this does not settle Odili's objection that the signed promise has moral force.",
+      "verdict": "Max's metaphor of soiling one's hands makes taking Koko's money sound like necessary political work, while its position after the successful launch makes readers reconsider the opposition's apparent moral superiority.",
+      "link": "The readable SuperSummary quotation entry explicitly labels Max's speech Chapter 12 and verifies the three-word phrase. Its chapter summary supplies the payment, legal-versus-moral dispute and Max's stated foreign-funding justification; the formal reading is original.",
+      "sources": [
+        {
+          "title": "A Man of the People — Important Quotes",
+          "author": "Chinua Achebe; quotation reproduced by SuperSummary (unsigned guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/important-quotes/",
+          "locator": "Chapter 12 quotation entry for Max's question about fighting a dirty political contest",
+          "support": "The entry reproduces the selected phrase within Max's question and expressly supplies Chapter 12. The displayed print page is omitted here because the edition is not identified."
+        },
+        {
+          "title": "A Man of the People — Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 12 Summary, private conversation paragraph beginning Afterward",
+          "support": "Reports Max's acceptance of one thousand pounds from Chief Koko, his view that the document has no legal standing, Odili's moral objection, and Max's claim about British and American backing of the P.O.P."
+        }
+      ],
+      "original": true
     },
     {
-      "group": "The campaign arrives in Urua",
-      "passage": "Max arrives with a well-equipped campaign team. Its confidence and vehicles lift Odili's spirits after weeks of pressure.",
-      "evidence": "a well-equipped campaign team",
-      "themes": ["power", "voice"],
-      "readingA": "The arrival makes opposition visible and organised rather than merely an argument in Odili's mind. Through his relieved response, Achebe shows how companions and material resources can restore an activist's confidence after intimidation.",
-      "readingB": "Odili's enthusiasm attaches partly to equipment and display, features already associated with political prestige. Readers may wonder whether he recognises effective organisation or is again attracted to the outward signs of importance.",
-      "verdict": "The sustained threats explain his relief most directly, but the emphasis on resources prepares a less comfortable reassessment.",
-      "link": "Max's subsequent admission about Koko's money changes how readers judge the impressive arrival without cancelling the support it gives Odili."
+      "kind": "scene",
+      "group": "The price of self-esteem",
+      "passage": "Odili recalls being angry that Max disgraced their party, but also feeling diminished because Max was offered a thousand pounds while he was offered only £250.",
+      "evidence": "also feeling diminished",
+      "themes": [
+        "voice",
+        "morality"
+      ],
+      "locator": "Chapter 12, Odili's retrospective reflection on the amounts offered to Max and himself",
+      "readingA": "Achebe makes the first-person narrator disclose a motive that weakens his own ethical posture. The movement from party disgrace to personal valuation lets readers distinguish a genuine moral objection from the injured pride accompanying it.",
+      "readingB": "Self-exposure can strengthen trust in the retrospective narrator. His envy does not cancel his actual refusal of Nanga's payment, and acknowledging it gives readers a basis for judging his mixed motives.",
+      "verdict": "Odili's admission that Max's larger payment made him feel diminished turns his first-person moral protest into self-exposure, so Achebe makes principled resistance coexist with wounded pride.",
+      "link": "SuperSummary's Important Quotes entry expressly locates the recollection in Chapter 12 and reproduces the amount-comparison admission. This card paraphrases the scene instead of adding novel quotation words; the argument about self-exposure is original.",
+      "sources": [
+        {
+          "title": "A Man of the People — Important Quotes",
+          "author": "Chinua Achebe; quotation reproduced by SuperSummary (unsigned guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/important-quotes/",
+          "locator": "Chapter 12 entry beginning with Odili remembering his anger the previous night",
+          "support": "The reproduced recollection combines anger about Max disgracing the party with personal discomfort over the unequal offers. The accompanying guide explanation identifies the thousand-pound and £250 amounts."
+        },
+        {
+          "title": "A Man of the People — Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 11 Summary, Nanga's offer; Chapter 12 Summary, Max's disclosure",
+          "support": "Corroborates that Nanga offered Odili £250 and that Chief Koko paid Max one thousand pounds. Only the chapter 12 recollection is the card's evidence."
+        }
+      ]
     },
     {
-      "group": "The campaign arrives in Urua",
-      "passage": "Max attacks government corruption before the gathered villagers. Some listeners defend politicians whose rule brings local improvements.",
-      "evidence": "brings local improvements",
-      "themes": ["voice", "morality", "power"],
-      "readingA": "The interruptions expose a difference between Max's reforming argument and the audience's priorities. Achebe lets listeners answer the campaigner, so the meeting becomes a contest over what should count as acceptable government.",
-      "readingB": "Their defence need not arise simply from ignorance: visible improvements matter where services are scarce. The response can make readers question whether an educated campaigner's moral case adequately addresses immediate material needs.",
-      "verdict": "The practical concern deserves attention, but accepting private enrichment as the price of services narrows the demand for accountability.",
-      "link": "Urua's later vulnerability over its water supply shows how dependence on improvements can become a means of forcing electoral obedience."
+      "kind": "critic",
+      "group": "Broadcasting family disloyalty",
+      "passage": "Mawuloe Koffi Kodah argues that the novel's media help politicians distort truth and discredit opponents instead of acting as independent watchdogs. Chapter application: Odili hears his father's removal from party office on the radio; additional taxes and an arrest threat bring political punishment into the household.",
+      "evidence": "media help politicians distort truth and discredit opponents",
+      "themes": [
+        "power",
+        "voice"
+      ],
+      "locator": "Chapter 12, radio announcement of the father's dismissal and subsequent report of tax pressure; Kodah, section 4.0",
+      "readingA": "Kodah's novel-wide media argument offers a lens for the broadcast's public designation of the father as disloyal. In this chapter application, Achebe moves from public announcement to financial and bodily pressure, making the state's account of opposition consequential rather than merely rhetorical.",
+      "readingB": "Kodah chiefly illustrates his claim with other episodes, not this chapter's dismissal. Here the dismissal is a real event, not demonstrably a fabricated report; the sharper issue is who defines disloyalty and whose household bears its cost.",
+      "verdict": "Read through Kodah's account of politically compromised media, the broadcast of Odili's father's dismissal shows party authority defining family hospitality as disloyalty, while the tax and arrest threats make that definition materially coercive.",
+      "link": "Kodah's scholarly article supports the media lens at section 4.0, journal pages 163–165. SuperSummary verifies the chapter 12 dismissal, taxation and arrest threat, while BookRags independently places the opposition launch at the father's home. Applying Kodah to this sequence is the card's argument, not his stated chapter reading.",
+      "sources": [
+        {
+          "title": "Discourse of Denunciation: A Critical Reading of Chinua Achebe's Man of the People",
+          "author": "Mawuloe Koffi Kodah",
+          "url": "https://www.ajol.info/index.php/gjl/article/download/164006/153495",
+          "locator": "Ghana Journal of Linguistics 6.2 (2017), section 4.0, pp. 163–165",
+          "support": "Kodah describes media assisting politicians in distorting truth and discrediting opponents, then contrasts their propaganda role with independent watchdog journalism. His examples are novel-wide; he does not supply this chapter application."
+        },
+        {
+          "title": "A Man of the People — Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 12 Summary, final paragraph beginning One Sunday",
+          "support": "Reports Odili learning by radio that his father has lost office for anti-party activity, followed by additional taxes and a threat of arrest. The causal interpretation of retaliation is the card's inference from this sequence."
+        },
+        {
+          "title": "A Man of the People — Chapter 12 Summary & Analysis",
+          "author": "BookRags (unsigned study guide)",
+          "url": "https://www.bookrags.com/studyguide-a-man-of-the-people/chapanal012.html",
+          "locator": "Summary, publicly readable opening paragraph",
+          "support": "Places the opposition campaign launch at Odili's father's home, establishing the family setting used in this chapter application."
+        }
+      ]
     },
     {
-      "group": "The campaign arrives in Urua",
-      "passage": "After Max announces Odili's candidacy, an elder welcomes Urua's chance to benefit as Anata has benefited from Nanga.",
-      "evidence": "Urua's chance to benefit",
-      "themes": ["power", "postcolonial", "morality"],
-      "readingA": "The elder gives Odili a local claim to support, translating an unfamiliar party into community interest. Achebe shows why a challenger might gain a hearing even where the reform programme has not persuaded every listener.",
-      "readingB": "The comparison with Anata measures success by the distribution of favours rather than a change in government standards. The welcome therefore risks reproducing the very expectations that sustain Nanga's authority.",
-      "verdict": "Local enthusiasm supports the candidate more clearly than it supports Max's anti-corruption principles; the comparison makes that difference visible.",
-      "link": "The radio later ignores this public launch, so even compromised local support proves unable to secure recognition in the national account."
+      "kind": "scene",
+      "group": "Rejection turns into contempt",
+      "passage": "Edna rejects Odili's planned declaration of love and accuses him of collecting gossip for Mrs. Nanga. Later in the chapter, Odili writes an angry letter calling her uneducated and denying that he was ever interested in her.",
+      "evidence": "writes an angry letter calling her uneducated",
+      "themes": [
+        "gender",
+        "voice",
+        "morality"
+      ],
+      "locator": "Chapter 12, failed visit to Edna; later angry letter after the father's punishment",
+      "readingA": "Achebe sets Odili's declared romantic intention against the later letter's denial of interest. This contradiction in the first-person account exposes how wounded pride can turn affection into a claim of educational superiority over the woman who refuses him.",
+      "readingB": "The letter follows several defeats, including pressure on his father, so its anger is not solely a response to Edna. Her speech reaches readers through Odili's narration; the scene gives refusal a voice without fully explaining her position.",
+      "verdict": "The contrast between Odili's intended declaration of love and his later letter dismissing Edna as uneducated exposes the gendered contempt that emerges when his romantic hopes are frustrated.",
+      "link": "SuperSummary's Chapter 12 Summary verifies both the intended declaration and the hostile later letter. The independently opened Literature PADI chapter 12 summary corroborates Edna's accusation about spying for Mrs. Nanga; the argument about contradiction and educational superiority is original.",
+      "sources": [
+        {
+          "title": "A Man of the People — Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 12 Summary, paragraphs beginning The next day and One Sunday",
+          "support": "Reports Odili's plan to declare love, Edna's accusations, and his later angry letter describing her as uneducated and denying his interest. No novel wording is quoted by this card."
+        },
+        {
+          "title": "Chapter 10 to 13 Summary and Analysis of A Man of the People by Chinua Achebe",
+          "author": "Ridwan Adedeji",
+          "url": "https://literaturepadi.com.ng/2026/02/28/chapter-10-to-13-summary-and-analysis-of-a-man-of-the-people-by-chinua-achebe/",
+          "locator": "Chapter 12 Summary of A Man of the People, paragraph beginning Inspired by the partnership",
+          "support": "Corroborates the visit prompted by Max and Eunice's partnership and Edna's accusation that Odili is seeking information for Mrs. Nanga. Used as scene corroboration, not as scholarly criticism."
+        }
+      ]
     },
     {
-      "group": "Max explains Koko's money",
-      "passage": "In private, Max admits accepting a thousand pounds from Chief Koko while intending to continue his campaign.",
-      "evidence": "accepting a thousand pounds",
-      "themes": ["morality", "power"],
-      "readingA": "Max's admission breaks Odili's simple division between honest allies and corrupt enemies. Achebe places the disclosure after the encouraging launch, requiring readers to reconsider the financial basis of the success they have just witnessed.",
-      "readingB": "Max has taken the payment without granting Koko the withdrawal he wanted. His continued candidacy gives the transaction a resistant purpose, distinguishing tactical deception from straightforward surrender to the ruling party.",
-      "verdict": "Continuing the campaign defeats Koko's immediate intention, but it does not remove the dishonesty involved in obtaining the money.",
-      "link": "Nanga's Chapter 11 allegation becomes partly true: the payment happened, while the supposed withdrawal was a misleading account of its effect."
-    },
-    {
-      "group": "Max explains Koko's money",
-      "passage": "Max treats the signed withdrawal agreement as legally ineffective. Odili insists that the promise still carries a moral obligation.",
-      "evidence": "legally ineffective",
-      "themes": ["morality", "power"],
-      "readingA": "Max's professional knowledge lets him distinguish an enforceable agreement from a document that cannot compel withdrawal. Achebe gives the practical argument an informed advocate rather than presenting compromise as merely thoughtless greed.",
-      "readingB": "Odili judges the commitment by honesty rather than enforceability. The exchange exposes how legal expertise can help a reformer evade the standards of trust he would demand from established politicians.",
-      "verdict": "The disagreement concerns two different tests of conduct; legal safety answers the threat of enforcement, not Odili's ethical objection.",
-      "link": "The father's refusal to disown Odili in Chapter 13 offers a contrasting commitment maintained even when breaking it would bring material relief."
-    },
-    {
-      "group": "Max explains Koko's money",
-      "passage": "Max says the CPC needs money to compete against a ruling party supported by British and American financial interests.",
-      "evidence": "needs money to compete",
-      "themes": ["postcolonial", "power", "morality"],
-      "readingA": "Max connects a local ethical choice to unequal resources and foreign economic influence. Achebe widens the dispute beyond individual character, making political independence appear vulnerable to financial relationships that favour those already in office.",
-      "readingB": "The explanation also makes necessity a defence that could excuse increasingly questionable conduct. Readers may hear an accurate account of disadvantage while questioning who will decide when tactical compromise has gone too far.",
-      "verdict": "The funding imbalance strengthens Max's practical case, but the chapter supplies no clear boundary for the concessions his argument permits.",
-      "link": "The national radio's later preference for Nanga adds another unequal resource, confirming that the contest involves access as well as money."
-    },
-    {
-      "group": "Max explains Koko's money",
-      "passage": "Odili objects to Max's compromise, but also resents the larger sum offered to his friend than to himself.",
-      "evidence": "resents the larger sum",
-      "themes": ["voice", "morality"],
-      "readingA": "Odili's account exposes a wounded sense of value beneath his moral protest. Achebe uses the narrator's mixed response to prevent readers from accepting his judgement as wholly detached from rivalry and self-esteem.",
-      "readingB": "Admitting an unattractive reaction can also make the retrospective narrator more trustworthy. His account allows readers to separate a sound objection to bribery from the less admirable feelings accompanying it.",
-      "verdict": "The resentment compromises Odili's claim to purity, but its disclosure gives readers grounds to assess him rather than simply dismiss him.",
-      "link": "His earlier rejection of £250 remains a real refusal; the amount comparison changes its emotional meaning without turning it into acceptance."
-    },
-    {
-      "group": "Max explains Koko's money",
-      "passage": "Despite his objections, Odili continues campaigning with the resources Max has supplied from Koko's payment.",
-      "evidence": "continues campaigning with the resources",
-      "themes": ["morality", "power"],
-      "readingA": "Odili's continued participation exposes a gap between judgement and conduct. Achebe makes his ethical difficulty practical: rejecting Max's reasoning is easier than rejecting the transport and funding that keep his own challenge possible.",
-      "readingB": "Remaining in the campaign can express commitment to an urgent political purpose rather than approval of every funding decision. Withdrawing over the money would also reduce the resistance to a far stronger opponent.",
-      "verdict": "His dependence gives the objection consequences he does not fully resolve, so readers must judge his participation alongside his protest.",
-      "link": "The preceding excitement over the campaign vehicles now looks less innocent, while later state intimidation explains why those resources remain difficult to surrender."
-    },
-    {
-      "group": "Edna's rejection and the radio",
-      "passage": "Admiring Max and Eunice's closeness, Odili decides to visit Edna and declare his love rather than continue cautiously.",
-      "evidence": "Max and Eunice's closeness",
-      "themes": ["gender", "morality"],
-      "readingA": "The couple offers Odili a model of companionship joined to political purpose. Achebe places this admiration after the argument over money, showing that doubts about Max's conduct do not erase his appeal as a friend and partner.",
-      "readingB": "Odili may be borrowing confidence from someone else's relationship instead of considering Edna's circumstances. His decision centres on what he wants to declare, leaving her readiness to receive it uncertain.",
-      "verdict": "The affection motivates a sincere approach, but the abrupt move from example to action reveals the limits of his understanding.",
-      "link": "Edna's rejection immediately frustrates this hopeful comparison, making a secure partnership look less transferable than Odili had imagined."
-    },
-    {
-      "group": "Edna's rejection and the radio",
-      "passage": "Edna accuses Odili of seeking gossip for Mrs. Nanga and says her earlier respect for him depended on Chief Nanga.",
-      "evidence": "seeking gossip for Mrs. Nanga",
-      "themes": ["gender", "voice", "power"],
-      "readingA": "Edna's response overturns the encounter Odili expected to control. Achebe lets her account of his role interrupt his romantic intentions, reminding readers that his explanation of himself is not the only one available.",
-      "readingB": "The accusations also show how Nanga's household shapes the relationship's terms. Her reference to respect derived from Nanga makes his patronage a barrier to Odili's attempt to approach her independently.",
-      "verdict": "Her speech establishes refusal clearly, but Odili's viewpoint gives limited access to the pressures and information behind it.",
-      "link": "Her sympathetic letter in Chapter 11 makes the hostility surprising, encouraging readers to examine the change rather than assume her feelings were always fixed."
-    },
-    {
-      "group": "Edna's rejection and the radio",
-      "passage": "Edna's brother warns Odili that Dogo will return soon. Odili leaves the unsuccessful visit feeling deeply saddened.",
-      "evidence": "Dogo will return soon",
-      "themes": ["power", "gender"],
-      "readingA": "The warning brings Nanga's capacity for physical intimidation into an apparently private visit. Achebe links political and romantic rivalry through the same agent of force, making Odili's freedom to approach Edna materially insecure.",
-      "readingB": "The brother's intervention also gives Odili a route out of danger. Beside Edna's rejection, this practical warning complicates the household's response: hostility and concern for his safety need not come from the same person.",
-      "verdict": "The impending return makes coercive power more decisive than argument at the visit's end, while sadness registers its personal cost.",
-      "link": "Dogo's presence around Nanga in Chapter 11 and at the final rally makes the warning part of a continuing pattern of intimidation."
-    },
-    {
-      "group": "Edna's rejection and the radio",
-      "passage": "Odili carries a small portable radio and arranges his movements around news bulletins, even stopping his car to listen.",
-      "evidence": "stopping his car to listen",
-      "themes": ["voice", "power"],
-      "readingA": "The repeated listening makes political involvement an absorbing daily habit. Achebe uses concrete changes in Odili's routine to convey vigilance, allowing readers to feel how the campaign occupies time beyond speeches and meetings.",
-      "readingB": "The radio also reveals dependence on an institution Odili distrusts. His ability to receive information anywhere does not give him any control over which political actors the broadcaster recognises.",
-      "verdict": "The portable technology increases access to broadcasts while leaving the unequal production of those broadcasts untouched.",
-      "link": "The later report naming his father rewards this vigilance with alarming personal news, changing habitual attention into an urgent response."
-    },
-    {
-      "group": "Edna's rejection and the radio",
-      "passage": "Odili uses the radio's earphone to exclude his noisy companions, pretending it is faulty. He later restores their access after feeling mean and missing their comments.",
-      "evidence": "pretending it is faulty",
-      "themes": ["voice", "morality", "power"],
-      "readingA": "Odili's small deception exposes a hierarchy within the opposition: he privileges his informed listening over his guards' confused commentary. Achebe lets the narrator acknowledge that withholding information from loyal companions is a questionable use of control.",
-      "readingB": "Restoring the shared broadcasts shows affection as well as conscience. His enjoyment of their attacks on ministers suggests that political understanding involves solidarity and emotional response, not just accurate reception of facts.",
-      "verdict": "His reversal softens the exclusion, but the false explanation preserves his authority rather than openly admitting what he did.",
-      "link": "The national station's exclusion of the CPC gives the private episode an uncomfortable parallel, though the scale and political consequences differ."
-    },
-    {
-      "group": "Broadcast exclusion and family punishment",
-      "passage": "The station ignores Odili's telegram about the CPC's public launch, yet announces Nanga's campaign meeting before it has happened.",
-      "evidence": "before it has happened",
-      "themes": ["voice", "power"],
-      "readingA": "The contrast gives Odili's complaint a concrete basis: an accomplished opposition event receives less attention than a planned ruling-party event. Achebe makes control of public visibility part of the struggle, beyond direct bribery or violence.",
-      "readingB": "Odili's disappointment also exposes his desire for official recognition. His reasoning about the newsworthiness of a village meeting reveals hope persisting beneath the cynical attitude he adopts towards the broadcaster.",
-      "verdict": "The unequal treatment supports his charge of exclusion more firmly than his own enthusiasm for the launch would alone.",
-      "link": "The broadcast gives notice of the Nanga meeting Odili attends in Chapter 13, turning promotional coverage into a route towards his humiliation."
-    },
-    {
-      "group": "Broadcast exclusion and family punishment",
-      "passage": "Odili's detached listening ends when he hears his father's name and learns that the ruling party has removed him from office.",
-      "evidence": "he hears his father's name",
-      "themes": ["voice", "power"],
-      "readingA": "Achebe changes the narrator's attention abruptly when national politics enters his own household. The movement from weary listening to immediate action conveys shock through a change in behaviour rather than a lengthy explanation of feeling.",
-      "readingB": "The broadcast also demonstrates selective recognition: the station ignores the opposition's launch but readily publicises punishment connected with it. Odili's family becomes news when the ruling party defines it as disloyal.",
-      "verdict": "The personal name drives the emotional reversal, while the surrounding silence makes the announcement politically threatening as well.",
-      "link": "The father's earlier permission for the meeting now carries an official cost, challenging his assumption that hospitality can coexist safely with party office."
-    },
-    {
-      "group": "Broadcast exclusion and family punishment",
-      "passage": "When Odili brings the announcement, his father pauses over his meal, shrugs and continues eating instead of answering with alarm.",
-      "evidence": "shrugs and continues eating",
-      "themes": ["power", "voice"],
-      "readingA": "The ordinary meal contrasts with Odili's urgency and the broadcast's public condemnation. Achebe gives the father a bodily response that refuses to let dismissal immediately determine his dignity or interrupt domestic life.",
-      "readingB": "His composure may also underestimate the retaliation ahead. Odili expects a verbal response but must interpret the gesture himself, so readers see the father's attitude through a son's uncertain observation.",
-      "verdict": "The gesture convincingly conveys immediate indifference; the following tax demand tests whether that distance can survive material consequences.",
-      "link": "His refusal to disown Odili in Chapter 13 gives the calm response a stronger connection with enduring loyalty than with simple carelessness."
-    },
-    {
-      "group": "Broadcast exclusion and family punishment",
-      "passage": "The following day, a tax officer reassesses the father's income using his pension and an alleged business income that the household questions.",
-      "evidence": "an alleged business income",
-      "themes": ["power", "morality"],
-      "readingA": "The reassessment turns political displeasure into an apparently routine administrative act. Achebe follows public dismissal with financial pressure, showing how the state can punish a household through institutions that should apply general rules fairly.",
-      "readingB": "The family's question about the business makes the demand bewildering as well as costly. Readers encounter the assessment through those affected, rather than through an official explanation that could justify the additional income.",
-      "verdict": "Its timing and unexplained basis make retaliation the stronger reading, without requiring the narrator to expose a private order from Nanga.",
-      "link": "The father's earlier uninterrupted meal is followed by a demand that reaches his livelihood, making the escalation from symbolic to material punishment clear."
-    },
-    {
-      "group": "Broadcast exclusion and family punishment",
-      "passage": "The tax demand is backed by a threat of arrest, putting Odili's father at risk for sheltering the opposition campaign.",
-      "evidence": "a threat of arrest",
-      "themes": ["power", "morality"],
-      "readingA": "The threatened arrest closes the chapter's movement from political argument towards coercion. Achebe extends the consequences of Odili's challenge to a relative, making resistance depend on whether others can bear costs they did not choose.",
-      "readingB": "The pressure also exposes the weakness of established loyalty as protection. A ruling-party office-holder can become vulnerable once he permits family obligations to interfere with the demands of those in power.",
-      "verdict": "The father's vulnerability makes the conflict more disturbing than a contest between two willing candidates, because punishment spreads beyond the challenger.",
-      "link": "Chapter 13 offers relief in exchange for disowning Odili; the father's refusal makes family commitment an answer to this attempt at enforced obedience."
+      "kind": "primary",
+      "group": "From listener to target",
+      "passage": "news-thirst",
+      "evidence": "news-thirst",
+      "themes": [
+        "voice",
+        "power"
+      ],
+      "locator": "Chapter 12, Sunday radio bulletin. Cambridge 0408/03 specimen from 2028, Q1, PDF p. 2, paragraph beginning “There were two reasons”.",
+      "readingA": "The compound makes Odili sound almost amused by his own political appetite. He even parks the car to catch a bulletin. When the radio names his father, listening stops being a habit he can explain from a safe distance: the station now has the power to define his family in public.",
+      "readingB": "The appetite is not just vanity. Odili listens because the station ignores his party; monitoring what is left out has a political purpose. The broadcast about his father turns that justified suspicion into a personal shock.",
+      "verdict": "Achebe makes the news an appetite Odili chooses to satisfy; when the broadcast names his father, the observer finds his own family made into news.",
+      "link": "The specimen reproduces the novel; the companion mark scheme names the appetite image and the later shock as possible ways to answer the question about changing thoughts and feelings. The sentence above is an original response, not a prescribed answer.",
+      "sources": [
+        {
+          "title": "A Man of the People, extract in the World Literature specimen paper",
+          "author": "Chinua Achebe; extract reproduced by Cambridge International",
+          "url": "https://www.cambridgeinternational.org/Images/744049-2028-specimen-paper-3.pdf",
+          "locator": "0408/03, specimen for examination from 2028, Q1, PDF pp. 2–3.",
+          "support": "Reproduces the word, the narrator parking to listen, his complaint about coverage, and the bulletin naming his father."
+        },
+        {
+          "title": "World Literature 0408/03 specimen mark scheme",
+          "author": "Cambridge University Press & Assessment",
+          "url": "https://www.cambridgeinternational.org/Images/744046-2028-specimen-paper-3-mark-scheme.pdf",
+          "locator": "Specimen from 2028, PDF p. 6, Q1, AO3; p. 4 for holistic marking.",
+          "support": "Names the news-appetite image and the sudden shock as possible textual observations. It accepts other supported interpretations."
+        }
+      ],
+      "original": true
     }
   ],
   "question": "How does Achebe make the discussion of Max's decision to accept Koko's money so disturbing?",

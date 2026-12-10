@@ -24,3 +24,6 @@
 
 - [x] Eliminate the brief cover/index flash during page turns, including rapid hover reversals.
 - [x] Show the same portrait as the favicon in the top-left site header.
+
+- [x] Replace the old chapter quota with individually sourced, exam-usable primary, scene and critical evidence across all 13 chapters, including traceable decisions and worked analysis.
+- [x] Reveal chapters as physical folders, then sliding evidence controls, then one annotation, without losing existing notebooks or accessible navigation.

@@ -7,99 +7,66 @@ import {
   themeIds,
 } from "./catalog";
 
-const containsHan = /\p{Script=Han}/u;
-
-function wordCount(text: string) {
-  return text.trim().split(/\s+/).length;
-}
-
-describe("English close-reading library", () => {
-  it("contains at least 20 distinct English annotations in each of 13 chapters", () => {
+describe("Curated chapter evidence", () => {
+  it("offers a selective, attributed bank in all 13 chapters", () => {
     expect(scenes.map(s => s.chapter)).toEqual(
       Array.from({ length: 13 }, (_, i) => i + 1)
     );
-    expect(annotationCount).toBeGreaterThanOrEqual(260);
-    const passages = new Set<string>();
+    expect(annotationCount).toEqual(scenes.flatMap(s => s.blocks).length);
     for (const scene of scenes) {
-      expect(JSON.stringify(scene), `Chapter ${scene.chapter}`).not.toMatch(
-        containsHan
-      );
-      expect(scene.blocks.length).toBeGreaterThanOrEqual(20);
-      expect(new Set(scene.blocks.map(b => b.evidence)).size).toBe(
+      expect(scene.blocks.length).toBeGreaterThan(0);
+      expect(scene.blocks.length).toBeLessThanOrEqual(12);
+      expect(new Set(scene.blocks.map(b => b.passage)).size).toBe(
         scene.blocks.length
       );
-      expect(scene.question).toContain("?");
-      expect(scene.source).toMatch(/^https:\/\//);
-      expect(wordCount(scene.answer)).toBeGreaterThan(75);
-      expect(scene.checkpoints).toHaveLength(3);
       for (const b of scene.blocks) {
+        expect(["primary", "critic", "scene"]).toContain(b.kind);
+        expect(Boolean(b.original)).toBe(b.kind === "primary");
         expect(b.evidence.trim()).not.toBe("");
         expect(b.passage).toContain(b.evidence);
-        expect(passages.has(b.passage)).toBe(false);
-        passages.add(b.passage);
-        expect(b.readingA).not.toEqual(b.readingB);
-        for (const part of [b.readingA, b.readingB, b.verdict, b.link]) {
-          expect(wordCount(part)).toBeGreaterThan(10);
-        }
+        expect(b.locator.trim()).not.toBe("");
         expect(b.themes.length).toBeGreaterThan(0);
         expect(b.themes.every(t => themeIds.includes(t))).toBe(true);
+        expect(b.sources.length).toBeGreaterThanOrEqual(1);
+        for (const src of b.sources) {
+          expect(src.url).toMatch(/^https?:\/\//);
+          for (const s of [src.author, src.title, src.locator, src.support])
+            expect(s.trim()).not.toBe("");
+        }
+        for (const text of [b.readingA, b.readingB, b.verdict, b.link])
+          expect(text.length).toBeGreaterThan(20);
       }
     }
   });
-
-  it("organises each chapter into four consecutive sections", () => {
-    for (const scene of scenes) {
-      const sections = scene.blocks.reduce<{ title: string; count: number }[]>(
-        (all, block) => {
-          const last = all.at(-1);
-          if (last?.title === block.group) last.count++;
-          else all.push({ title: block.group, count: 1 });
-          return all;
-        },
-        []
-      );
-      expect(sections).toHaveLength(4);
-      expect(new Set(sections.map(s => s.title)).size).toBe(4);
-      for (const section of sections) {
-        expect(section.title.length).toBeGreaterThan(5);
-        expect(section.count).toBeGreaterThanOrEqual(5);
-      }
-    }
-  });
-
-  it("only labels the three verified opening fragments as direct quotations", () => {
+  it("retires the three contextless opening fragments as standalone flashcards", () => {
+    const rejected = [
+      "no one can deny",
+      "i have to admit this",
+      "a man of the people",
+    ];
     expect(
-      scenes.flatMap(scene =>
-        scene.blocks
-          .filter(b => b.original)
-          .map(b => [scene.chapter, b.passage])
+      scenes[0].blocks.some(b =>
+        rejected.includes(b.evidence.trim().toLowerCase())
       )
-    ).toEqual([
-      [1, "No one can deny"],
-      [1, "a man of the people"],
-      [1, "I have to admit this"],
-    ]);
-    for (const scene of scenes) {
-      for (let i = 0; i < scene.blocks.length; i++) {
-        const block = scene.blocks[i];
-        const discussion = chapterDiscussion(scene, i);
-        expect(discussion.evidence).toBe(block.evidence);
-        expect(discussion.passage.split("\n")).toEqual(
-          scene.blocks
-            .filter(b =>
-              block.original
-                ? b.original
-                : !b.original && b.group === block.group
-            )
-            .map(b => b.passage)
+    ).toBe(false);
+  });
+  it("sends the tutor one attributed piece of evidence, never a stitched quotation", () => {
+    for (const scene of scenes)
+      for (const [i, b] of scene.blocks.entries()) {
+        const d = chapterDiscussion(scene, i);
+        expect(d.evidence).toBe(b.evidence);
+        expect(d.passage).toBe(b.passage);
+        expect(d.kind).toBe(
+          b.kind === "primary"
+            ? "achebe-quotation"
+            : b.kind === "critic"
+              ? "critical-paraphrase"
+              : "study-paraphrase"
         );
-        expect(discussion.kind).toBe(
-          block.original ? "achebe-quotation" : "study-paraphrase"
-        );
-        expect(discussion.notebook?.key).toBe(`chapter:${scene.chapter}`);
-        expect(discussion.context).toContain(block.link);
+        expect(d.notebook?.key).toBe(`chapter:${scene.chapter}`);
+        expect(d.context).toContain(b.locator);
+        expect(d.context).toContain(b.sources[0].url);
       }
-    }
   });
 });
 

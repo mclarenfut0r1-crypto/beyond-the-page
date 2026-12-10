@@ -7,204 +7,124 @@
   "source": "https://www.supersummary.com/a-man-of-the-people/chapter-3-6/",
   "blocks": [
     {
-      "group": "Arranging Elsie's visit",
-      "passage": "After his night with Jean, Odili reassures the reader that he remains interested in Elsie. His account returns to the woman who helped draw him to Bori.",
-      "evidence": "reassures the reader that he remains interested in Elsie",
-      "themes": ["voice", "gender", "morality"],
-      "readingA": "Achebe places this reassurance after Odili's encounter with Jean, making his continued interest in Elsie seem defensive. The narrator anticipates a reader's objection and tries to manage the impression left by his behaviour.",
-      "readingB": "The return to Elsie also restores an earlier motive for visiting Bori. Odili's interest need not be invented, but the ordering shows how easily his attention moves between women.",
-      "verdict": "The reassurance establishes continuity more clearly than fidelity: his recent actions remain stronger evidence than his account of his intentions.",
-      "link": "His later description of Elsie as a casual partner weakens this reassuring opening and makes his Chapter 7 outrage harder to judge simply."
+      "kind": "scene",
+      "group": "Borrowed power at the hospital",
+      "passage": "Odili visits Elsie at her hospital in Nanga's ministerial limousine; arriving in the car gains him access to see her.",
+      "evidence": "arriving in the car gains him access",
+      "themes": [
+        "power",
+        "morality"
+      ],
+      "locator": "Chapter 6, Odili's hospital visit before the exhibition outing.",
+      "readingA": "Achebe makes a status object produce a practical advantage: the minister's car opens access for his guest. Odili's participation complicates the distance he wants to maintain from political privilege.",
+      "readingB": "The favour is small and no explicit payment or threat is reported. Its force lies in ordinary preferential access, rather than proof that Odili has become identical to Nanga.",
+      "verdict": "By allowing Nanga's limousine to secure Odili's hospital access, Achebe shows the narrator accepting a personal benefit from the political privilege he questions.",
+      "link": "The Chapter 6 Summary at https://www.supersummary.com/a-man-of-the-people/chapter-3-6/ explicitly connects admission to the limousine; BookRags independently confirms the hospital journey in the minister's car. The moral inference is this card's application.",
+      "sources": [
+        {
+          "title": "A Man of the People: Chapter 3–6 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-3-6/",
+          "locator": "Chapter 6 Summary, first paragraph.",
+          "support": "Reports that Odili was allowed to see Elsie because he travelled in Nanga's limousine; supports the access mechanism, not a claim of bribery."
+        },
+        {
+          "title": "A Man of the People: Chapter 6 Summary & Analysis",
+          "author": "BookRags (unsigned study guide)",
+          "url": "https://www.bookrags.com/studyguide-a-man-of-the-people/chapanal006.html",
+          "locator": "Summary, publicly readable opening paragraph.",
+          "support": "Confirms Odili's journey to Elsie's hospital in the minister's chauffeured limousine; the public extract does not specify the admission mechanism."
+        }
+      ]
     },
     {
-      "group": "Arranging Elsie's visit",
-      "passage": "Odili distinguishes the Elsie he has come to see from another Elsie at Jean's dinner party. The shared name requires him to sort out his own story.",
-      "evidence": "another Elsie at Jean's dinner party",
-      "themes": ["voice", "gender"],
-      "readingA": "The clarification helps readers follow a first-person account crowded with social encounters. Achebe gives Odili the practical task of distinguishing people, reminding us that the story depends on his selection and explanation.",
-      "readingB": "The shared name can also draw attention to the narrator's treatment of women. He sorts them by their place in his adventures, while their separate interests remain less developed than his desires.",
-      "verdict": "The clarification is useful narration, but its focus on Odili's connections invites scrutiny of whose experience receives space.",
-      "link": "His failure to learn Elsie's companion's name shortly afterwards sharpens the difference between identifying someone for readers and valuing her individually."
+      "kind": "primary",
+      "group": "Elsie reduced for male approval",
+      "passage": "good-time girl",
+      "evidence": "good-time girl",
+      "themes": [
+        "gender",
+        "voice",
+        "morality"
+      ],
+      "locator": "Chapter 6, Odili answers Nanga's question about his intentions towards Elsie; quotation reproduced in SuperSummary's Chapter 6 Summary.",
+      "readingA": "Odili's casual evaluative label defines Elsie through the pleasure she offers. His retrospective explanation connects the label to the men's exchange of sexual stories, exposing the pressure to perform detachment before Nanga.",
+      "readingB": "The description might reflect a genuinely casual relationship as well as bravado. It gives Odili's presentation to another man, not Elsie's own understanding or a reliable account of her character.",
+      "verdict": "Odili's label 'good-time girl', offered to Nanga after their sexual boasting, reduces Elsie to male entertainment and exposes how his desire for approval shapes his account of her.",
+      "link": "https://www.supersummary.com/a-man-of-the-people/chapter-3-6/ reproduces these exact words in its explicitly located Chapter 6 Summary. The surrounding explanation of audience and effect is original study prose, not additional novel quotation.",
+      "sources": [
+        {
+          "title": "A Man of the People: Chapter 3–6 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide), quoting Chinua Achebe",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-3-6/",
+          "locator": "Chapter 6 Summary, second paragraph; no edition supplied for the guide's page reference.",
+          "support": "Explicitly presents the two-word label as Odili's reply to Nanga and relates his presentation to their earlier discussion of romantic liaisons. Only this micro-quotation is reproduced."
+        },
+        {
+          "title": "A Man of the People: Chapter 6 Summary & Analysis",
+          "author": "BookRags (unsigned study guide)",
+          "url": "https://www.bookrags.com/studyguide-a-man-of-the-people/chapanal006.html",
+          "locator": "Summary, publicly readable opening paragraph.",
+          "support": "Independently confirms that Odili and Nanga exchange stories about women; corroborates context but does not verify the exact label."
+        }
+      ],
+      "original": true
     },
     {
-      "group": "Arranging Elsie's visit",
-      "passage": "Odili travels to Elsie's hospital in Nanga's ministerial limousine. Its arrival helps him gain access that an ordinary visitor would not receive.",
-      "evidence": "Nanga's ministerial limousine",
-      "themes": ["power", "morality"],
-      "readingA": "Achebe shows political privilege operating through a visible object rather than a direct order. The car carries Nanga's authority into the hospital, allowing Odili's private wishes to benefit from public status.",
-      "readingB": "Odili's willingness to describe this advantage can show that he recognises how the system works. Yet recognising special treatment does not stop him accepting it, so his critical awareness offers little resistance.",
-      "verdict": "His use of the privilege matters more than whether he notices it: access becomes a practical test of his independence.",
-      "link": "The comfort he accepts in Nanga's mansion now extends beyond the house, making his later moral separation from the minister less complete."
+      "kind": "critic",
+      "group": "Candour without moral independence",
+      "passage": "Pallavi Bhardwaj argues that Achebe makes Odili expose corruption while revealing his susceptibility to it, and that his admissions about his motives give him a measure of honesty.",
+      "evidence": "expose corruption while revealing his susceptibility to it",
+      "themes": [
+        "voice",
+        "morality",
+        "power"
+      ],
+      "locator": "Bhardwaj, The Development of Moral Values in A Man of the People, section III, Power and Corruption; applied here to Chapter 6's meeting with Jalio.",
+      "readingA": "In Chapter 6, Jalio forgets Odili, who then admits enjoying Nanga's rebuke of Jalio's self-designed clothes. The retrospective first-person disclosure makes the reader see private vanity assisting public authority. This is a chapter application of Bhardwaj's novel-wide lens.",
+      "readingB": "Reporting this unflattering motive also permits an honest judgement of himself. Bhardwaj's account allows candour to coexist with susceptibility; the single pleasure does not establish an inevitable future of corruption.",
+      "verdict": "Odili's admitted pleasure when Nanga reprimands Jalio after Jalio forgets him supports Bhardwaj's view that the narrator exposes his own susceptibility: injured pride makes political dominance attractive to him.",
+      "link": "Bhardwaj's signed journal article at https://www.ijcrt.org/papers/IJCRT2002190.pdf supports the novel-wide claim about honesty and susceptibility in section III. https://www.supersummary.com/a-man-of-the-people/chapter-3-6/ verifies the Chapter 6 motive and rebuke; Bhardwaj does not herself make this Jalio application.",
+      "sources": [
+        {
+          "title": "The Development of Moral Values in A Man of the People",
+          "author": "Pallavi Bhardwaj",
+          "url": "https://www.ijcrt.org/papers/IJCRT2002190.pdf",
+          "locator": "International Journal of Creative Research Thoughts, February 2020; section III, Power and Corruption, opening paragraph and paragraph on Odili's susceptibility.",
+          "support": "Bhardwaj credits Odili with admitting unclear motives and weak performances, then describes Achebe as exposing Odili's susceptibility to corruption alongside his criticism of it. This paraphrase uses those claims only, not the article's wider historical or plot assertions."
+        },
+        {
+          "title": "A Man of the People: Chapter 3–6 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-3-6/",
+          "locator": "Chapter 6 Summary, third paragraph.",
+          "support": "Reports Jalio's failure to remember Odili, Odili's secret pleasure in the rebuke, and Nanga's demand for a suit or national costume instead of Jalio's own design. Supports the scene; the critical connection is original."
+        }
+      ]
     },
     {
-      "group": "Arranging Elsie's visit",
-      "passage": "Elsie works as a nurse on night duty, and hospital staff wake her for Odili's visit. His privileged arrival interrupts the rest her work requires.",
-      "evidence": "hospital staff wake her for Odili's visit",
-      "themes": ["gender", "power", "morality"],
-      "readingA": "The interruption sets Elsie's working routine against Odili's convenience. Achebe allows the hospital setting to expose a cost of privilege: someone else's rest can be rearranged to accommodate the minister's guest.",
-      "readingB": "The visit may also suggest enthusiasm between people planning time together. Elsie's agreement to visit gives her some agency, even though the account foregrounds the ease with which Odili reaches her.",
-      "verdict": "Her agreement supports mutual interest, but it does not erase the unequal conditions under which the meeting becomes possible.",
-      "link": "The planned two-day stay moves Elsie from her workplace into Nanga's household, where the men's expectations increasingly frame the reader's view of her."
-    },
-    {
-      "group": "Arranging Elsie's visit",
-      "passage": "Elsie agrees to a two-day visit and to bring a companion for Nanga. Odili does not bother to learn the companion's name.",
-      "evidence": "does not bother to learn the companion's name",
-      "themes": ["gender", "morality", "voice"],
-      "readingA": "The unnamed companion is defined through the function she will serve for Nanga. Achebe makes Odili's omission revealing: he organises her participation without showing curiosity about her as a person.",
-      "readingB": "Her limited place in the narrative might partly reflect Odili's lack of direct contact with her. Even so, his account treats the arrangement as straightforward, exposing assumptions shared by the two men.",
-      "verdict": "The omission is most telling beside the deliberate arrangement; convenience receives attention that the woman's identity does not.",
-      "link": "When she cannot come, Nanga remains cheerful. Her absence tests a plan built around pairing women with men rather than around her wishes."
-    },
-    {
-      "group": "Literary hopes and masculine company",
-      "passage": "Odili initially welcomes the African writers' exhibition because he plans a novel about the arrival of white people in his district. He approaches the occasion as a possible writer.",
-      "evidence": "plans a novel about the arrival of white people in his district",
-      "themes": ["postcolonial", "voice"],
-      "readingA": "Odili's subject gives his literary ambition a historical purpose. Achebe presents writing as a possible way to interpret colonial arrival from a local perspective, rather than accepting outsiders' accounts of the district.",
-      "readingB": "The aspiration can also be part of Odili's preferred self-image as an educated interpreter. His interest in being a writer receives clearer expression than any sustained work on the proposed novel.",
-      "verdict": "The historical subject gives the ambition substance, but his behaviour at the exhibition tests how firmly he holds it.",
-      "link": "His later whispering with Elsie replaces attention to the literary occasion, making the gap between projected identity and present conduct visible."
-    },
-    {
-      "group": "Literary hopes and masculine company",
-      "passage": "Nanga brings home the speech for the African writers' exhibition, but asks about Elsie before reading it. Public preparation gives way to a private conversation.",
-      "evidence": "asks about Elsie before reading it",
-      "themes": ["power", "gender", "morality"],
-      "readingA": "The order of Nanga's attention makes cultural responsibility seem secondary to sexual interest. Achebe brings the official speech into a domestic setting, where the minister's priorities become less dignified than his public role suggests.",
-      "readingB": "The interruption also establishes an atmosphere of easy familiarity. Nanga draws Odili into personal conversation, and this friendliness helps explain why a young critic finds his company attractive.",
-      "verdict": "The displaced speech exposes weak preparation, while the conversational warmth explains how that weakness can escape serious challenge.",
-      "link": "Odili soon urges Nanga to read the speech, briefly reversing their educational hierarchy without breaking the friendship that encourages his own boasting."
-    },
-    {
-      "group": "Literary hopes and masculine company",
-      "passage": "Asked about his intentions, Odili presents his relationship with Elsie as casual. He adjusts his account to the minister's company.",
-      "evidence": "presents his relationship with Elsie as casual",
-      "themes": ["gender", "voice", "morality"],
-      "readingA": "Odili's description reduces Elsie's significance to avoid appearing emotionally committed. Achebe shows masculine approval influencing what the narrator says, so his treatment of a woman becomes part of his accommodation to power.",
-      "readingB": "The description might express genuine uncertainty about the relationship rather than simple dishonesty. His earlier reassurance of continued interest still leaves its seriousness unsettled, allowing incompatible expectations to develop.",
-      "verdict": "The change of audience is decisive: Odili explains that Nanga's company shapes his presentation, making performance a stronger emphasis than plain disclosure.",
-      "link": "Nanga later invokes this casual description during their Chapter 7 quarrel, turning Odili's attempt at belonging into evidence against his complaint."
-    },
-    {
-      "group": "Literary hopes and masculine company",
-      "passage": "Odili explains his dismissive account of Elsie through the men's earlier exchange of sexual stories. He wants to match Nanga's apparent experience.",
-      "evidence": "the men's earlier exchange of sexual stories",
-      "themes": ["voice", "gender", "power"],
-      "readingA": "The explanation exposes the pressure behind Odili's self-presentation. Achebe gives readers access to the gap between private feeling and spoken bravado, making the narrator's need for acceptance part of the scene's criticism.",
-      "readingB": "Explaining the pressure may also serve as retrospective self-defence. Odili can make his conduct seem an effect of Nanga's influence while retaining control over how much responsibility he admits.",
-      "verdict": "The confession increases our knowledge of his motives, but it does not make him an unwilling participant in the conversation.",
-      "link": "His pleasure in Jalio's humiliation later repeats the pattern: association with Nanga offers immediate satisfaction at another person's expense."
-    },
-    {
-      "group": "Literary hopes and masculine company",
-      "passage": "Odili persuades Nanga to read the prepared speech before they leave. For a moment, the guest presses the Minister of Culture to attend to his task.",
-      "evidence": "persuades Nanga to read the prepared speech",
-      "themes": ["voice", "power"],
-      "readingA": "This small intervention gives Odili some practical independence. Achebe allows him to value preparation even while he enjoys Nanga's company, preventing the chapter from reducing him to a passive admirer.",
-      "readingB": "The intervention also exposes how little preparation the official role appears to require from its holder. Odili helps the performance proceed rather than challenging whether Nanga deserves authority over literary culture.",
-      "verdict": "His advice is useful but limited: correcting a task leaves the larger hierarchy intact and may even support its public success.",
-      "link": "Jalio's flattering introduction later supplies another form of assistance, making Nanga's authority appear sustained by people who possess greater literary interest."
-    },
-    {
-      "group": "Meeting Jalio at the exhibition",
-      "passage": "Elsie's companion is ill and cannot join them, so only Elsie accompanies Odili and Nanga. The minister remains cheerful despite the altered arrangement.",
-      "evidence": "remains cheerful despite the altered arrangement",
-      "themes": ["power", "gender", "voice"],
-      "readingA": "Nanga's easy response sustains the sociable atmosphere when the plan changes. Achebe shows why Odili finds him difficult to resist: apparent disappointment does not interrupt the pleasure of his company.",
-      "readingB": "The cheerfulness also leaves Nanga's intentions unclear. With one companion absent, the original pairing no longer structures the outing, but Odili does not treat this change as a threat.",
-      "verdict": "The immediate effect is charm rather than open conflict; later events make the unexamined change in arrangements more significant.",
-      "link": "Chapter 7's encounter between Nanga and Elsie makes readers reconsider this relaxed journey without requiring them to assume a settled plan here."
-    },
-    {
-      "group": "Meeting Jalio at the exhibition",
-      "passage": "At the exhibition, the writer and society president Jalio fails to remember Odili from an earlier meeting. Odili feels slighted before the ceremony begins.",
-      "evidence": "Jalio fails to remember Odili",
-      "themes": ["voice", "morality"],
-      "readingA": "The forgotten meeting brings Odili's vanity into his encounter with literary culture. Achebe places a personal grievance before the public proceedings, so readers can trace how wounded pride colours his subsequent judgement.",
-      "readingB": "Jalio's failure may also suggest the distance between an aspiring writer and an established cultural figure. Odili wants recognition from someone whose position represents the world he hopes to enter.",
-      "verdict": "The slight explains his reaction but does not justify it; his pleasure in the coming rebuke reveals what he makes of the disappointment.",
-      "link": "His earlier interest in the exhibition centred on writing a novel. Here the wish to be acknowledged begins to displace that intellectual purpose."
-    },
-    {
-      "group": "Meeting Jalio at the exhibition",
-      "passage": "Nanga tells Jalio to wear a suit or national dress rather than his own design. The minister takes charge of the writer's public appearance.",
-      "evidence": "a suit or national dress rather than his own design",
-      "themes": ["power", "postcolonial", "voice"],
-      "readingA": "Achebe lets a dispute over clothing expose cultural authority in everyday form. The Minister of Culture decides how a writer should represent himself, placing official respectability above individual invention.",
-      "readingB": "Nanga may be enforcing the expectations of a formal occasion rather than rejecting artistic independence generally. The choice between two accepted styles gives his demand a practical explanation, even as its delivery asserts rank.",
-      "verdict": "The demand concerns appearance, but that limit makes the power visible: Jalio must satisfy political expectations before receiving public recognition.",
-      "link": "Jalio's flattering introduction follows the rebuke, making readers question how freely the ceremony's praise expresses the writer's own judgement."
-    },
-    {
-      "group": "Meeting Jalio at the exhibition",
-      "passage": "Jalio has designed his own outfit instead of choosing one of Nanga's approved styles. His individual experiment clashes with official categories of acceptable dress.",
-      "evidence": "designed his own outfit",
-      "themes": ["postcolonial", "voice", "power"],
-      "readingA": "Jalio's clothing can represent cultural invention beyond a simple choice between Western and national forms. Achebe makes an artist's experiment encounter a minister who prefers already recognisable signs of respectability.",
-      "readingB": "The outfit may also be a claim to distinction within literary society. A reader need not admire the design to recognise that Jalio is trying to control the image through which others encounter him.",
-      "verdict": "The conflict is strongest as a struggle over self-presentation; the design alone does not prove the quality or independence of Jalio's writing.",
-      "link": "The audience member's imported wool later offers a different route to distinction, shifting the reader's attention from invention to purchased prestige."
-    },
-    {
-      "group": "Meeting Jalio at the exhibition",
-      "passage": "Odili quietly enjoys Nanga's rebuke of Jalio because the writer has forgotten him. He welcomes an assertion of power that repairs his injured pride.",
-      "evidence": "quietly enjoys Nanga's rebuke of Jalio",
-      "themes": ["morality", "voice", "power"],
-      "readingA": "Achebe makes Odili's private satisfaction compromise his claim to intellectual independence. The narrator sides emotionally with the minister's authority when it punishes someone who has failed to recognise him.",
-      "readingB": "His admission also gives readers evidence against his preferred image of himself. By reporting an unattractive response, Odili can appear candid even while exposing the weakness of his judgement.",
-      "verdict": "Candour makes the account more revealing, not the reaction more admirable: readers can trust the disclosure while questioning the disclosed motive.",
-      "link": "His Chapter 7 anger likewise begins in personal humiliation. This earlier response prepares readers to distinguish a genuine grievance from a consistently principled opposition to Nanga."
-    },
-    {
-      "group": "Public praise and private distraction",
-      "passage": "Jalio introduces Nanga to the audience with compliments after being reprimanded about his clothes. Public praise follows a private assertion of rank.",
-      "evidence": "Public praise follows a private assertion of rank",
-      "themes": ["power", "voice"],
-      "readingA": "The sequence makes ceremonial praise look less spontaneous. Achebe lets readers see the unequal encounter before hearing about the introduction, so the minister's public standing rests beside evidence of his treatment of the artist.",
-      "readingB": "Jalio's compliments may be conventional hospitality rather than a surrender of conviction. A society president has reasons to welcome an official guest even after an unpleasant exchange.",
-      "verdict": "Convention explains the praise, but the preceding rebuke changes its effect: readers know more about the relationship than the audience's formal introduction reveals.",
-      "link": "Odili then turns to whispering with Elsie, leaving the official occasion to proceed while his account concentrates on activities outside its approved focus."
-    },
-    {
-      "group": "Public praise and private distraction",
-      "passage": "As Jalio's introduction gives way to Nanga's speech, Odili whispers with Elsie instead of listening closely. His private interest interrupts his attention to the literary event.",
-      "evidence": "whispers with Elsie instead of listening closely",
-      "themes": ["voice", "gender", "morality"],
-      "readingA": "Achebe shifts the narrative's attention away from official speech through Odili's distraction. The first-person viewpoint reduces the ceremony's importance for readers because its observer is absorbed in a private exchange.",
-      "readingB": "The distraction also tests Odili's earlier literary ambition. His failure to listen says something about his priorities, even if Nanga's authority over the event deserves criticism independently.",
-      "verdict": "The strongest irony comes from the change in Odili's attention, not from assuming that every part of the unheard speech is worthless.",
-      "link": "Chapter 7's promise of front-page coverage contrasts with his inattention: a speech need not hold this narrator's interest to gain extensive public reach."
-    },
-    {
-      "group": "Public praise and private distraction",
-      "passage": "While whispering, Odili points out Jean and John seated in front of him and Elsie. The exhibition brings his recent private experiences into the same social space.",
-      "evidence": "Jean and John seated in front of him and Elsie",
-      "themes": ["voice", "gender", "postcolonial"],
-      "readingA": "The seating arrangement places Odili's different social relationships close together. Achebe lets the public gathering carry memories of Jean's party, making the exhibition less separate from the narrator's personal adventures than its formal purpose suggests.",
-      "readingB": "The foreign guests also show how cultural events connect local officials with international social circles. Odili notices those connections, but his conversation with Elsie keeps their immediate significance personal.",
-      "verdict": "Their presence supports both readings; the narrator's choice to identify them during a whisper gives the private emphasis greater force.",
-      "link": "The imported fabric he notices next broadens the foreign connection from familiar visitors to the status symbols displayed within the audience."
-    },
-    {
-      "group": "Public praise and private distraction",
-      "passage": "Odili notices that a finely dressed man's robes still display a manufacturer's label identifying wool made in England. Imported origin remains visible within the elegant outfit.",
-      "evidence": "wool made in England",
-      "themes": ["postcolonial", "voice", "power"],
-      "readingA": "Achebe juxtaposes an exhibition of African writers with clothing that advertises English manufacture. The detail raises a question about cultural confidence when foreign origin remains a conspicuous source of prestige.",
-      "readingB": "The observation also depends on Odili's socially critical eye. He selects a potentially comic detail while ignoring much of the speech, so his intelligence appears alongside a tendency to judge other people's display.",
-      "verdict": "The juxtaposition carries the satire more securely than any claim about the wearer's private motives; the visible label gives readers the contrast.",
-      "link": "Nanga's demand for proper national dress now looks less straightforward, since an accepted-looking robe can carry an unmistakably imported marker of value."
-    },
-    {
-      "group": "Public praise and private distraction",
-      "passage": "The man with the English wool label also wears a gold chain. Odili's account finishes the exhibition scene by attending to visible wealth rather than literary discussion.",
-      "evidence": "also wears a gold chain",
-      "themes": ["power", "voice", "postcolonial"],
-      "readingA": "The chain adds material display to the imported fabric, directing attention towards status in the audience. Achebe ends this portion of the occasion with an observer of wealth rather than an account of writing's achievement.",
-      "readingB": "The chain itself may be ordinary ornament; its satirical force depends on the neighbouring label and Odili's selective attention. The narrator turns a person into a set of appearances that readers can judge.",
-      "verdict": "The accumulation and placement of the details matter more than the jewellery alone, keeping both social display and narrative bias in view.",
-      "link": "The next chapter's payment to the editor makes money's influence more explicit, moving readers from the display of prestige to the purchase of favourable publicity."
+      "kind": "scene",
+      "group": "English prestige at African exhibition",
+      "passage": "During the African writers' exhibition, Odili notices a finely dressed audience member whose robes retain a manufacturer's tape identifying English-made wool.",
+      "evidence": "robes retain a manufacturer's tape identifying English-made wool",
+      "themes": [
+        "postcolonial",
+        "voice"
+      ],
+      "locator": "Chapter 6, audience observation during Nanga's speech at the African writers' exhibition.",
+      "readingA": "Achebe juxtaposes a celebration of African writing with a conspicuous marker of English manufacture. Odili's selective attention to this material detail turns the ceremony into a scene of competing cultural prestige.",
+      "readingB": "Imported cloth does not establish the wearer's political beliefs. The comic contrast may target ostentatious display more narrowly, and Odili's distraction makes his observation a partial view of the event.",
+      "verdict": "The English manufacturer's tape on a spectator's robes creates an ironic contrast with the African writers' exhibition, suggesting that foreign-made goods retain prestige within a celebration of local culture.",
+      "link": "The final paragraph of the Chapter 6 Summary at https://www.supersummary.com/a-man-of-the-people/chapter-3-6/ verifies the tape, imported wool and exhibition setting. The juxtaposition and competing-prestige argument are original applications; the passage is not primary wording.",
+      "sources": [
+        {
+          "title": "A Man of the People: Chapter 3–6 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-3-6/",
+          "locator": "Chapter 6 Summary, final paragraph.",
+          "support": "Describes the manufacturer's tape remaining on a finely dressed man's robes and identifying wool made in England, while Odili whispers during the speech. Supports the concrete visual fact and narrative context, not the wearer's motives."
+        }
+      ]
     }
   ],
   "question": "How does Achebe make the writers' exhibition an ironic moment in the novel?",

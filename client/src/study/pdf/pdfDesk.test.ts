@@ -179,13 +179,24 @@ describe("PDF generation, rendering and source-preserving export", () => {
     });
     try {
       const viewer = await loading.promise;
-      const firstPage = await viewer.getPage(1);
-      const text = (await firstPage.getTextContent()).items
-        .map((item: any) => item.str)
-        .join(" ");
-      expect(text).not.toContain("I have to admit this");
-      expect(text).not.toContain('"No one"');
-      expect(text).toContain("original study guide");
+      for (let page = 1; page <= viewer.numPages; page++) {
+        const source = await viewer.getPage(page);
+        const items = (await source.getTextContent()).items;
+        const text = items.map((item: any) => item.str).join(" ");
+        expect(text).not.toContain("I have to admit this");
+        expect(text).not.toContain('"No one"');
+        expect(text).toContain("original study guide");
+        expect(text).toContain("secondary critical arguments");
+        for (const item of items as any[]) {
+          if (item.str.trim())
+            expect(item.transform[5]).toBeGreaterThanOrEqual(30);
+        }
+        for (const block of scenes[page - 1].blocks) {
+          if (block.kind === "primary" && block.passage.length > 20) {
+            expect(text).not.toContain(block.passage.replace(/\s+/g, " "));
+          }
+        }
+      }
     } finally {
       await loading.destroy();
     }

@@ -1,14 +1,10 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import {
   ArrowLeft,
   ArrowRight,
   ArrowUpRight,
   BookOpen,
-  ChevronDown,
-  Highlighter,
-  Layers3,
-  Link2,
-  MessageCircle,
+  ChevronRight,
   NotebookPen,
   Printer,
   Sparkles,
@@ -16,7 +12,6 @@ import {
 import {
   chapterDiscussion,
   chapterName,
-  openingAttribution,
   scenes,
   themes,
   themeIds,
@@ -24,457 +19,541 @@ import {
   type Theme,
   type Discussion,
   type Note,
+  type Block,
 } from "./catalog";
-import { Evidence, ExtLink, Tag } from "./ui";
+import { Tag } from "./ui";
+import { ReaderEvidence, evidenceLabel } from "./ReaderEvidence";
+import "./reader.css";
 
 const number = (n: number) => String(n).padStart(2, "0");
+export function isReaderReady(block: Block) {
+  return (
+    ["primary", "scene", "critic"].includes(block.kind) &&
+    !!block.locator &&
+    Array.isArray(block.sources) &&
+    block.sources.length > 0
+  );
+}
+const reducedMotion = () =>
+  window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+export function focusReader(id: string) {
+  requestAnimationFrame(() => {
+    const target = document.getElementById(id);
+    target?.focus({ preventScroll: true });
+    target?.scrollIntoView({ block: "nearest", behavior: "instant" });
+  });
+}
+function ReadingContent({ block }: { block: Block }) {
+  return (
+    <>
+      <section className="reader-analysis">
+        <span className="reader-section-number">01</span>
+        <div>
+          <h3>Close analysis</h3>
+          <p>{block.readingA}</p>
+        </div>
+      </section>
+      <section className="reader-analysis">
+        <span className="reader-section-number">02</span>
+        <div>
+          <h3>Limits of this reading</h3>
+          <p>{block.readingB}</p>
+        </div>
+      </section>
+      <section className="reader-model">
+        <span>In an exam</span>
+        <h3>A model sentence</h3>
+        <p>{block.verdict}</p>
+      </section>
+      <section className="reader-sources">
+        <div className="reader-section-kicker">The source trail</div>
+        <h3>What supports this reading?</h3>
+        <p>{block.link}</p>
+        <ol>
+          {block.sources.map((source, i) => (
+            <li key={`${source.url}:${i}`}>
+              <span className="reader-source-number">{number(i + 1)}</span>
+              <div>
+                <a href={source.url} target="_blank" rel="noreferrer">
+                  {source.title}
+                  <ArrowUpRight size={15} aria-hidden="true" />
+                </a>
+                <p className="reader-source-credit">
+                  {source.author} · {source.locator}
+                </p>
+                <p>
+                  <strong>Supports:</strong> {source.support}
+                </p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    </>
+  );
+}
 
 export function Reader({
   scene,
   filter,
   setFilter,
   onChapter,
+  onOverview,
   onTutor,
   onNote,
   onEdit,
   notes,
-  initialBlock = 0,
+  initialBlock = null,
   onEvidenceChange,
 }: {
-  scene: Scene;
+  scene: Scene | null;
   filter: Theme | null;
   setFilter: (filter: Theme | null) => void;
   onChapter: (n: number) => void;
+  onOverview: () => void;
   onTutor: (d: Discussion) => void;
   onNote: (quote: string, themes: Theme[], at: number) => void;
   onEdit: (note: Note) => void;
   notes: Note[];
-  initialBlock?: number;
-  onEvidenceChange: (index: number) => void;
+  initialBlock?: number | null;
+  onEvidenceChange: (index: number | null) => void;
 }) {
-  const [selected, setSelected] = useState(initialBlock);
-  const [tab, setTab] = useState<"read" | "link">("read");
-  const [context, setContext] = useState(false);
-  const [showInline, setShowInline] = useState(initialBlock > 0 || !!filter);
-  const visible = scene.blocks
-    .map((block, i) => ({ block, i }))
-    .filter(({ block }) => !filter || block.themes.includes(filter));
-  const groupNames = [...new Set(scene.blocks.map(b => b.group))];
-  const sel = visible.find(({ i }) => i === selected) ?? visible[0];
-  const chosen = sel?.block;
-  const groupItems = visible.filter(
-    ({ block }) => block.group === chosen?.group
+  // An explicit deep link may open a card. Ordinary chapter selection never does.
+  const [selected, setSelected] = useState<number | null>(() =>
+    scene &&
+    initialBlock != null &&
+    scene.blocks[initialBlock] &&
+    isReaderReady(scene.blocks[initialBlock])
+      ? initialBlock
+      : null
   );
-  const position = visible.findIndex(({ i }) => i === sel?.i);
-  const prev = position > 0 ? visible[position - 1] : undefined;
-  const next = position >= 0 ? visible[position + 1] : undefined;
-  const hasOriginals = scene.blocks.some(b => b.original);
-  const selectedIndex = sel?.i;
+  const [openingChapter, setOpeningChapter] = useState<number | null>(null);
+  const [openingEvidence, setOpeningEvidence] = useState<number | null>(null);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const pending = useRef(false);
+  useEffect(
+    () => () => {
+      if (timer.current) clearTimeout(timer.current);
+    },
+    []
+  );
   useEffect(() => {
-    if (selectedIndex !== undefined) onEvidenceChange(selectedIndex);
-  }, [selectedIndex, onEvidenceChange]);
-
-  function changeBlock(i: number, reveal = true, scroll = false) {
-    setSelected(i);
-    setTab("read");
-    setShowInline(reveal);
-    if (scroll && window.matchMedia("(max-width: 710px)").matches) {
-      window.requestAnimationFrame(() => {
-        const target = document.getElementById(
-          `chapter-${scene.chapter}-evidence-${i}`
-        );
-        target?.querySelector("button")?.focus({ preventScroll: true });
-        target?.scrollIntoView({ block: "start" });
-      });
+    if (scene)
+      focusReader(
+        selected == null ? "reader-chapter-title" : "reader-detail-title"
+      );
+  }, []);
+  useEffect(() => {
+    onEvidenceChange(selected);
+  }, [selected, onEvidenceChange]);
+  const chosen = scene && selected != null ? scene.blocks[selected] : undefined;
+  const stage = !scene ? 1 : chosen ? 3 : 2;
+  const readyCount = scene?.blocks.filter(isReaderReady).length ?? 0;
+  const visible =
+    scene?.blocks
+      .map((block, i) => ({ block, i }))
+      .filter(
+        ({ block }) =>
+          isReaderReady(block) && (!filter || block.themes.includes(filter))
+      ) ?? [];
+  function openFolder(n: number) {
+    if (pending.current) return;
+    pending.current = true;
+    setOpeningChapter(n);
+    timer.current = setTimeout(() => onChapter(n), reducedMotion() ? 0 : 420);
+  }
+  function openEvidence(i: number) {
+    if (pending.current) return;
+    pending.current = true;
+    setOpeningEvidence(i);
+    timer.current = setTimeout(
+      () => {
+        setSelected(i);
+        setOpeningEvidence(null);
+        pending.current = false;
+        focusReader("reader-detail-title");
+      },
+      reducedMotion() ? 0 : 260
+    );
+  }
+  function backToEvidence() {
+    const previous = selected;
+    setSelected(null);
+    if (previous != null && scene) {
+      if (filter && !scene.blocks[previous].themes.includes(filter))
+        setFilter(null);
+      focusReader(`reader-evidence-${scene.chapter}-${previous}`);
     }
   }
-
-  const analysis = chosen && sel && (
-    <>
-      <div className="inspector-label">
-        <div className="eyebrow">
-          <Highlighter size={14} /> Annotation {number(sel.i + 1)}{" "}
-          <span>/ {number(scene.blocks.length)}</span>
-        </div>
-        <div className="annotation-steps" aria-label="Browse annotations">
-          <button
-            type="button"
-            className="icon-button"
-            aria-label="Previous annotation"
-            disabled={!prev}
-            onClick={() => prev && changeBlock(prev.i, true, true)}
-          >
-            <ArrowLeft size={15} />
-          </button>
-          <button
-            type="button"
-            className="icon-button"
-            aria-label="Next annotation"
-            disabled={!next}
-            onClick={() => next && changeBlock(next.i, true, true)}
-          >
-            <ArrowRight size={15} />
-          </button>
-        </div>
-      </div>
-      <div className="annotation-source">
-        {chosen.original ? "Achebe quotation" : "Study detail"}
-      </div>
-      <div className="inspector-quote">
-        {chosen.original ? `“${chosen.evidence}”` : chosen.evidence}
-      </div>
-      <div className="tags">
-        {chosen.themes.map(id => (
-          <Tag id={id} key={id} />
-        ))}
-      </div>
-      <p className="ao-micro">
-        AO1 Evidence <span>→</span> AO2 / AO3 Meaning and method <span>→</span>{" "}
-        AO4 Judgement
-      </p>
-      <div className="inspect-tabs" aria-label="Annotation views">
-        <button
-          type="button"
-          aria-pressed={tab === "read"}
-          className={tab === "read" ? "active" : ""}
-          onClick={() => setTab("read")}
-        >
-          <Layers3 size={15} /> Two readings
-        </button>
-        <button
-          type="button"
-          aria-pressed={tab === "link"}
-          className={tab === "link" ? "active" : ""}
-          onClick={() => setTab("link")}
-        >
-          <Link2 size={15} /> In context
-        </button>
-      </div>
-      {tab === "read" ? (
-        <div className="readings">
-          <div className="reading">
-            <b>A</b>
-            <div>
-              <h4>One reading</h4>
-              <p>{chosen.readingA}</p>
-            </div>
-          </div>
-          <div className="reading second">
-            <b>B</b>
-            <div>
-              <h4>Another reading</h4>
-              <p>{chosen.readingB}</p>
-            </div>
-          </div>
-          <div className="comparison">
-            <h4>Weigh the two readings</h4>
-            <p>{chosen.verdict}</p>
-          </div>
-          <button
-            type="button"
-            className="text-button connection-action"
-            onClick={() => setTab("link")}
-          >
-            See how it connects <ArrowRight size={14} />
-          </button>
-        </div>
-      ) : (
-        <div className="connections">
-          <div className="connect-label">
-            <Link2 size={15} /> What changes here?
-          </div>
-          <p>{chosen.link}</p>
-          <div className="context-tip">
-            <strong>Before this chapter</strong>
-            <p>{scene.before}</p>
-            <strong>After this chapter</strong>
-            <p>{scene.after}</p>
-          </div>
-        </div>
-      )}
-      <div className="inspect-actions">
-        <button
-          className="button primary"
-          onClick={() => onTutor(chapterDiscussion(scene, sel.i))}
-        >
-          <Sparkles size={16} /> Ask the AI tutor
-        </button>
-        <button
-          className="button outline"
-          onClick={() => onNote(chosen.evidence, chosen.themes, sel.i)}
-        >
-          <NotebookPen size={16} /> Add my note
-        </button>
-      </div>
-    </>
-  );
+  function backToRack() {
+    const chapter = scene?.chapter;
+    onOverview();
+    if (chapter) focusReader(`reader-folder-${chapter}`);
+  }
   return (
-    <div className="reader" id="reader">
-      <div className="reader-top">
-        <div>
-          <div className="eyebrow">
-            <BookOpen size={15} /> {chapterName(scene.chapter)}
-            <span className="upper-sep">/</span> {scene.blocks.length}{" "}
-            annotations
-          </div>
-          <h2>{scene.title}</h2>
-          <p>{scene.description}</p>
-        </div>
-        <button
-          className={`button outline context-toggle ${context ? "active" : ""}`}
-          aria-expanded={context}
-          onClick={() => setContext(!context)}
-        >
-          Chapter context <ChevronDown size={15} />
-        </button>
-      </div>
-      {context && (
-        <div className="context-strip">
-          <section>
-            <strong>Before this chapter</strong>
-            <p>{scene.before}</p>
-          </section>
-          <section>
-            <strong>After this chapter</strong>
-            <p>{scene.after}</p>
-          </section>
-        </div>
-      )}
-      <div className="filter-row">
-        <span>
-          <Highlighter size={15} /> Filter by theme
-        </span>
-        <div className="tags">
-          <button
-            className={`theme-tag all-tag ${!filter ? "chosen" : ""}`}
-            onClick={() => {
-              setFilter(null);
-              setTab("read");
-            }}
-            aria-pressed={!filter}
-          >
-            All themes
+    <section
+      className="reader reader-sequential"
+      id="reader"
+      data-reader-stage={stage}
+      aria-label="Close reading desk"
+    >
+      <nav className="reader-breadcrumbs" aria-label="Reading path">
+        {scene ? (
+          <button type="button" onClick={backToRack}>
+            <ArrowLeft size={14} /> All chapters
           </button>
-          {themeIds.map(id => (
-            <Tag
-              id={id}
-              key={id}
-              pressed={filter === id}
-              onClick={() => {
-                setFilter(filter === id ? null : id);
-                setTab("read");
-              }}
-            />
-          ))}
-        </div>
-      </div>
-      <nav className="annotation-index" aria-label="Sections of this chapter">
-        {groupNames.map((group, i) => {
-          const matching = visible.filter(({ block }) => block.group === group);
-          const first = matching[0];
-          const current = chosen?.group === group;
-          return (
-            <button
-              key={group}
-              type="button"
-              aria-pressed={current}
-              disabled={!first}
-              onClick={() => first && !current && changeBlock(first.i, false)}
-            >
-              <span>{number(i + 1)}</span>
-              <strong>{group}</strong>
-              <small>
-                {matching.length} {matching.length === 1 ? "note" : "notes"}
-              </small>
-            </button>
-          );
-        })}
+        ) : (
+          <span aria-current="step">All chapters</span>
+        )}
+        {scene && (
+          <>
+            <ChevronRight size={13} aria-hidden="true" />
+            {chosen ? (
+              <button type="button" onClick={backToEvidence}>
+                {chapterName(scene.chapter)}
+              </button>
+            ) : (
+              <span aria-current="step">{chapterName(scene.chapter)}</span>
+            )}
+          </>
+        )}
+        {chosen && (
+          <>
+            <ChevronRight size={13} aria-hidden="true" />
+            <span aria-current="step">Annotation {number(selected! + 1)}</span>
+          </>
+        )}
+        <span className="reader-stage-label">{number(stage)} / 03</span>
       </nav>
-      {filter && (
-        <p className="annotation-results" role="status">
-          Showing {visible.length} of {scene.blocks.length} annotations.
-        </p>
-      )}
-      {chosen ? (
-        <div className="read-grid">
-          <article className="passage-card" aria-label={chosen.group}>
-            <div className="passage-head">
-              <span>
-                <BookOpen size={15} /> {chosen.group}
-              </span>
-              <span>
-                {number(groupItems[0].i + 1)}–
-                {number(groupItems[groupItems.length - 1].i + 1)}
-              </span>
-            </div>
-            <div className="passage-body">
-              <p className="locator">
-                Select a blue highlight to see its annotation. Study paraphrases
-                are labelled separately from Achebe quotations.
-              </p>
-              {groupItems.map(({ block, i }) => (
-                <div
-                  className="evidence-row"
-                  key={i}
-                  id={`chapter-${scene.chapter}-evidence-${i}`}
-                >
-                  <span className="line-number">{number(i + 1)}</span>
-                  <div>
-                    <p className="annotation-source">
-                      {block.original ? "Achebe quotation" : "Study paraphrase"}
-                    </p>
-                    <p className="passage-text">
-                      {block.original && "“"}
-                      <Evidence
-                        text={block.passage}
-                        evidence={block.evidence}
-                        color={filter ?? block.themes[0]}
-                        active={sel?.i === i}
-                        onClick={() =>
-                          changeBlock(i, sel?.i !== i || !showInline)
-                        }
-                      />
-                      {block.original && "”"}
-                    </p>
-                    <div className="tags excerpt-tags">
-                      {block.themes.map(t => (
-                        <Tag key={t} id={t} />
-                      ))}
-                    </div>
-                    {showInline && sel?.i === i && (
-                      <div className="inspector inline-inspector">
-                        {analysis}
-                      </div>
-                    )}
-                  </div>
-                </div>
-              ))}
-              <div className="passage-footer">
-                {hasOriginals && <span>{openingAttribution}</span>}
-                <span>
-                  The paraphrases describe events and structure. Use your copy
-                  of the novel for exact wording.
-                </span>
-                <ExtLink href={scene.source}>Chapter reference</ExtLink>
+      {!scene ? (
+        <>
+          <header className="reader-rack-header">
+            <div>
+              <div className="reader-section-kicker">
+                The reading room · A Man of the People
               </div>
+              <h2 id="reader-rack-title" tabIndex={-1}>
+                Thirteen chapters.
+                <br />
+                <em>One detail at a time.</em>
+              </h2>
             </div>
-          </article>
-          <aside
-            className="inspector desktop-inspector"
-            aria-label="Annotation details"
+            <p>
+              Choose a chapter folder. Then pull out a piece of evidence to read
+              its annotation.
+            </p>
+          </header>
+          <div
+            className={`reader-folder-rack${openingChapter ? " is-selecting" : ""}`}
+            aria-label="Chapter folders"
           >
-            {analysis}
-          </aside>
-        </div>
+            <ol>
+              {scenes.map((s, i) => (
+                <li
+                  key={s.chapter}
+                  style={
+                    {
+                      "--folder-i": i,
+                      "--folder-tone":
+                        i % 3 === 0
+                          ? "#c6c3bc"
+                          : i % 3 === 1
+                            ? "#b4b2ad"
+                            : "#d2cfc7",
+                    } as CSSProperties
+                  }
+                >
+                  <button
+                    type="button"
+                    id={`reader-folder-${s.chapter}`}
+                    data-chapter={s.chapter}
+                    className={`reader-folder${openingChapter === s.chapter ? " is-opening" : ""}`}
+                    aria-label={`${chapterName(s.chapter)}: ${s.title}`}
+                    onClick={() => openFolder(s.chapter)}
+                    onKeyDown={e => {
+                      let next = i;
+                      if (e.key === "ArrowDown" || e.key === "ArrowRight")
+                        next = Math.min(scenes.length - 1, i + 1);
+                      else if (e.key === "ArrowUp" || e.key === "ArrowLeft")
+                        next = Math.max(0, i - 1);
+                      else if (e.key === "Home") next = 0;
+                      else if (e.key === "End") next = scenes.length - 1;
+                      else return;
+                      e.preventDefault();
+                      document
+                        .getElementById(`reader-folder-${scenes[next].chapter}`)
+                        ?.focus();
+                    }}
+                  >
+                    <span className="reader-folder__tab">
+                      CHAPTER {number(s.chapter)}
+                    </span>
+                    <span className="reader-folder__face">
+                      <span className="reader-folder__number">
+                        {number(s.chapter)}
+                      </span>
+                      <span className="reader-folder__title">{s.title}</span>
+                      <span className="reader-folder__open" aria-hidden="true">
+                        Open folder <ArrowUpRight size={18} />
+                      </span>
+                    </span>
+                    <span className="reader-folder__edge" aria-hidden="true" />
+                  </button>
+                </li>
+              ))}
+            </ol>
+            <div className="reader-rack-foot">
+              <span>CHINUA ACHEBE / 1966</span>
+              <span>Choose with touch, click or keyboard</span>
+            </div>
+          </div>
+        </>
       ) : (
-        <div className="passage-card empty small">
-          <MessageCircle size={24} />
-          <strong>No annotations in this chapter match this theme.</strong>
-          <button className="text-button" onClick={() => setFilter(null)}>
-            Show all themes
-          </button>
-        </div>
-      )}
-      {notes.length > 0 && (
-        <div className="chapter-notes">
-          <h4>My notes on this chapter</h4>
-          {notes.map(n => (
-            <button
-              className="note-preview"
-              key={n.id}
-              onClick={() => onEdit(n)}
+        <>
+          {!chosen ? (
+            <>
+              <header className="reader-chapter-header">
+                <span className="reader-chapter-number">
+                  {number(scene.chapter)}
+                </span>
+                <div>
+                  <div className="reader-section-kicker">
+                    Chapter folder · {readyCount} evidence{" "}
+                    {readyCount === 1 ? "tab" : "tabs"}
+                  </div>
+                  <h2 id="reader-chapter-title" tabIndex={-1}>
+                    {scene.title}
+                  </h2>
+                  <p>{scene.description}</p>
+                </div>
+              </header>
+              <details className="reader-context">
+                <summary>Place this chapter in the novel</summary>
+                <div>
+                  <section>
+                    <h3>Before</h3>
+                    <p>{scene.before}</p>
+                  </section>
+                  <section>
+                    <h3>After</h3>
+                    <p>{scene.after}</p>
+                  </section>
+                </div>
+              </details>
+              <div
+                className="reader-filter"
+                aria-label="Filter evidence by theme"
+              >
+                <span>Follow a theme</span>
+                <button
+                  type="button"
+                  className="reader-all-themes"
+                  aria-pressed={!filter}
+                  onClick={() => setFilter(null)}
+                >
+                  All themes
+                </button>
+                {themeIds.map(id => (
+                  <Tag
+                    key={id}
+                    id={id}
+                    pressed={filter === id}
+                    onClick={() => setFilter(filter === id ? null : id)}
+                  />
+                ))}
+              </div>
+              <div className="reader-shelf-label">
+                <span>Choose your evidence</span>
+                <span>Slide sideways or press to open</span>
+              </div>
+              {filter && (
+                <p className="reader-filter-status" role="status">
+                  {visible.length} of {readyCount} evidence tabs ·{" "}
+                  {themes[filter].en}
+                </p>
+              )}
+              <div
+                className={`reader-evidence-shelf${openingEvidence != null ? " is-selecting" : ""}`}
+              >
+                {visible.map(({ block, i }) => (
+                  <ReaderEvidence
+                    key={i}
+                    block={block}
+                    index={i}
+                    chapter={scene.chapter}
+                    opening={openingEvidence === i}
+                    onOpen={() => openEvidence(i)}
+                  />
+                ))}
+              </div>
+              {!visible.length && (
+                <div className="reader-empty">
+                  <p>
+                    {readyCount
+                      ? "No evidence tabs match this theme in this chapter."
+                      : "The sourced evidence for this chapter is being prepared. Your saved chapter notes remain available below."}
+                  </p>
+                  {readyCount > 0 && (
+                    <button type="button" onClick={() => setFilter(null)}>
+                      Show all evidence
+                    </button>
+                  )}
+                </div>
+              )}
+            </>
+          ) : (
+            <article
+              className="reader-focused"
+              aria-labelledby="reader-detail-title"
             >
-              <NotebookPen size={16} />
-              <span>
-                <strong>{n.quote}</strong>
-                {n.text}
-              </span>
-              <ArrowUpRight size={14} />
+              <header className="reader-detail-header">
+                <div className="reader-detail-stamp">
+                  {number(selected! + 1)}
+                  <span>ANNOTATION</span>
+                </div>
+                <div>
+                  <div className="reader-section-kicker">
+                    {evidenceLabel(chosen.kind)}
+                  </div>
+                  <h2 id="reader-detail-title" tabIndex={-1}>
+                    {chosen.group}
+                  </h2>
+                  <p className="reader-detail-locator">{chosen.locator}</p>
+                </div>
+              </header>
+              <div
+                className={`reader-detail-evidence reader-detail-evidence--${chosen.kind}`}
+              >
+                <span>Evidence</span>
+                <p>
+                  {chosen.kind === "primary"
+                    ? `“${chosen.passage}”`
+                    : chosen.passage}
+                </p>
+              </div>
+              <div className="reader-detail-tags">
+                {chosen.themes.map(id => (
+                  <Tag key={id} id={id} />
+                ))}
+              </div>
+              <ReadingContent block={chosen} />
+              <div className="reader-detail-actions">
+                <button
+                  type="button"
+                  className="button primary"
+                  onClick={() =>
+                    onNote(chosen.evidence, chosen.themes, selected!)
+                  }
+                >
+                  <NotebookPen size={16} /> Add my note
+                </button>
+                <button
+                  type="button"
+                  className="button outline"
+                  onClick={() => onTutor(chapterDiscussion(scene, selected!))}
+                >
+                  <Sparkles size={16} /> Discuss with the tutor
+                </button>
+                <button
+                  type="button"
+                  className="text-button"
+                  onClick={backToEvidence}
+                >
+                  <ArrowLeft size={15} /> Back to evidence
+                </button>
+              </div>
+            </article>
+          )}
+          {notes.length > 0 && (
+            <details className="reader-saved-notes">
+              <summary>
+                <NotebookPen size={16} /> My chapter notes{" "}
+                <span>{notes.length}</span>
+              </summary>
+              <p>Saved text stays here even when a guide card has changed.</p>
+              {notes.map(n => (
+                <button
+                  type="button"
+                  key={n.id}
+                  className="reader-note"
+                  onClick={() => onEdit(n)}
+                >
+                  <span>
+                    <strong>{n.quote}</strong>
+                    <span>{n.text}</span>
+                  </span>
+                  <ArrowUpRight size={16} />
+                </button>
+              ))}
+            </details>
+          )}
+          <footer className="reader-chapter-footer">
+            <button
+              type="button"
+              className="text-button"
+              onClick={() => window.print()}
+            >
+              <Printer size={15} /> Print chapter study sheet
             </button>
-          ))}
-        </div>
-      )}
-      <div className="chapter-pager">
-        <button
-          className="button outline"
-          disabled={scene.chapter === 1}
-          onClick={() => onChapter(scene.chapter - 1)}
-        >
-          <ArrowLeft size={15} /> Previous chapter
-        </button>
-        <span>
-          {scene.chapter} / {scenes.length}
-        </span>
-        <button
-          className="button outline"
-          disabled={scene.chapter === scenes.length}
-          onClick={() => onChapter(scene.chapter + 1)}
-        >
-          Next chapter <ArrowRight size={15} />
-        </button>
-      </div>
-      <div className="review-print-row">
-        <button className="text-button" onClick={() => window.print()}>
-          <Printer size={15} /> Print all chapter notes / PDF
-        </button>
-      </div>
-      <article className="annotations-print">
-        <h1>
-          {chapterName(scene.chapter)} · {scene.title}
-        </h1>
-        <p>
-          A Man of the People · Chinua Achebe · Cambridge IGCSE World Literature
-          (0408)
-        </p>
-        {hasOriginals && <p>{openingAttribution}</p>}
-        <p>
-          Entries labelled “Study paraphrase” are teaching material. Quote from
-          your own copy of the novel.
-        </p>
-        <h2>Chapter context</h2>
-        <p>{scene.before}</p>
-        <p>{scene.after}</p>
-        {groupNames.map(group => (
-          <section key={group}>
-            <h2>{group}</h2>
+            <div>
+              <button
+                type="button"
+                aria-label="Previous chapter"
+                disabled={scene.chapter === 1}
+                onClick={() => onChapter(scene.chapter - 1)}
+              >
+                <ArrowLeft size={17} />
+              </button>
+              <span>
+                {number(scene.chapter)} / {number(scenes.length)}
+              </span>
+              <button
+                type="button"
+                aria-label="Next chapter"
+                disabled={scene.chapter === scenes.length}
+                onClick={() => onChapter(scene.chapter + 1)}
+              >
+                <ArrowRight size={17} />
+              </button>
+            </div>
+          </footer>
+          <article className="annotations-print">
+            <h1>
+              {chapterName(scene.chapter)} · {scene.title}
+            </h1>
+            <p>A Man of the People · Chinua Achebe</p>
+            <h2>Chapter context</h2>
+            <p>{scene.before}</p>
+            <p>{scene.after}</p>
             {scene.blocks.map(
               (b, i) =>
-                b.group === group && (
-                  <div className="annotation-print-block" key={i}>
-                    <small>
-                      {number(i + 1)} ·{" "}
-                      {b.original ? "Achebe quotation" : "Study paraphrase"}
-                    </small>
-                    <blockquote>
-                      {b.original ? `“${b.passage}”` : b.passage}
-                    </blockquote>
-                    <small>{b.themes.map(t => themes[t].en).join(" · ")}</small>
-                    <h3>One reading</h3>
-                    <p>{b.readingA}</p>
-                    <h3>Another reading</h3>
-                    <p>{b.readingB}</p>
-                    <h3>Weigh the two readings</h3>
-                    <p>{b.verdict}</p>
-                    <h3>In context</h3>
-                    <p>{b.link}</p>
-                  </div>
+                isReaderReady(b) && (
+                  <section className="annotation-print-block" key={i}>
+                    <h2>
+                      {number(i + 1)} · {b.group}
+                    </h2>
+                    <p>
+                      {evidenceLabel(b.kind)} · {b.locator}
+                    </p>
+                    <p>{b.kind === "primary" ? `“${b.passage}”` : b.passage}</p>
+                    <ReadingContent block={b} />
+                  </section>
                 )
             )}
-          </section>
-        ))}
-        {notes.length > 0 && (
-          <section>
-            <h2>My notes</h2>
-            {notes.map(n => (
-              <div className="annotation-print-block" key={n.id}>
-                <blockquote>{n.quote}</blockquote>
-                <p>{n.text}</p>
-              </div>
-            ))}
-          </section>
-        )}
-        <p>Chapter reference: {scene.source}</p>
-      </article>
-    </div>
+            {notes.length > 0 && (
+              <section>
+                <h2>My saved notes</h2>
+                {notes.map(n => (
+                  <div className="annotation-print-block" key={n.id}>
+                    <p>{n.quote}</p>
+                    <p>{n.text}</p>
+                  </div>
+                ))}
+              </section>
+            )}
+          </article>
+        </>
+      )}
+    </section>
   );
 }

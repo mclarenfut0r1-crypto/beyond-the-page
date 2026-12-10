@@ -7,204 +7,147 @@
   "source": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
   "blocks": [
     {
-      "group": "Return to Anata and the boycott",
-      "passage": "Odili returns to Anata despite Max and Eunice's invitation to remain in Bori for Christmas. His arrival brings him into the commotion surrounding Josiah's shop.",
-      "evidence": "despite Max and Eunice's invitation",
-      "themes": ["morality", "power"],
-      "readingA": "Odili's departure keeps his private revenge moving when friendship offers an alternative destination. Achebe places a choice of company before the village confrontation, encouraging readers to consider what Odili is leaving behind as well as what he pursues.",
-      "readingB": "The immediate encounter with communal anger redirects attention from Odili's grievance to another person's exploitation. His return therefore introduces a public moral test before he can resume his private scheme.",
-      "verdict": "The ordering supports the second emphasis most clearly: Josiah's offence interrupts the expected continuation of Odili's revenge.",
-      "link": "Max's political invitation in Chapter 8 makes the return consequential; the boycott now raises the question of how ordinary people might resist wrongdoing."
+      "kind": "primary",
+      "group": "Who owns the limit",
+      "passage": "enough for the owner to notice",
+      "evidence": "enough for the owner to notice",
+      "themes": [
+        "power",
+        "morality",
+        "voice"
+      ],
+      "locator": "Chapter 9, villagers' condemnation of Josiah after the theft of Azoge's walking stick; public BookRags Chapter 9 Summary, first paragraph.",
+      "readingA": "The proverb makes detection a threshold: the offence becomes intolerable when the injured owner recognises it. The subsequent boycott expands ownership into collective authority. Achebe compresses Josiah's business failure before returning to Odili's evening visit, giving exploitation a completed consequence beside an unfinished revenge scheme.",
+      "readingB": "The threshold also admits an uncomfortable tolerance of smaller or unnoticed dishonesty. The village's successful boycott concerns a recognisable local offence; it does not establish that equally effective resistance operates at national scale.",
+      "verdict": "Achebe's proverb makes public recognition the limit of tolerated greed, and the boycott turns that recognition into the loss of Josiah's livelihood.",
+      "link": "BookRags verifies the exact words and Chapter 9 location. Azodo independently quotes the proverb and records the boycott's outcome in note 29. The account supports theft, recognition, and lost custom; the comparison with Odili's unfinished revenge is this card's structural application.",
+      "sources": [
+        {
+          "title": "A Man of the People — Chapter 9 Summary & Analysis",
+          "author": "BookRags (unsigned study guide)",
+          "url": "https://www.bookrags.com/studyguide-a-man-of-the-people/chapanal009.html",
+          "locator": "Summary, first paragraph, public preview",
+          "support": "Attributes the proverb to a villager, identifies the theft of the blind beggar's walking stick, and describes the refusal to use Josiah's shop. The six-word selection is an exact substring of its novel quotation."
+        },
+        {
+          "title": "Censorship out Classroom Instruction in: A Case Study of Chinua Achebe's A Man of the People",
+          "author": "Ada Uzoamaka Azodo",
+          "url": "https://pdfs.semanticscholar.org/3d26/66b3b02c98a36fdd177cff037178c88bae08.pdf",
+          "locator": "US-China Education Review B 10(4), April 2020, p. 151, Josiah-Azoge imagery discussion; p. 152, note 29",
+          "support": "Independently reproduces the proverb in its discussion of Josiah's rapaciousness. Note 29 records ruin within a week and closure before the month ends. The article's novel-page citation is not used here."
+        },
+        {
+          "title": "A Man of the People — Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 9 Summary, first and second paragraphs",
+          "support": "Places Josiah's completed downfall before Odili's visit on the evening of his return, supporting the scene order used in the structural reading."
+        }
+      ],
+      "original": true
     },
     {
-      "group": "Return to Anata and the boycott",
-      "passage": "Josiah steals the walking stick of Azoge, a blind beggar, hoping to gain an advantage for his business. His pursuit of profit depends on taking something another person needs.",
-      "evidence": "the walking stick of Azoge",
-      "themes": ["morality", "power"],
-      "readingA": "The victim's blindness gives the theft a concrete human cost: Josiah seeks commercial benefit from an object used for independence. Achebe makes greed visible through a small transaction rather than requiring a ministerial scandal to establish exploitation.",
-      "readingB": "A familiar local trader supplies a disturbing counterpart to Nanga. Readers can recognise the desire to turn another person's disadvantage into personal advancement outside the formal institutions of government.",
-      "verdict": "The walking stick makes the immediate ethical injury stronger than the political analogy, which depends on the surrounding narrative.",
-      "link": "Odili's subsequent plan to use Edna against Nanga invites comparison with Josiah's treatment of another person as a means to an advantage."
+      "kind": "scene",
+      "group": "A borrowed sender",
+      "passage": "At Edna's home, Odili falsely says Nanga sent him to enquire about her sick mother. His claimed errand conceals his plan to pursue Edna in revenge against Nanga.",
+      "evidence": "Odili falsely says Nanga sent him",
+      "themes": [
+        "morality",
+        "power",
+        "gender"
+      ],
+      "locator": "Chapter 9, Odili's conversation with Edna at Odo's home, before the hospital journey.",
+      "readingA": "Dramatic irony separates Edna's information from the reader's knowledge of Odili's revenge plan. His false attribution borrows his opponent's credibility to secure access, so opposition to Nanga does not free him from manipulative conduct.",
+      "readingB": "The mother's illness is real, and Odili subsequently offers useful transport. That practical assistance can earn qualified sympathy without making the invented sender truthful.",
+      "verdict": "By making Odili invoke Nanga as the sender of a false enquiry, Achebe shows the narrator using the authority he resents to advance his private revenge.",
+      "link": "SuperSummary's Chapter 9 Summary directly records the invented sender and the revenge purpose. Innes's published summary identifies political and sexual jealousy as linked novel-wide concerns; applying that linkage to this deception is our reading, not her chapter-specific claim.",
+      "sources": [
+        {
+          "title": "A Man of the People — Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 9 Summary, second and third paragraphs",
+          "support": "Records Odili's concealed revenge motive, Odo's report of illness, and Odili's claim that Nanga sent him. Supplies scene facts, not exact novel wording."
+        },
+        {
+          "title": "Courting the voters: A Man of the People, in Chinua Achebe",
+          "author": "Catherine Lynnette Innes",
+          "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/CB9BF710CF11A66BCBF917C6A380955A/9780511554407c5_p83-101_CBO.pdf/courting_the_voters_a_man_of_the_people.pdf",
+          "locator": "Chapter 5, publicly readable Summary, first paragraph; Cambridge University Press, online 4 April 2011",
+          "support": "Identifies interlinked political and sexual jealousy among this novel's concerns. The public summary supports that general lens, not a claim about this particular lie."
+        }
+      ]
     },
     {
-      "group": "Return to Anata and the boycott",
-      "passage": "Azoge notices that his own stick has been replaced and raises the alarm. Josiah's attempt to deceive him becomes a public matter.",
-      "evidence": "Azoge notices that his own stick has been replaced",
-      "themes": ["voice", "power", "morality"],
-      "readingA": "Azoge's recognition gives the exploited man an active role in exposing the offence. His blindness does not prevent knowledge of his own possessions, and his protest initiates the response that threatens Josiah's livelihood.",
-      "readingB": "The protest also depends on being heard by others. Achebe's sequence moves from individual discovery to collective action, suggesting that knowledge alone becomes effective only when a community responds to it.",
-      "verdict": "Recognition and public protest work together: Azoge identifies the injury, while the crowd supplies the pressure he cannot exert alone.",
-      "link": "The later boycott turns his alarm into material consequences, allowing readers to trace resistance from a vulnerable individual's voice to coordinated refusal."
+      "kind": "scene",
+      "group": "Hunger versus his inference",
+      "passage": "After the crash ruins the meal she prepared for her hospitalised mother, Edna worries about her mother's hunger. Odili interprets her distress as shame about family poverty, then offers replacement food and disinfectant for her grazed knee.",
+      "evidence": "Odili interprets her distress as shame about family poverty",
+      "themes": [
+        "voice",
+        "gender",
+        "morality"
+      ],
+      "locator": "Chapter 9, bicycle accident's aftermath, after the meal spills and before the hospital visit continues.",
+      "readingA": "First-person narration places Edna's expressed worry beside Odili's unconfirmed explanation. Her earlier preparation of the meal gives hunger a concrete narrative basis. The offered remedies show responsiveness while his interpretation exposes the limit of his access to her thoughts.",
+      "readingB": "Odili may notice a material embarrassment Edna leaves unstated. His inference could be sensitive rather than merely self-important, but the scene gives her practical concern firmer support; the remedies remain offers, not proof of completed moral reform.",
+      "verdict": "By setting Edna's concern for her mother's meal against Odili's poverty explanation, Achebe lets readers test the narrator's judgement even as his offer of repair invites sympathy.",
+      "link": "SuperSummary locates preparation, hunger, poverty inference, injury, and the two remedies within Chapter 9. These are scene references in original prose. The contrast between expressed concern and inferred motive supplies our account of limited first-person knowledge.",
+      "sources": [
+        {
+          "title": "A Man of the People — Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 9 Summary, third and fourth paragraphs",
+          "support": "Reports Edna preparing hospital food, the ruined meal, her worry about hunger, Odili's suspicion about poverty, and his offers of food and disinfectant. It does not independently confirm her private motive."
+        },
+        {
+          "title": "A Man of the People — Odili Pursues Edna Summary and Analysis",
+          "author": "GradeSaver (unsigned study guide)",
+          "url": "https://www.gradesaver.com/a-man-of-the-people/study-guide/summary-odili-pursues-edna",
+          "locator": "Summary, opening paragraph; Analysis, first paragraph",
+          "support": "Independently corroborates the bicycle accident and its effect on Odili's confidence. It does not supply the hunger-versus-poverty detail, which is supported by the chapter-located SuperSummary account."
+        }
+      ]
     },
     {
-      "group": "Return to Anata and the boycott",
-      "passage": "Josiah barricades himself inside his shop while people outside curse him. The place where he normally attracts customers becomes a refuge from their anger.",
-      "evidence": "barricades himself inside his shop",
-      "themes": ["power", "morality"],
-      "readingA": "The separation between trader and crowd reverses the shop's ordinary relationship with the village. Achebe turns a commercial meeting place into a scene of exclusion, making Josiah's dependence on those outside immediately visible.",
-      "readingB": "The crowd's anger can also make readers uneasy about the force of public judgement. Josiah's retreat shows how swiftly a community can isolate someone, even before its economic punishment has taken effect.",
-      "verdict": "The known theft gives this anger a clear cause, but the barricade keeps the threatening aspect of collective power in view.",
-      "link": "The refusal to buy that follows changes the crowd's response from an immediate confrontation into sustained pressure on Josiah's business."
-    },
-    {
-      "group": "Return to Anata and the boycott",
-      "passage": "The villagers stop buying from him, and Josiah's business is ruined. He eventually closes his shop and bar and leaves the village.",
-      "evidence": "The villagers stop buying from him",
-      "themes": ["power", "morality"],
-      "readingA": "The boycott gives moral disapproval an enforceable consequence. Achebe shows villagers using ordinary purchasing decisions to withdraw the support on which Josiah depends; resistance succeeds without an official intervention.",
-      "readingB": "The account moves ahead to Josiah's departure before returning to Odili's visit that evening. This completed punishment offers an unusually clear outcome against which the unresolved, compromised revenge plot can be judged.",
-      "verdict": "The economic mechanism explains the punishment, while the compressed account of its outcome gives the episode its structural force.",
-      "link": "Josiah returns in Chapter 10 seeking a place in Odili's campaign; his damaged reputation makes Odili's own public respectability a new test."
-    },
-    {
-      "group": "Mrs Nanga's welcome and Odili's pretext",
-      "passage": "That evening Odili hires a bicycle and visits Mrs Nanga. He hopes to give his account of the quarrel before Nanga's version reaches her.",
-      "evidence": "before Nanga's version reaches her",
-      "themes": ["voice", "morality"],
-      "readingA": "Odili understands that whoever first explains the quarrel may influence Mrs Nanga's judgement. Achebe makes the competition over reputation explicit, reminding readers that the narrator is himself interested in controlling how events are understood.",
-      "readingB": "His wish to be heard can also seem reasonable after his humiliating departure. Seeking another listener gives him a chance to contest Nanga's authority rather than accepting the minister's account as the only available explanation.",
-      "verdict": "The timing reveals both legitimate self-defence and strategic presentation; his subsequent concealment of revenge makes the latter harder to overlook.",
-      "link": "His claim at Edna's home that Nanga sent him contrasts sharply with his earlier wish to establish a version independent of Nanga."
-    },
-    {
-      "group": "Mrs Nanga's welcome and Odili's pretext",
-      "passage": "Mrs Nanga receives Odili warmly when he visits her in Anata. His quarrel with her husband has not yet made the household inaccessible to him.",
-      "evidence": "receives Odili warmly",
-      "themes": ["morality", "gender", "power"],
-      "readingA": "The welcome distinguishes Mrs Nanga's immediate conduct from her husband's behaviour towards Odili. Achebe gives the household more than one social response, allowing readers to recognise hospitality without transferring their hostility to Nanga onto everyone connected with him.",
-      "readingB": "For Odili, that hospitality provides access he intends to exploit. A reader who knows his revenge plan can see how kindness makes deception easier, so the welcome increases his obligation rather than excusing his conduct.",
-      "verdict": "Her warmth is genuine within the encounter, but the unequal knowledge of his purpose gives it dramatic irony.",
-      "link": "Mrs Nanga's hostile farewell in Chapter 10 reverses this reception once Odili openly challenges her husband, exposing the household's political loyalties."
-    },
-    {
-      "group": "Mrs Nanga's welcome and Odili's pretext",
-      "passage": "Odili is looking for a way to mention Edna when Mrs Nanga brings her up herself. An opening he hoped to engineer arrives through ordinary conversation.",
-      "evidence": "Mrs Nanga brings her up herself",
-      "themes": ["voice", "morality"],
-      "readingA": "The conversational coincidence helps Odili without requiring him to announce his purpose. Achebe lets readers watch a hidden intention benefit from someone else's unsuspecting contribution, making the scene's apparent ease morally uncomfortable.",
-      "readingB": "The detail also limits Odili's mastery of events. Although he prepares a strategy, another person's initiative determines the opportunity, foreshadowing the greater interruption of his plans during the bicycle journey.",
-      "verdict": "The opening serves his scheme, yet its unplanned arrival shows that success need not prove superior judgement or control.",
-      "link": "The accident later takes conversational initiative away from him again; Chapter 10 begins with his prepared remarks still difficult to deliver."
-    },
-    {
-      "group": "Mrs Nanga's welcome and Odili's pretext",
-      "passage": "Mrs Nanga and her son Eddy tell Odili where he can find Edna. Nanga's own family helps him locate the woman he hopes to use for revenge.",
-      "evidence": "her son Eddy tell Odili where he can find Edna",
-      "themes": ["power", "morality", "gender"],
-      "readingA": "The directions show how family trust can carry Odili towards his target. Achebe makes the revenge plan depend on a network belonging to the opponent himself, so Odili's supposed independence is already compromised by borrowed access.",
-      "readingB": "The ordinary helpfulness of mother and son makes his plan look more troubling than a direct confrontation with Nanga. Neither has caused his humiliation, yet both unknowingly assist a scheme aimed at their family relationship.",
-      "verdict": "Their practical assistance exposes the scheme's reach beyond the two rivals; the personal grievance is drawing uninformed people into its consequences.",
-      "link": "Odili next invokes Nanga's name at Edna's home, extending his use of the minister's connections from directions to a false explanation."
-    },
-    {
-      "group": "Mrs Nanga's welcome and Odili's pretext",
-      "passage": "Odili says he wants Edna to spend a year teaching before entering Nanga's household. His stated concern for her future conceals his plan to retaliate against Nanga.",
-      "evidence": "spend a year teaching",
-      "themes": ["gender", "morality", "power"],
-      "readingA": "Teaching offers Edna time and an activity beyond the proposed marriage. Achebe gives Odili's suggestion a potentially valuable content, making his intervention harder to dismiss than a wholly empty excuse.",
-      "readingB": "The concealed purpose means that Edna's future is being discussed for someone else's benefit. Odili adopts the position of adviser while privately treating her as an instrument, repeating the authority over women he resents in Nanga.",
-      "verdict": "The proposal's possible benefit does not settle its morality; Edna's own response and freedom to choose would be decisive.",
-      "link": "Their argument about marriage in Chapter 10 tests the assumption that advice presented as protective will be welcomed by the person receiving it."
-    },
-    {
-      "group": "Edna's home and the hospital journey",
-      "passage": "Odili speaks briefly with Edna's father, Odo, and learns that her mother is ill in hospital. His search for Edna enters a household occupied with an immediate family need.",
-      "evidence": "her mother is ill in hospital",
-      "themes": ["morality", "gender"],
-      "readingA": "The illness redirects the scene from Odili's imagined conquest to the family's practical circumstances. Achebe introduces a need that exists independently of the rivalry, requiring readers to see Edna within relationships Odili's plan has neglected.",
-      "readingB": "Odo remains the first person Odili speaks to at the home. That order shows access to Edna passing through a father, placing the apparently personal visit within a household structure of authority.",
-      "verdict": "The mother's illness is the stronger immediate emphasis because it determines Edna's work and provides the reason for their journey.",
-      "link": "When the bicycle crash ruins the meal, the need introduced here gives the accident consequences beyond Odili's embarrassment."
-    },
-    {
-      "group": "Edna's home and the hospital journey",
-      "passage": "When Odo summons Edna, she comes from the kitchen. She has been preparing food to take to her mother in hospital.",
-      "evidence": "preparing food to take to her mother",
-      "themes": ["gender", "morality"],
-      "readingA": "Edna appears as someone already carrying out an act of care, rather than waiting for Odili to supply a purpose. Achebe gives her an ongoing responsibility that challenges the narrow place assigned to her in his revenge fantasy.",
-      "readingB": "Her emergence from the kitchen at her father's summons also situates her within domestic expectations. The caring action can be valued while readers recognise how family work and authority organise the space in which she is encountered.",
-      "verdict": "The destination of the food makes concern for her mother specific; the domestic setting alone does not explain her motives.",
-      "link": "Her distress over the ruined meal later follows this established purpose, making Odili's alternative explanation about poverty open to question."
-    },
-    {
-      "group": "Edna's home and the hospital journey",
-      "passage": "Edna remembers meeting Odili when Nanga visited Anata to speak. Their present encounter begins with a recollection connected to the minister.",
-      "evidence": "remembers meeting Odili when Nanga visited Anata",
-      "themes": ["power", "voice"],
-      "readingA": "Recognition gives Odili a basis for familiarity beyond being an unknown visitor. Achebe allows Edna to contribute her own memory, briefly making the meeting a shared social encounter rather than an entirely one-sided pursuit.",
-      "readingB": "The memory still places Nanga at the origin of their acquaintance. Odili's attempt to establish a rival relationship begins inside the minister's social influence, so the connection he wants to overcome also enables his approach.",
-      "verdict": "Edna's recollection establishes acquaintance, not attraction; its association with Nanga matters more than any romantic inference Odili might welcome.",
-      "link": "Her later praise of Odili's strength supplies a more personal response, inviting readers to distinguish recognition from the approval he actively seeks."
-    },
-    {
-      "group": "Edna's home and the hospital journey",
-      "passage": "Speaking to Edna, he claims that Nanga has sent him to ask about her mother's health. Odili uses a false message of concern to explain his visit.",
-      "evidence": "he claims that Nanga has sent him",
-      "themes": ["morality", "power", "gender"],
-      "readingA": "The lie appropriates the credibility of the man Odili wants to punish. Achebe makes his opposition morally unstable: he cannot approach Edna openly, so he borrows Nanga's position to make himself acceptable.",
-      "readingB": "The false enquiry also attaches his visit to an actual illness. Concern for Edna's mother becomes a convenient explanation, showing how a socially generous gesture can carry an undisclosed personal motive.",
-      "verdict": "The invented sender is decisive evidence of manipulation, even though Odili later offers practical help that the family can use.",
-      "link": "His offer to replace the ruined food tests whether the concern introduced as a lie can develop into action with genuine value."
-    },
-    {
-      "group": "Edna's home and the hospital journey",
-      "passage": "Odili offers to take Edna and her mother's food to the hospital on his hired bicycle. Helping with her errand creates time alone together.",
-      "evidence": "take Edna and her mother's food to the hospital",
-      "themes": ["morality", "gender"],
-      "readingA": "The offer meets an existing need rather than imposing an unrelated outing. Achebe brings the revenge plot into contact with useful service, allowing readers to judge Odili through what he does as well as what he privately intends.",
-      "readingB": "The errand also gives him precisely the access his scheme requires. Assistance and self-interest occupy the same action, making it difficult to separate emerging concern from calculated opportunity.",
-      "verdict": "The offer's usefulness favours qualified sympathy, but the known revenge plan prevents the journey from becoming straightforward evidence of generosity.",
-      "link": "The crash turns his offered assistance into an additional burden, shifting the test from willingness to help towards responsibility for the consequences."
-    },
-    {
-      "group": "The crash and the limits of care",
-      "passage": "Odili races up the small hills to impress Edna, and she praises his strength. For a moment, his physical performance earns the response he wants.",
-      "evidence": "she praises his strength",
-      "themes": ["gender", "voice"],
-      "readingA": "The praise makes the performance seem successful before its abrupt reversal. Achebe first allows Odili the approval he seeks, increasing the comic force of the accident and exposing how quickly his self-confidence depends on another person's response.",
-      "readingB": "Edna's approval is also a genuine contribution to the interaction. Reading everything through Odili's strategy would overlook her capacity to respond, although admiration for strength does not establish agreement with his larger intentions.",
-      "verdict": "The immediate praise validates this display, while the crash prevents a successful moment from becoming proof of reliable competence.",
-      "link": "The sheep interrupt the same journey almost immediately, replacing the admired rider with a man embarrassed by losing control."
-    },
-    {
-      "group": "The crash and the limits of care",
-      "passage": "Sheep enter the road and Odili brakes sharply; they tumble into the road with her mother's food. The journey meant to demonstrate his strength ends in a crash.",
-      "evidence": "they tumble into the road with her mother's food",
-      "themes": ["gender", "morality"],
-      "readingA": "The reversal turns masculine display into physical comedy. Achebe places an ordinary obstruction between Odili's self-presentation and its success, allowing readers to see the limits of the confidence that has driven his pursuit.",
-      "readingB": "The food prevents the accident from being only a joke at his expense. Edna's mother depends on the journey, so the comic loss of control also carries an ethical demand to repair harm.",
-      "verdict": "Both effects depend on the sequence: the praise sharpens embarrassment, while the meal's destination gives that embarrassment a cost to others.",
-      "link": "Edna's concern about her mother's hunger shifts attention from the failed performance to the practical purpose Odili's display has disrupted."
-    },
-    {
-      "group": "The crash and the limits of care",
-      "passage": "Edna laughs and blames the sheep when Odili apologises. He then notices that she has grazed her knee and feels further regret.",
-      "evidence": "Edna laughs and blames the sheep",
-      "themes": ["gender", "morality", "voice"],
-      "readingA": "Edna's response relieves his shame instead of exploiting it. Achebe gives her a generous reaction that contrasts with the competitive humiliation motivating Odili, offering a different way of responding to another person's vulnerability.",
-      "readingB": "The discovery of the injured knee changes the weight of her laughter. Through Odili's viewpoint, readers move from his embarrassment towards her bodily experience, seeing that a reassuring response can coexist with actual pain.",
-      "verdict": "The injury makes her response more considerate and his attention more necessary; laughter alone would leave the accident's consequences too easily dismissed.",
-      "link": "His subsequent offer of disinfectant answers the injury specifically, allowing readers to measure care through a concrete proposed remedy."
-    },
-    {
-      "group": "The crash and the limits of care",
-      "passage": "Edna worries that her mother will go hungry because the food is ruined. Odili suspects that she is really ashamed of what the spilled meal reveals about her family's poverty.",
-      "evidence": "Odili suspects that she is really ashamed",
-      "themes": ["voice", "gender", "morality"],
-      "readingA": "The contrast between Edna's expressed worry and Odili's inference exposes the limits of his understanding. Achebe allows readers to compare two explanations rather than accepting the narrator's access to events as access to her thoughts.",
-      "readingB": "His attention to poverty may register a material vulnerability that she chooses not to discuss. On this reading, his inference is an attempt at sensitivity, though it risks replacing her immediate concern with his own explanation.",
-      "verdict": "Her established effort to feed her mother gives hunger stronger support; shame remains Odili's interpretation rather than an independently confirmed motive.",
-      "link": "The earlier kitchen scene supports Edna's account, requiring readers to carry her practical purpose forward when assessing the narrator's confidence."
-    },
-    {
-      "group": "The crash and the limits of care",
-      "passage": "Odili offers to buy replacement food for Edna's mother and disinfectant for Edna's knee outside the hospital. He responds to both losses caused by the accident.",
-      "evidence": "replacement food for Edna's mother and disinfectant",
-      "themes": ["morality", "gender"],
-      "readingA": "The paired remedies show attention to distinct needs: the mother's meal and Edna's injury. Achebe ends this sequence with proposed repair, giving Odili a practical response that exceeds the original purpose of attracting Edna.",
-      "readingB": "Repair can also help restore the favourable impression damaged by the crash. The offer benefits others, but Odili's continuing desire for approval leaves room for self-interest within the apparent generosity.",
-      "verdict": "The specificity of the help earns qualified sympathy; an offer of care is firmer evidence of responsiveness than of a complete change in motive.",
-      "link": "Chapter 10 opens with Odili unable to make his planned remarks comfortably, showing that the accident alters his approach without yet resolving the revenge plot."
+      "kind": "critic",
+      "group": "Jealousy meets the road",
+      "passage": "Catherine Lynnette Innes identifies political and sexual jealousy as interlinked concerns in A Man of the People. This is a novel-wide critical lens, applied here to Odili's attempt to impress Edna before the bicycle crash.",
+      "evidence": "Catherine Lynnette Innes identifies political and sexual jealousy as interlinked concerns",
+      "themes": [
+        "power",
+        "gender",
+        "morality"
+      ],
+      "locator": "Innes, Chinua Achebe, Chapter 5, public Summary, opening paragraph; application: novel Chapter 9, bicycle ride and crash.",
+      "readingA": "Innes's lens connects romantic competition to the political rivalry rather than treating courtship as an unrelated subplot. Our Chapter 9 application concerns comic reversal: Edna praises Odili's strength, then sheep force sudden braking and a crash. The sequence punctures his confident performance and makes another person's care errand its cost.",
+      "readingB": "Innes's public summary does not analyse this bicycle scene. The sheep are an external obstruction, so the crash also reflects ordinary bad luck rather than proving that Odili's display caused the accident or that every helpful act serves rivalry.",
+      "verdict": "Read through Innes's linkage of political and sexual jealousy, the reversal from Edna's praise to the crash makes Odili's pursuit of approval look fragile and costly to others.",
+      "link": "Cambridge's public summary supports Innes's general critical claim. SuperSummary verifies praise, sheep, braking, and the spoiled meal in Chapter 9; GradeSaver corroborates the accident and discusses lost control. The local formal analysis and exam sentence belong to this card, not to Innes.",
+      "sources": [
+        {
+          "title": "Courting the voters: A Man of the People, in Chinua Achebe",
+          "author": "Catherine Lynnette Innes",
+          "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/CB9BF710CF11A66BCBF917C6A380955A/9780511554407c5_p83-101_CBO.pdf/courting_the_voters_a_man_of_the_people.pdf",
+          "locator": "Chapter 5, publicly readable Summary, first paragraph; Cambridge University Press, online 4 April 2011",
+          "support": "The signed scholarly summary explicitly links political and sexual jealousy in the novel. Its general claim is paraphrased here; no unexposed book pages or bicycle analysis are attributed to Innes."
+        },
+        {
+          "title": "A Man of the People — Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 9 Summary, third and fourth paragraphs",
+          "support": "Records Odili racing uphill to impress Edna, her praise of his strength, the sheep, hard braking, and the crash with the mother's food. Supplies the chapter facts used for the application."
+        },
+        {
+          "title": "A Man of the People — Odili Pursues Edna Summary and Analysis",
+          "author": "GradeSaver (unsigned study guide)",
+          "url": "https://www.gradesaver.com/a-man-of-the-people/study-guide/summary-odili-pursues-edna",
+          "locator": "Summary, opening paragraph; Analysis, first paragraph",
+          "support": "Corroborates the accident's embarrassment and discusses the disruption of Odili's control. Used as a readable guide, not as the published scholarly authority."
+        }
+      ]
     }
   ],
   "question": "How does Achebe use the juxtaposition of Josiah's punishment and Odili's bicycle journey in Chapter 9 to complicate our judgement of Odili's character?",

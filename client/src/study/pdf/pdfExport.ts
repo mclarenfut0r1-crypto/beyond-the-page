@@ -7,7 +7,7 @@ import {
   degrees,
 } from "pdf-lib";
 import type { PDFDocumentProxy } from "pdfjs-dist";
-import { scenes } from "../catalog";
+import { blockKind, scenes } from "../catalog";
 import type { Note } from "../catalog";
 import { decodePosition, markerLabel, sourceKey } from "./privatePdf";
 
@@ -69,23 +69,36 @@ export async function createGuidePdf(): Promise<ArrayBuffer> {
       "This is an original study guide, NOT Chinua Achebe's novel. It contains study questions and writing space, not the novel's text.",
       10
     );
-    paragraph("Reading question", 12, true);
-    // The first catalog checkpoint contains tiny novel quotations; the trial PDF
-    // deliberately substitutes original instructions and contains no novel text.
     paragraph(
-      scene.chapter === 1
-        ? "How do public praise and the narrator's reservations shape the introduction of Chief Nanga? Build an answer using evidence from your own legal copy."
-        : scene.question
+      "Quotations, scene summaries and secondary critical arguments are labelled separately in the online guide. A summary or critical paraphrase is not Achebe's wording.",
+      10
     );
-    paragraph("Try these checkpoints", 12, true);
-    const checkpoints =
-      scene.chapter === 1
-        ? [
-            "Explain how an apparently unanimous public judgement can leave room for a narrator's disagreement.",
-            "Distinguish a politician's public reputation from evidence of what the politician does in office.",
-            "Compare honest reluctance with the possibility that a narrator is establishing personal credibility.",
-          ]
-        : scene.checkpoints;
+    paragraph("Reading question", 12, true);
+    // No catalog passage, evidence, model or quotation-bearing question is
+    // copied into the trial PDF, regardless of chapter or card provenance.
+    paragraph(
+      "Choose a card in this chapter guide. Build a qualified interpretation using evidence from your own legal copy."
+    );
+    paragraph(
+      "Three starting checkpoints / continue with the full card bank online",
+      12,
+      true
+    );
+    const startingCards = [
+      ...new Map(scene.blocks.map(block => [blockKind(block), block])).values(),
+    ];
+    for (const block of scene.blocks) {
+      if (startingCards.length >= 3) break;
+      if (!startingCards.includes(block)) startingCards.push(block);
+    }
+    const checkpoints = startingCards.map(block => {
+      const kind = blockKind(block);
+      return kind === "critical-paraphrase"
+        ? `${block.group}: identify the critic's argument and test it against a scene in your own copy. Attribute the argument to the critic.`
+        : kind === "achebe-quotation"
+          ? `${block.group}: find the passage in your own copy. Explain how its speaker and context qualify your interpretation.`
+          : `${block.group}: use the chapter events to compare two readings. Check exact words in your own copy before analysing language.`;
+    });
     checkpoints.forEach((item, i) => paragraph(`${i + 1}. ${item}`, 11));
     y = Math.min(y - 10, 345);
     page.drawText("Your thinking / evidence from your own legal copy", {

@@ -1,4 +1,22 @@
-import { chapterName, scenes, type Note, type PrivatePassage } from "./catalog";
+import {
+  chapterName,
+  scenes,
+  type Block,
+  type Note,
+  type PrivatePassage,
+  type Scene,
+} from "./catalog";
+
+/** A reused offset must never attach saved text to a replacement card. */
+export function noteCard(scene: Scene, note: Note): Block | undefined {
+  if (!note.quote) return undefined;
+  if (note.at !== undefined) {
+    const block = scene.blocks[note.at];
+    return block?.evidence === note.quote ? block : undefined;
+  }
+  const matches = scene.blocks.filter(block => block.evidence === note.quote);
+  return matches.length === 1 ? matches[0] : undefined;
+}
 
 export function noteLocation(
   key: string,
@@ -8,12 +26,11 @@ export function noteLocation(
   if (key.startsWith("chapter:")) {
     const chapter = Number(key.slice(8));
     const scene = scenes.find(s => s.chapter === chapter);
-    if (!scene) return "Chapter note";
-    const at =
-      note.at !== undefined && scene.blocks[note.at]?.evidence === note.quote
-        ? note.at
-        : scene.blocks.findIndex(b => b.evidence === note.quote);
-    return `${chapterName(chapter)}${at >= 0 ? ` · Guide line ${String(at + 1).padStart(2, "0")}` : ""}`;
+    if (!scene) return "Chapter note · Saved text only";
+    const block = noteCard(scene, note);
+    return block
+      ? `${chapterName(chapter)} · Card ${String(scene.blocks.indexOf(block) + 1).padStart(2, "0")} · ${block.locator}`
+      : `${chapterName(chapter)} · Retired guide note · Saved text only`;
   }
   if (key.startsWith("pdf:")) {
     const page = Number(key.split(":").at(-1));

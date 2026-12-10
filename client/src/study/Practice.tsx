@@ -13,6 +13,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import {
+  blockKind,
   chapterName,
   scenes,
   splitPassage,
@@ -28,10 +29,12 @@ import {
   specimenMark,
 } from "./exam";
 import { ExtLink, useLocal } from "./ui";
+import { sourceLabels } from "@shared/study";
 import { SubmitPractice } from "./classroom/Classroom";
 import { PracticeActivities } from "./PracticeActivities";
 import {
   examClassSubmission,
+  practiceRevision,
   localPracticeDate,
   type PracticeMode,
 } from "./practiceTasks";
@@ -115,7 +118,7 @@ export function Practice(props: PracticeProps) {
     </div>
   );
 }
-function ExamPractice({
+export function ExamPractice({
   passages,
   onStudy,
   onTutor,
@@ -133,6 +136,7 @@ function ExamPractice({
   const [answers, setAnswers] = useLocal<Record<string, string>>("answers", {});
   const [source, setSource] = useState<"book" | "mine">("book");
   const [show, setShow] = useState(false);
+  const [cardIndex, setCardIndex] = useState(0);
   const [checked, setChecked] = useState<string[]>([]);
   const [left, setLeft] = useState(seconds);
   const [end, setEnd] = useState<number | null>(null);
@@ -163,7 +167,17 @@ function ExamPractice({
     essay?.question ||
     specimen?.question ||
     privateQuestions[selected.variant ?? 0];
-  const key = `${selected.kind}:${selected.id}:${selected.variant ?? 0}`;
+  const focusedCard = scene?.blocks[cardIndex] ?? scene?.blocks[0];
+  const legacyKey = `${selected.kind}:${selected.id}:${selected.variant ?? 0}`;
+  const key = scene
+    ? `${legacyKey}:${practiceRevision([scene.question, scene.blocks])}`
+    : legacyKey;
+  const previousDrafts = Object.entries(answers).filter(
+    ([id, text]) =>
+      id !== key &&
+      id.startsWith(`${selected.kind}:${selected.id}:`) &&
+      !!text.trim()
+  );
   const draft = answers[key] || "";
   const count = draft.trim() ? draft.trim().split(/\s+/).length : 0;
   const format = `${String(Math.floor(left / 60)).padStart(2, "0")}:${String(left % 60).padStart(2, "0")}`;
@@ -173,6 +187,7 @@ function ExamPractice({
   }
   function choose(next: Pick) {
     setSelected(next);
+    setCardIndex(0);
     setShow(false);
     setChecked([]);
     resetTimer();
@@ -213,28 +228,26 @@ function ExamPractice({
         : essay
           ? "Section B · Whole-text essay"
           : `Practice · ${scene?.title ?? privatePassage?.title ?? "Extract"}`,
-      kind:
-        specimen || (scene && scene.chapter === 1)
-          ? "achebe-quotation"
-          : scene || essay
+      kind: specimen
+        ? "achebe-quotation"
+        : focusedCard
+          ? blockKind(focusedCard)
+          : essay
             ? "study-paraphrase"
             : "student-extract",
-      evidence: "",
+      evidence: focusedCard?.evidence ?? "",
       passage: specimen
         ? specimen.evidence.join("\n")
-        : scene
-          ? scene.blocks
-              .filter(b => scene.chapter !== 1 || b.original)
-              .map(b => b.passage)
-              .join("\n")
+        : focusedCard
+          ? focusedCard.passage
           : privatePassage?.text || "",
-      context,
-      prompt: `Give AO1–AO4 AI draft analysis. Point out its strongest observation and one gap in the reasoning, then revise one or two sentences. Do not give an official mark, teacher assessment or automated plagiarism detection. Distinguish study paraphrases from quotations.\n\nFull question: ${question}\n\nMy draft:\n${draft}`,
+      context: focusedCard
+        ? `${context}\nAI review focus: ${focusedCard.group}. ${focusedCard.locator}. ${(focusedCard.sources ?? []).map(s => `${s.author}, ${s.title}, ${s.locator}: ${s.support}`).join("; ")}\nStudy judgement: ${focusedCard.verdict}`
+        : context,
+      prompt: `Give AO1–AO4 AI draft analysis. Point out its strongest observation and one gap in the reasoning, then revise one or two sentences. Do not give an official mark, teacher assessment or automated plagiarism detection. Distinguish Achebe quotations, scene study paraphrases and secondary critical arguments. Review only the supplied card as evidence; the chapter guide is not a continuous novel extract.\n\nFull question: ${question}\n\nMy draft:\n${draft}`,
     });
   }
-  const practiceBlocks = scene?.blocks.filter(
-    b => scene.chapter !== 1 || b.original
-  );
+  const practiceBlocks = scene?.blocks;
   const practiceGroups = [...new Set(practiceBlocks?.map(b => b.group))];
   return (
     <div className="practice-exam-workspace">
@@ -350,9 +363,7 @@ function ExamPractice({
             <BookOpen size={15} />
             {privatePassage
               ? "Your imported extract"
-              : scene?.chapter === 1
-                ? "Achebe quotations · Separate fragments"
-                : "Study paraphrases · Not quotations"}
+              : "Curated chapter cards · Sources labelled separately"}
           </div>
           {scene
             ? practiceGroups.map((group, groupNumber) => (
@@ -368,9 +379,31 @@ function ExamPractice({
                   {practiceBlocks
                     ?.filter(b => b.group === group)
                     .map(b => (
-                      <p className="passage-text" key={b.evidence}>
-                        {b.original ? `“${b.passage}”` : b.passage}
-                      </p>
+                      <div key={b.evidence}>
+                        <p className="eyebrow">
+                          {sourceLabels[blockKind(b)]} · {b.locator}
+                        </p>
+                        <p className="passage-text">
+                          {blockKind(b) === "achebe-quotation"
+                            ? `“${b.passage}”`
+                            : b.passage}
+                        </p>
+                        {(b.sources ?? []).map((s, i) => (
+                          <p className="muted" key={i}>
+                            <ExtLink href={s.url}>
+                              {s.author} · {s.title}
+                            </ExtLink>{" "}
+                            · {s.locator} · {s.support}
+                          </p>
+                        ))}
+                        <button
+                          className="text-button"
+                          aria-pressed={focusedCard === b}
+                          onClick={() => setCardIndex(scene.blocks.indexOf(b))}
+                        >
+                          Use this card for AI review
+                        </button>
+                      </div>
                     ))}
                 </details>
               ))
@@ -385,6 +418,29 @@ function ExamPractice({
               : privatePassage?.title}
           </div>
         </article>
+      )}
+      {scene && (
+        <p className="muted">
+          This chapter guide contains separate quotation, scene and critical
+          cards, not a continuous exam extract. Use your legal copy for
+          extract-level language analysis. AI review focuses on:{" "}
+          {focusedCard?.group}.
+        </p>
+      )}
+      {previousDrafts.length > 0 && (
+        <details className="paper-details">
+          <summary>Previous guide drafts · Saved text only</summary>
+          <p>
+            These responses retain their saved wording. Their previous material
+            is not assigned to the current card or question.
+          </p>
+          {previousDrafts.map(([id, text]) => (
+            <article key={id}>
+              <p className="eyebrow">{id}</p>
+              <p style={{ whiteSpace: "pre-wrap" }}>{text}</p>
+            </article>
+          ))}
+        </details>
       )}
       <div className="timer-bar">
         <div className="timer">

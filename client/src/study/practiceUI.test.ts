@@ -1,7 +1,8 @@
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { Practice } from "./Practice";
+import { ExamPractice, Practice } from "./Practice";
+import { scenes } from "./catalog";
 import { PracticeActivities } from "./PracticeActivities";
 import { Tutor } from "./Tutor";
 import { dailyTask, emptyProgress, taskDiscussion } from "./practiceTasks";
@@ -142,5 +143,89 @@ describe("practice UI contracts without a browser", () => {
     expect(html).toContain("automated plagiarism detection");
     vi.unstubAllGlobals();
     vi.stubGlobal("React", React);
+  });
+});
+
+describe("saved drafts and critical source labels", () => {
+  it("shows legacy daily text without assigning old choice or progress to today's card", () => {
+    storage.set("practice-daily", {
+      "daily:2026-12-10:ch1:block0:skill0": {
+        ...emptyProgress(),
+        draft: "Retained legacy daily reasoning",
+        choice: 2,
+        submittedChoice: 2,
+        reviewed: true,
+        completed: true,
+      },
+    });
+    const html = renderToStaticMarkup(
+      React.createElement(PracticeActivities, {
+        mode: "daily",
+        date: "2026-12-10",
+        onStudy: noop,
+        onTutor: noop,
+      })
+    );
+    expect(html).toContain("Retained legacy daily reasoning");
+    expect(html).toContain("Saved text only");
+    expect(html).toContain("0/3 steps");
+    expect(submission(html).response).toBe("");
+    expect(submission(html).taskKey).toContain("curated-v2-");
+  });
+  it("shows legacy scene-exam drafts separately and labels critical cards as secondary", () => {
+    const scene = scenes[0];
+    const old = scene.blocks[0];
+    scene.blocks[0] = {
+      ...old,
+      kind: "critic",
+      original: true,
+      group: "Critical argument",
+      locator: "Critical essay, section 2",
+      passage: "Editorial critical wording, never a novel quotation.",
+      evidence: "Editorial critical wording",
+      sources: [
+        {
+          author: "Named critic",
+          title: "Critical essay",
+          url: "https://example.com/critic",
+          locator: "Section 2",
+          support: "An interpretation rather than novel text",
+        },
+      ],
+    };
+    storage.set("answers", { "scene:1:0": "Retained old exam response" });
+    const random = vi.spyOn(Math, "random").mockReturnValue(0);
+    try {
+      const html = renderToStaticMarkup(
+        React.createElement(ExamPractice, {
+          passages: [],
+          onStudy: noop,
+          onTutor: noop,
+          onSyllabus: noop,
+        })
+      );
+      expect(html).toContain("Critical paraphrase · Secondary source");
+      expect(html).toContain("Named critic");
+      expect(html).not.toContain(`“${scene.blocks[0].passage}”`);
+      expect(html).toContain("Retained old exam response");
+      expect(submission(html).response).toBe("");
+      expect(submission(html).taskKey).toContain("curated-v2-");
+      const request = taskDiscussion(
+        { ...dailyTask("2026-12-10"), block: scene.blocks[0] },
+        "Draft"
+      );
+      const tutor = renderToStaticMarkup(
+        React.createElement(Tutor, {
+          session: request,
+          onClose: noop,
+          onSave: noop,
+        })
+      );
+      expect(tutor).toContain("Secondary source");
+      expect(tutor).not.toContain(`“${scene.blocks[0].evidence}”`);
+    } finally {
+      scene.blocks[0] = old;
+      random.mockRestore();
+    }
   });
 });

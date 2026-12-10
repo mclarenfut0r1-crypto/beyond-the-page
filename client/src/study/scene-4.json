@@ -7,204 +7,186 @@
   "source": "https://www.supersummary.com/a-man-of-the-people/chapter-3-6/",
   "blocks": [
     {
-      "group": "Morning comfort and uncomfortable memories",
-      "passage": "Nanga wakes Odili at eight before leaving for the office. Odili repeatedly wonders how his host manages an early start after returning home at two.",
-      "evidence": "manages an early start",
-      "themes": ["power", "voice"],
-      "readingA": "Nanga's energy gives his authority a practical basis: he works while his guest rests. Achebe allows this attractive detail before exposing the road scheme, preventing corruption from becoming a simple portrait of laziness.",
-      "readingB": "Odili's repeated amazement shows how easily personal vitality impresses him. His attention to stamina may substitute for asking what the minister actually accomplishes at work.",
-      "verdict": "The early departure establishes effort, but the later call tests its purpose; activity alone cannot establish public service.",
-      "link": "Nanga's return at lunchtime leads directly to the road discussion, turning the impressive worker into a decision-maker whose priorities readers can assess."
+      "kind": "primary",
+      "group": "Comfort interrupted by sanitation",
+      "passage": "pails for excrement",
+      "evidence": "pails for excrement",
+      "themes": [
+        "power",
+        "morality",
+        "voice"
+      ],
+      "locator": "Chapter 4: Odili reads the newspaper in Nanga's house; exact fragment quoted in Bhardwaj, section II, Historical Connectivity/Dichotomy of Power.",
+      "readingA": "Achebe juxtaposes a public sanitation notice with the guest's present accommodation in a mansion with seven bathrooms. The bodily detail interrupts elite comfort, and Odili's recollection of bucket sanitation in his childhood makes inequality personally remembered rather than merely announced.",
+      "readingB": "Odili's disgust and surprise show sensitivity, but also how readily his luxurious stay has pushed deprivation out of view. The contrast exposes his temporary insulation as well as Nanga's privilege.",
+      "verdict": "By interrupting Odili's stay in a seven-bathroom mansion with a sanitation notice and a childhood memory, Achebe makes the guest's enjoyment of privilege coexist uneasily with his knowledge of deprivation.",
+      "link": "Bhardwaj's section II quotes the exact primary fragment while contrasting ordinary sanitation with Nanga's mansion. BookRags locates the seven-bathroom contrast in Chapter 4, and SuperSummary verifies the childhood recollection; the account of interruption and temporary insulation is this card's application.",
+      "sources": [
+        {
+          "title": "The Development of Moral Values in A Man of the People",
+          "author": "Pallavi Bhardwaj",
+          "url": "https://www.ijcrt.org/papers/IJCRT2002190.pdf",
+          "locator": "Section II: Historical Connectivity/Dichotomy of Power, paragraph on Nanga's public/private contradictions",
+          "support": "Quotes the selected three-word novel fragment and places ordinary sanitation beside the minister's lavish accommodation. Novel page numbers are omitted because the card does not establish their edition."
+        },
+        {
+          "title": "A Man of the People — Chapter 4 Summary & Analysis",
+          "author": "BookRags (unsigned editorial guide)",
+          "url": "https://www.bookrags.com/studyguide-a-man-of-the-people/chapanal004.html",
+          "locator": "Summary, second visible paragraph",
+          "support": "Locates the seven bathrooms and the newspaper's regulation of toilet pails in Chapter 4. This is scene corroboration, not critical scholarship."
+        },
+        {
+          "title": "A Man of the People: Chapter 3–6 Summary & Analysis",
+          "author": "SuperSummary (unsigned editorial guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-3-6/",
+          "locator": "Chapter 4 Summary, second paragraph",
+          "support": "Corroborates the notice, Odili's surprise at unequal living conditions and his recollection of using buckets while serving his half-sister's household at twelve."
+        }
+      ],
+      "original": true
     },
     {
-      "group": "Morning comfort and uncomfortable memories",
-      "passage": "Mrs Nanga explains that the children must visit Anata so that they retain their native language. Their father's insistence connects village visits with cultural continuity.",
-      "evidence": "retain their native language",
-      "themes": ["postcolonial", "power"],
-      "readingA": "The family arrangement presents Nanga as protective of local belonging. Achebe gives him a cultural commitment that complicates any assumption that wealth has made him wholly indifferent to his community.",
-      "readingB": "This concern is confined to his children's upbringing. It may coexist comfortably with unequal treatment of local professionals, since preserving language does not require sharing decision-making power.",
-      "verdict": "The educational motive deserves weight, but its limited scope makes it a qualification of Nanga's character rather than a defence of his politics.",
-      "link": "His later preference for European collaborators makes readers compare respect for local culture at home with respect for local expertise in government."
+      "kind": "scene",
+      "group": "A road with private stakes",
+      "passage": "Odili overhears Nanga pressing T. C. Kobino to accelerate road tarring despite an expert's advice to delay for soil testing. Nanga then explains that he wants completion before the election and has ordered ten luxury buses for the route.",
+      "evidence": "has ordered ten luxury buses for the route",
+      "themes": [
+        "power",
+        "morality",
+        "voice"
+      ],
+      "locator": "Chapter 4: Nanga's lunchtime telephone call to T. C. Kobino and his explanation to Odili afterward.",
+      "readingA": "The sequence moves from an overheard official demand to the minister's disclosed personal investment. This delayed explanation makes readers reassess urgency: the public road also serves Nanga's election prospects and his transport business. Odili's access inside the house exposes motives beyond a public announcement.",
+      "readingB": "The completed road and buses might also help travellers. Public usefulness remains possible, but it does not resolve the conflict between Nanga's personal stake and his pressure against technical advice.",
+      "verdict": "Achebe follows Nanga's pressure to accelerate road tarring with his disclosure of ten luxury buses, making the reader reconsider an apparent public improvement as a decision entangled with private profit.",
+      "link": "Adedeji's Chapter 4 Summary supplies the expert's soil-test advice, the call and the bus investment; SuperSummary independently corroborates Kobino, the election deadline and ten buses. The interpretation of delayed disclosure and conflict of interest is original study analysis.",
+      "sources": [
+        {
+          "title": "Chapter 4 to 9 Summary and Analysis of A Man of the People by Chinua Achebe",
+          "author": "Ridwan Adedeji",
+          "url": "https://literaturepadi.com.ng/2026/02/28/chapter-4-to-9-summary-and-analysis-of-a-man-of-the-people-by-chinua-achebe/",
+          "locator": "Chapter 4 Summary of A Man of the People, paragraph beginning with Nanga's return for lunch",
+          "support": "Corroborates Kobino's call, delayed soil tests, electoral urgency and ten buses intended for the road. Used as a scene guide, not as the scholarly lens."
+        },
+        {
+          "title": "A Man of the People: Chapter 3–6 Summary & Analysis",
+          "author": "SuperSummary (unsigned editorial guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-3-6/",
+          "locator": "Chapter 4 Summary, third paragraph",
+          "support": "Confirms that Odili overhears the lunchtime call and that Nanga wants the road ready for the election and his ten luxury buses."
+        }
+      ]
     },
     {
-      "group": "Morning comfort and uncomfortable memories",
-      "passage": "Odili welcomes Mrs Nanga's impending departure because he hopes to entertain Elsie. Even his private apartment does not remove his concern about the hostess's presence.",
-      "evidence": "the hostess's presence",
-      "themes": ["gender", "morality", "power"],
-      "readingA": "Odili recognises a married woman's likely discomfort and avoids openly imposing on her. The admission gives his first-person account an awkward honesty rather than presenting him as consistently virtuous.",
-      "readingB": "He treats her departure chiefly as an opportunity for himself. Achebe exposes a male guest who accepts domestic privilege while regarding the woman sustaining that household as an obstacle to pleasure.",
-      "verdict": "His concern changes his preferred circumstances, not his intentions; convenience therefore carries more weight than consideration in this moment.",
-      "link": "The final attempt to hire a cook answers the household's practical need, contrasting Odili's anticipated freedom with the work Mrs Nanga normally supplies."
+      "kind": "scene",
+      "group": "An unequal naming permission",
+      "passage": "Jean addresses Nanga as Micah, and he accepts the familiarity cheerfully. Odili comments that Nanga would resent such an address from an African.",
+      "evidence": "Jean addresses Nanga as Micah",
+      "themes": [
+        "postcolonial",
+        "power",
+        "voice"
+      ],
+      "locator": "Chapter 4: Jean and John's afternoon visit, Jean's greeting of Nanga.",
+      "readingA": "Achebe makes a small act of address carry a social comparison. Nanga's relaxed reception of his white American visitor contrasts with the response Odili expects towards an African, suggesting that permission to bypass status depends on race. The comparison is delivered through the narrator's commentary, not a second enacted greeting.",
+      "readingB": "Flirtation and personal familiarity may help explain Nanga's pleasure. Because the African comparison is Odili's counterfactual judgement, readers should distinguish the observed welcome from his broader diagnosis of Nanga.",
+      "verdict": "Jean's cheerful reception when she calls Nanga Micah, contrasted with Odili's predicted reaction to an African, makes an ordinary greeting expose a racially unequal permission to disregard ministerial distance.",
+      "link": "Adedeji's Chapter 4 Summary identifies the name, the cheerful response and Odili's comparison. SuperSummary corroborates the American visit and flirtation, but does not independently give the greeting; the inference about racial permission is this card's reading of the reported comparison.",
+      "sources": [
+        {
+          "title": "Chapter 4 to 9 Summary and Analysis of A Man of the People by Chinua Achebe",
+          "author": "Ridwan Adedeji",
+          "url": "https://literaturepadi.com.ng/2026/02/28/chapter-4-to-9-summary-and-analysis-of-a-man-of-the-people-by-chinua-achebe/",
+          "locator": "Chapter 4 Summary of A Man of the People, paragraph on Jean and John's arrival",
+          "support": "Reports Jean's use of Micah, Nanga's cheerful acceptance and Odili's expectation of anger if an African used the same familiarity."
+        },
+        {
+          "title": "A Man of the People: Chapter 3–6 Summary & Analysis",
+          "author": "SuperSummary (unsigned editorial guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-3-6/",
+          "locator": "Chapter 4 Summary, final paragraph",
+          "support": "Corroborates Jean and John's visit and Jean's flirtation with Nanga. It does not supply the naming detail."
+        }
+      ]
     },
     {
-      "group": "Morning comfort and uncomfortable memories",
-      "passage": "Odili examines Nanga's library but finds nothing that interests him. He turns instead to the daily newspapers.",
-      "evidence": "finds nothing that interests him",
-      "themes": ["voice", "power"],
-      "readingA": "The guest's inspection quietly measures a minister's household against an educated observer's expectations. Achebe sets material abundance beside a disappointing reading experience, making intellectual authority seem less secure than political status.",
-      "readingB": "The judgement also belongs to Odili's particular tastes. His lack of interest may expose educated condescension as much as it reveals anything decisive about Nanga's relationship with books.",
-      "verdict": "The detail establishes Odili's disappointment, while his move to the newspaper provides firmer grounds for criticism than his private literary preferences.",
-      "link": "The newspaper immediately supplies the sanitation notice, shifting the reader from a guest's cultural assessment to a concrete inequality outside the luxurious household."
+      "kind": "scene",
+      "group": "Prestige fails the cooking test",
+      "passage": "The applicant for Nanga's temporary cook advertises European dishes but says his wife prepares African food for him. Nanga rejects him because he wants bitterleaf and egusi; Odili closes by connecting the applicant's attitude to masculine shame about local cooking.",
+      "evidence": "his wife prepares African food for him",
+      "themes": [
+        "postcolonial",
+        "gender",
+        "voice"
+      ],
+      "locator": "Chapter 4: the closing cook application, rejection and Odili's concluding social comment.",
+      "readingA": "The closing domestic vignette reverses the applicant's expectation that European cuisine will secure elite employment. His reliance on his wife also separates prestigious paid cooking from everyday female labour. Odili's concluding generalisation turns the failed application into criticism of cultural and gender hierarchies.",
+      "readingB": "The applicant's household arrangement alone might reflect different skills. Odili supplies the wider judgement about masculinity. Nanga's preference for local food complicates a blanket foreign-preference reading, but personal taste does not establish political equality.",
+      "verdict": "By making the European-trained applicant depend on his wife for African food and then lose the job over Nanga's local tastes, Achebe exposes how culinary prestige can devalue the domestic labour that sustains it.",
+      "link": "Adedeji's closing Chapter 4 Summary paragraph supports the European repertoire, wife's cooking, bitterleaf and egusi, and Odili's diagnosis. SuperSummary corroborates the failed application and masculinity comment; the gendered distinction between paid prestige and household labour is the card's application.",
+      "sources": [
+        {
+          "title": "Chapter 4 to 9 Summary and Analysis of A Man of the People by Chinua Achebe",
+          "author": "Ridwan Adedeji",
+          "url": "https://literaturepadi.com.ng/2026/02/28/chapter-4-to-9-summary-and-analysis-of-a-man-of-the-people-by-chinua-achebe/",
+          "locator": "Chapter 4 Summary of A Man of the People, final paragraph",
+          "support": "Identifies the applicant's European dishes, reliance on his wife for African food, rejection over bitterleaf and egusi, and Odili's comment about masculine attitudes."
+        },
+        {
+          "title": "A Man of the People: Chapter 3–6 Summary & Analysis",
+          "author": "SuperSummary (unsigned editorial guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-3-6/",
+          "locator": "Chapter 4 Summary, final paragraph, cook application",
+          "support": "Confirms the cook's failure to match Nanga's tastes and the narrator's judgement concerning cooking and masculinity. The short guide wording leaves its pronoun reference compressed."
+        }
+      ]
     },
     {
-      "group": "Morning comfort and uncomfortable memories",
-      "passage": "A newspaper notice about excrement pails interrupts Odili's enjoyment of the minister's house. It recalls his childhood poverty and the buckets he avoided using while serving his half-sister's household.",
-      "evidence": "his childhood poverty",
-      "themes": ["morality", "power", "voice"],
-      "readingA": "The memory gives inequality a bodily history for the narrator. Achebe brings an unpleasant childhood experience into present comfort, so Odili's criticism arises from remembered vulnerability rather than distant observation.",
-      "readingB": "His surprise reveals how quickly luxury can make ordinary deprivation seem remote. The notice restores an awareness that his pleasurable stay has temporarily weakened.",
-      "verdict": "Memory supports genuine sensitivity, but the interruption also reveals how dependent that sensitivity is on being reminded of other lives.",
-      "link": "Chapter 3 ends with his wish to remain a minister indefinitely; this return to bucket sanitation makes readers question the social cost of that attractive fantasy."
-    },
-    {
-      "group": "The road call and competing priorities",
-      "passage": "Nanga returns for lunch in an irritated mood and telephones T. C. Kobino, the Minister of Public Construction. Odili listens from inside the household.",
-      "evidence": "listens from inside the household",
-      "themes": ["voice", "power"],
-      "readingA": "Hospitality becomes a means of access to political business. Achebe places Odili near a conversation citizens would not normally hear, allowing the private setting to expose how public decisions are pursued.",
-      "readingB": "The same access depends on Nanga's generosity. Odili can observe critically because he occupies a privileged position provided by the man he judges, making independence less straightforward than his intelligence suggests.",
-      "verdict": "His position strengthens the account's immediacy while complicating his moral distance; proximity and complicity operate together.",
-      "link": "The morning sanitation notice shows those outside ministerial comfort, whereas this lunchtime scene gives the accommodated guest access to the interests shaping their infrastructure."
-    },
-    {
-      "group": "The road call and competing priorities",
-      "passage": "Kobino's road project faces expert advice to delay work for soil testing. Nanga presses for faster paving rather than accepting that timetable.",
-      "evidence": "delay work for soil testing",
-      "themes": ["power", "morality"],
-      "readingA": "The disagreement stages a conflict between technical judgement and ministerial urgency. Achebe makes a routine construction procedure consequential by showing how easily a powerful colleague can treat it as an obstruction.",
-      "readingB": "A politician might reasonably demand progress on a useful road. The pressure becomes troubling because the chapter supplies private and electoral reasons for speed rather than an account of residents' needs.",
-      "verdict": "The expert's timetable gains force from the motives that follow; urgency needs more than an assertion of authority to justify overriding it.",
-      "link": "Nanga's disclosure of the bus order turns this procedural disagreement into a conflict of interest, changing how readers interpret his impatience."
-    },
-    {
-      "group": "The road call and competing priorities",
-      "passage": "Nanga wants the road completed before the election. The timing makes a visible public improvement useful to his political campaign.",
-      "evidence": "completed before the election",
-      "themes": ["power", "morality"],
-      "readingA": "The deadline makes infrastructure part of electoral persuasion. Achebe reveals how a tangible benefit can bind voters to the politician who claims credit for delivering it.",
-      "readingB": "Electoral pressure can also make representatives responsive: voters may genuinely need the road and welcome its completion. This reading distinguishes a useful outcome from the minister's reasons for choosing its timetable.",
-      "verdict": "The public benefit remains possible, but the disregard for technical advice makes the promised improvement less reassuring than its visibility suggests.",
-      "link": "The ten luxury buses add commercial advantage to electoral advantage, showing readers why a project can serve several constituencies while concentrating its largest rewards."
-    },
-    {
-      "group": "The road call and competing priorities",
-      "passage": "Nanga has ordered ten luxury buses to operate on the road. His investment gives the public project a private urgency.",
-      "evidence": "a private urgency",
-      "themes": ["morality", "power"],
-      "readingA": "The bus order supplies a concrete connection between office and personal profit. Achebe lets the disclosure follow the demand for speed, so readers can reassess an apparently public-minded intervention.",
-      "readingB": "The buses might provide transport as well as income. That possibility helps explain why self-interested development can win approval without requiring the public to misunderstand its practical usefulness.",
-      "verdict": "Ownership is the decisive feature: Nanga stands to benefit from a timetable he pressures another minister to adopt, regardless of the road's wider value.",
-      "link": "The earlier sanitation notice makes the allocation of public attention more disturbing: one profitable route receives urgent advocacy while basic deprivation remains ordinary."
-    },
-    {
-      "group": "The road call and competing priorities",
-      "passage": "During the call, Odili hears Nanga favour European collaborators and refer to keeping something out of the press. The guest does not learn what that concealed matter is.",
-      "evidence": "does not learn what that concealed matter is",
-      "themes": ["voice", "postcolonial", "power"],
-      "readingA": "The partial overhearing creates suspicion without complete disclosure. Achebe limits readers to Odili's access, making control of publicity part of the political process they witness.",
-      "readingB": "The preference for Europeans shifts emphasis from secrecy to unequal credibility. Nanga's resistance to local advice suggests that expertise is valued partly according to who offers it and how accommodating it proves.",
-      "verdict": "The secrecy supports distrust, but its unspecified object prevents readers from confidently identifying the suppressed story with the buses alone.",
-      "link": "Jean's unusually familiar treatment of Nanga immediately extends the question of European privilege from professional collaboration to social permission."
-    },
-    {
-      "group": "American visitors and unequal permissions",
-      "passage": "Jean addresses Nanga as Micah, and he accepts her ease cheerfully. Odili notices the familiarity Nanga permits his white visitor but would resent from an African.",
-      "evidence": "the familiarity Nanga permits his white visitor",
-      "themes": ["postcolonial", "power", "voice"],
-      "readingA": "The unequal permission makes racial hierarchy visible in an apparently friendly encounter. Achebe exposes a minister who guards his dignity against compatriots but accepts a white guest's departure from respectful distance.",
-      "readingB": "Nanga may enjoy Jean's attention and adapt his manner to a particular visitor. This emphasis makes his pleasure and social flexibility important rather than reducing every response to a fixed political rule.",
-      "verdict": "Odili's explicit comparison with African visitors gives the racial reading greater weight, though flirtation helps explain why the privilege is welcomed.",
-      "link": "His preference for Europeans during the road call makes the social exception look less isolated, deepening readers' doubts about equal treatment."
-    },
-    {
-      "group": "American visitors and unequal permissions",
-      "passage": "Jean flirts with Nanga while her husband John talks to Odili. Two conversations develop within the same visit.",
-      "evidence": "Two conversations develop",
-      "themes": ["gender", "voice", "power"],
-      "readingA": "The arrangement places sociable attraction beside political argument. Achebe shows Nanga continuing to charm a visitor while Odili exercises the intellectual confidence that distinguishes him from his host.",
-      "readingB": "Odili's attention to Jean's behaviour also invites scrutiny of his own interest in sexual encounters. The visitor's flirtation can appear unusually conspicuous through a narrator already planning a rendezvous with Elsie.",
-      "verdict": "The split interaction establishes contrasting forms of influence, but Odili's perspective also affects which behaviour becomes prominent for readers.",
-      "link": "Chapter 5 brings Jean and Odili together intimately, making his present observation part of a developing personal involvement rather than detached social commentary."
-    },
-    {
-      "group": "American visitors and unequal permissions",
-      "passage": "John advises the government on its public image in America. His social conversation therefore takes place alongside a professional interest in international reputation.",
-      "evidence": "public image in America",
-      "themes": ["postcolonial", "voice", "power"],
-      "readingA": "The advisory role suggests that independence still requires foreign mediation. Achebe introduces a visitor whose expertise concerns how the country appears elsewhere, drawing attention to the power of external approval.",
-      "readingB": "Advice on reputation can be practical diplomacy rather than domination. The more revealing question is whether such expertise helps communicate public realities or merely improves the government's presentation.",
-      "verdict": "John's role establishes dependence on an outside audience; the chapter's earlier secrecy makes polished representation especially open to suspicion.",
-      "link": "Nanga's reference to preventing publication concerns the domestic press, while John's work concerns American opinion; together they make readers examine who controls different audiences' knowledge."
-    },
-    {
-      "group": "American visitors and unequal permissions",
-      "passage": "John defends America's racial progress by claiming that there have been no lynchings for ten years. His claim makes a particular form of violence the measure of improvement.",
-      "evidence": "the measure of improvement",
-      "themes": ["postcolonial", "voice", "morality"],
-      "readingA": "John presents national progress through a reassuring claim about the past decade. Achebe lets a foreign visitor defend his own society, challenging the assumption that outsiders only evaluate the African country.",
-      "readingB": "The chosen measure narrows the discussion to one extreme manifestation of racism. A reader may question whether the absence John asserts would settle broader inequalities or unequal social treatment.",
-      "verdict": "The important feature is John's selected criterion, not independent confirmation of his assertion; its narrowness invites a fuller account of racial relations.",
-      "link": "Jean's privileged familiarity with Nanga has just exposed unequal permissions in the room, making John's reassuring national account harder to accept as the whole story."
-    },
-    {
-      "group": "American visitors and unequal permissions",
-      "passage": "John presents America as the first powerful country to refrain from conquest despite having the means. Odili challenges its claim to be first.",
-      "evidence": "challenges its claim to be first",
-      "themes": ["voice", "postcolonial", "power"],
-      "readingA": "Odili refuses to let John's nationality confer unquestioned historical authority. Achebe gives the African listener an active role in testing the visitor's self-congratulatory account of power.",
-      "readingB": "The disagreement targets historical uniqueness more directly than the moral adequacy of American conduct. Odili's intellectual competitiveness may lead him towards correcting a claim rather than examining the whole argument.",
-      "verdict": "His objection demonstrates independence, but its precise focus leaves room to question how far that independence extends beyond winning the exchange.",
-      "link": "At Jean's Chapter 5 dinner, Odili again corrects foreign interpretations and enjoys the attention; readers can compare cultural confidence with the pleasure of appearing authoritative."
-    },
-    {
-      "group": "The cook's application and cultural status",
-      "passage": "A young man applies to cook for Nanga while Mrs Nanga is away. Her planned absence now appears as a problem of household provision.",
-      "evidence": "a problem of household provision",
-      "themes": ["gender", "power"],
-      "readingA": "The application reveals the practical labour beneath luxurious hospitality. Achebe returns from international discussion to food, reminding readers that ministerial ease depends on someone maintaining the household.",
-      "readingB": "Nanga's search for paid help may be sensible provision rather than an exceptional failure. The sharper contrast lies with Odili, who initially understands the same absence mainly through his own anticipated pleasure.",
-      "verdict": "The need for replacement establishes Mrs Nanga's importance concretely; the contrast in responses makes domestic labour more visible than either man's comfort initially allows.",
-      "link": "Odili's earlier relief at the hostess's departure now looks selective, since the reader sees a responsibility his plans had left out."
-    },
-    {
-      "group": "The cook's application and cultural status",
-      "passage": "The applicant advertises his ability to prepare European dishes, including steak and kidney pie. He expects that repertoire to recommend him to a minister.",
-      "evidence": "expects that repertoire to recommend him",
-      "themes": ["postcolonial", "power"],
-      "readingA": "The application turns cooking knowledge into a claim to social advancement. Achebe shows foreign cuisine functioning as a presumed qualification for employment in an elite household.",
-      "readingB": "The repertoire may reflect the applicant's actual professional training rather than deliberate contempt for local food. His mistake could be failing to discover this employer's tastes before presenting his skills.",
-      "verdict": "The foreign dishes establish his employment strategy, but his later attitude towards local cooking supplies the stronger evidence of a cultural hierarchy.",
-      "link": "Nanga's rejection overturns the applicant's expectation, making readers reconsider how reliably European associations confer advantage even within this privileged house."
-    },
-    {
-      "group": "The cook's application and cultural status",
-      "passage": "The applicant says that his wife prepares African food for him. Local cooking remains her responsibility even though he seeks paid work as a cook.",
-      "evidence": "his wife prepares African food",
-      "themes": ["gender", "postcolonial", "morality"],
-      "readingA": "The detail separates prestigious paid expertise from ordinary female labour. Achebe exposes a gendered distinction within cooking: a man can seek status through foreign dishes while leaving familiar food to his wife.",
-      "readingB": "A household division of skills could explain who cooks particular meals. Yet the applicant's account becomes harder to treat as neutral when Odili connects his reluctance with ideas about manliness.",
-      "verdict": "The occupational contradiction carries most weight: the applicant claims cooking as his profession while distancing himself from part of that work at home.",
-      "link": "Mrs Nanga's absence has already created the vacancy, so the applicant's wife recalls another woman whose everyday contribution enables a man's comfort."
-    },
-    {
-      "group": "The cook's application and cultural status",
-      "passage": "Nanga rejects the applicant because he prefers local dishes such as bitterleaf and egusi. European cooking skills fail to secure the position.",
-      "evidence": "prefers local dishes",
-      "themes": ["postcolonial", "power"],
-      "readingA": "Nanga's preference gives local food practical value within the elite household. Achebe complicates the earlier evidence of deference to white visitors by showing that the minister does not simply prefer everything foreign.",
-      "readingB": "Personal appetite demands little political commitment. Nanga can enjoy familiar food while denying local specialists authority or accepting racial exceptions in social behaviour.",
-      "verdict": "The rejection qualifies a sweeping account of cultural alienation, but it does not outweigh the unequal decisions made earlier in the chapter.",
-      "link": "The family's concern for native language offers a parallel: readers see genuine attachments to local life that coexist with preferences for European authority."
-    },
-    {
-      "group": "The cook's application and cultural status",
-      "passage": "Odili connects the applicant's attitude with a wider belief that cooking local food is unmanly. The chapter closes by turning a failed job application into social criticism.",
-      "evidence": "a failed job application into social criticism",
-      "themes": ["voice", "gender", "postcolonial"],
-      "readingA": "Odili extends a small domestic incident into a judgement about cultural values. Achebe ends the chapter with everyday behaviour rather than another grand political claim, showing hierarchy operating beyond government offices.",
-      "readingB": "The generalisation also reveals the narrator's readiness to judge others. His insight into men's dismissal of domestic work sits awkwardly beside his own earlier use of Mrs Nanga's departure for sexual convenience.",
-      "verdict": "The applicant supports Odili's diagnosis, while the morning scene prevents readers from granting the critic automatic exemption from the attitudes he identifies.",
-      "link": "Chapter 5 again joins intellectual confidence with sexual opportunity, encouraging readers to keep assessing the gap between Odili's perceptive commentary and his personal conduct."
+      "kind": "critic",
+      "group": "The critic enjoying hospitality",
+      "passage": "Pascal H. Ally argues that sympathy for Odili can encourage readers to overrate his objectivity, while the novel's clues to narratorial unreliability generate irony. A Chapter 4 application is Odili's pleasure that Mrs Nanga's departure will make entertaining Elsie easier.",
+      "evidence": "sympathy for Odili can encourage readers to overrate his objectivity",
+      "themes": [
+        "voice",
+        "morality",
+        "gender"
+      ],
+      "locator": "Ally's novel-wide argument: article abstract and Introduction; chapter application: Chapter 4, Odili learns Mrs Nanga will leave with the children.",
+      "readingA": "Ally's lens encourages readers to examine the first-person critic as a participant. In this chapter, Achebe places Odili's political observations beside his private pleasure in the hostess's absence. The admission exposes convenience beneath the critical voice and makes moral detachment a question rather than a reward for perceptiveness.",
+      "readingB": "Odili volunteers this unflattering motive, which can support candour rather than deliberate deception. Ally's novel-wide argument does not make every Chapter 4 observation false: accurate reporting and a self-interested moral perspective can coexist.",
+      "verdict": "Read through Ally's challenge to Odili's objectivity, the narrator's pleasure at Mrs Nanga's departure makes his criticism of privilege ironic, because he is also arranging to use that household for his own convenience.",
+      "link": "Ally's published argument, verified in the university repository abstract and the article's extracted Introduction, concerns unreliable narration across the novel. BookRags and SuperSummary locate the hostess-departure motive in Chapter 4. Ally is credited only with the general lens; this specific application is original study analysis.",
+      "sources": [
+        {
+          "title": "Flying from the Enchanter: From Narrative Empathy to the Questioning of Narratorial Reliability in Chinua Achebe's A Man of the People",
+          "author": "Pascal H. Ally",
+          "url": "https://www.jpanafrican.org/docs/vol8no6/8.6-3-Ally.pdf",
+          "locator": "Introduction; Journal of Pan African Studies 8(6), 2015",
+          "support": "Challenges critical descriptions of Odili as detached and objective; argues that textual clues undermine narrative empathy and that unreliable narration generates irony. The returned extraction contains the Introduction, not a verified chapter-specific discussion."
+        },
+        {
+          "title": "Flying from the enchanter: from narrative empathy to the questioning of narratorial reliability in A Man of the People — repository record",
+          "author": "Pascal H. Ally; White Rose Research Online record",
+          "url": "https://eprints.whiterose.ac.uk/id/eprint/183407/",
+          "locator": "Abstract and Metadata",
+          "support": "Identifies the author, refereed publication in Journal of Pan African Studies 8(6), 2015, and independently gives the article's argument against treating Odili as an objective narrator."
+        },
+        {
+          "title": "A Man of the People — Chapter 4 Summary & Analysis",
+          "author": "BookRags (unsigned editorial guide)",
+          "url": "https://www.bookrags.com/studyguide-a-man-of-the-people/chapanal004.html",
+          "locator": "Summary, first visible paragraph",
+          "support": "Confirms Odili's pleasure at Mrs Nanga's departure because it clears the way for Elsie to visit the guest suite."
+        },
+        {
+          "title": "A Man of the People: Chapter 3–6 Summary & Analysis",
+          "author": "SuperSummary (unsigned editorial guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-3-6/",
+          "locator": "Chapter 4 Summary, first paragraph",
+          "support": "Confirms the planned village visit, Odili's intention to entertain Elsie and his preference that Mrs Nanga be absent despite his private apartment."
+        }
+      ]
     }
   ],
   "question": "How does Achebe use Odili's position as a guest in Chapter 4 to expose the workings of power and complicate his character?",

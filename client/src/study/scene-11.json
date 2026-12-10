@@ -7,204 +7,170 @@
   "source": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
   "blocks": [
     {
-      "group": "Odili's changing feelings and Edna's letter",
-      "passage": "Leaving Edna's family home, Odili recognises that he wants her for her own sake. Revenge against Nanga has become a less immediate reason for pursuing her.",
-      "evidence": "wants her for her own sake",
-      "themes": ["gender", "morality", "voice"],
-      "readingA": "Achebe allows Odili to reconsider the purpose of his pursuit after a difficult farewell. Recognising Edna as someone he cares about shifts attention away from the competition between men and towards her individual value.",
-      "readingB": "The change is reported by Odili himself, who benefits from presenting his desire as more generous. His affection may be genuine while his account still makes his own emotional development more prominent than Edna's wishes.",
-      "verdict": "The admission marks a change, but Edna's subsequent letter provides a better test of whether he listens to her.",
-      "link": "Chapter 8's plan to use Edna for revenge makes this recognition significant without erasing the earlier motive."
+      "kind": "scene",
+      "group": "A letter under pressure",
+      "passage": "Edna's letter explains her reluctance to marry Nanga and her fear that her father will nearly kill her if she refuses, because he has received money from Nanga.",
+      "evidence": "her fear that her father will nearly kill her if she refuses",
+      "themes": [
+        "gender",
+        "power",
+        "voice"
+      ],
+      "locator": "Chapter 11, Edna's letter delivered by Peter after Odili returns home",
+      "readingA": "Achebe inserts Edna's written account into Odili's first-person narrative. Her explanation makes the father's financial dependence and threatened violence visible, so the marriage conflict exceeds Odili's rivalry with Nanga.",
+      "readingB": "Edna communicates her predicament, but the letter still reaches readers through Odili's narration. Her reluctance to marry Nanga establishes pressure, not a promise to marry Odili.",
+      "verdict": "By placing Edna's fear of her father's violence in her letter, Achebe shows that Nanga's money restricts her marital choice within the household, beyond the romantic contest Odili describes.",
+      "link": "Both public guides locate the letter in Chapter 11 and connect fear of refusal with money already received by her father. The argument about the inserted perspective is this card's application, not a quotation from either guide.",
+      "sources": [
+        {
+          "title": "A Man of the People: Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 11 Summary, paragraph beginning with Peter handing Odili the letter",
+          "support": "Confirms Peter delivers the letter, Edna's reluctance, her father's receipt of money and her fear of near-fatal violence if she refuses."
+        },
+        {
+          "title": "Chapter 10 to 13 Summary and Analysis of A Man of the People by Chinua Achebe",
+          "author": "Ridwan Adedeji",
+          "url": "https://literaturepadi.com.ng/2026/02/28/chapter-10-to-13-summary-and-analysis-of-a-man-of-the-people-by-chinua-achebe/",
+          "locator": "Chapter 11 Summary, paragraph on the blue envelope",
+          "support": "Independently corroborates the letter and describes the father's inability to refund the marriage payment. Used for scene facts, not as scholarly criticism."
+        }
+      ]
     },
     {
-      "group": "Odili's changing feelings and Edna's letter",
-      "passage": "Odili questions whether his political ambition is independent of his private desires. He accepts that ambition, affection and revenge can strengthen his determination together.",
-      "evidence": "questions whether his political ambition is independent",
-      "themes": ["voice", "morality", "power"],
-      "readingA": "By giving Odili room to examine his motives, Achebe avoids making the opposition candidate a simple embodiment of virtue. The admission encourages readers to distinguish a worthwhile political challenge from the imperfect reasons for undertaking it.",
-      "readingB": "Odili's acceptance of mixed motives can also become permission to stop questioning them. Treating revenge as useful determination lets him turn an uncomfortable ethical problem into a source of confidence.",
-      "verdict": "His candour earns trust, but the decision to keep these motives together leaves their practical consequences unresolved.",
-      "link": "The later refusal to finance an attack on Nanga's car tests whether admitted revenge controls his campaign decisions."
+      "kind": "scene",
+      "group": "Protection stops at retaliation",
+      "passage": "After repeated attacks by Nanga's Youth Vanguard, Odili permits his guards to carry weapons, but refuses Boniface's request for money to hire men to burn Nanga's car.",
+      "evidence": "refuses Boniface's request for money to hire men to burn Nanga's car",
+      "themes": [
+        "morality",
+        "power"
+      ],
+      "locator": "Chapter 11, Boniface's proposal during the campaign's escalating violence",
+      "readingA": "Achebe sequences defensive arming before a proposed paid attack. Odili's refusal draws a practical boundary within a compromised campaign: he accepts protection but stops short of financing revenge against Nanga's property.",
+      "readingB": "Arming the guards already increases their capacity for violence. Refusing this particular attack demonstrates restraint without establishing that Odili can control all their future conduct.",
+      "verdict": "Achebe makes Odili's restraint concrete by setting his permission to arm the guards against his refusal to fund the burning of Nanga's car, distinguishing necessary protection from organised retaliation.",
+      "link": "The Chapter 11 summaries verify the attacks, weapons and refused car-burning proposal in that order. The contrast between protection and retaliation is the card's formal reading of this sequence.",
+      "sources": [
+        {
+          "title": "A Man of the People: Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 11 Summary, bodyguards paragraph",
+          "support": "Names Boniface, identifies attacks by Nanga's Youth Vanguard and confirms Odili refuses the request to hire men to burn Nanga's car."
+        },
+        {
+          "title": "Chapter 10 to 13 Summary and Analysis of A Man of the People by Chinua Achebe",
+          "author": "Ridwan Adedeji",
+          "url": "https://literaturepadi.com.ng/2026/02/28/chapter-10-to-13-summary-and-analysis-of-a-man-of-the-people-by-chinua-achebe/",
+          "locator": "Chapter 11 Summary, campaign-headquarters and Boniface paragraph",
+          "support": "Independently confirms attacks precede permission for weapons and places Boniface's car-burning request after this escalation."
+        }
+      ]
     },
     {
-      "group": "Odili's changing feelings and Edna's letter",
-      "passage": "Driving his party's car, Odili remembers once expecting a comfortable professional life. University radicalism had led him to reject the privileges he now enjoys again.",
-      "evidence": "privileges he now enjoys again",
-      "themes": ["morality", "postcolonial", "voice"],
-      "readingA": "Achebe places reflection on privilege beside the pleasure of possessing it. The contrast makes Odili's reforming identity unstable: political opposition has restored an attraction that his earlier principles supposedly overcame.",
-      "readingB": "A campaign vehicle also serves a practical purpose, so enjoyment alone does not prove surrender to corruption. Odili's willingness to recall his earlier rejection of comfort may show continuing awareness rather than complete hypocrisy.",
-      "verdict": "The contrast exposes temptation more clearly than misconduct; his use of campaign resources matters more than pleasure by itself.",
-      "link": "His father's later admiration of the car makes the same object a public sign of advancement, widening this private unease."
+      "kind": "primary",
+      "group": "Winning without a contest",
+      "passage": "elected unopposed",
+      "evidence": "elected unopposed",
+      "themes": [
+        "power",
+        "voice"
+      ],
+      "locator": "Chapter 11: Nanga visits Odili and his father and asks Odili to withdraw. The phrase is spoken by Nanga.",
+      "readingA": "Nanga wants his rivals in Bori to see an uncontested return as proof of popular support. He needs to remove the candidate whose presence would let voters test that claim. The two words compress the gap between an election as a public test and an election as a display.",
+      "readingB": "Returning a candidate unopposed is not itself proof of corruption. What changes the meaning here is the money and scholarship Nanga offers the person whose withdrawal would create that appearance of consent.",
+      "verdict": "When Nanga insists on being elected unopposed, he wants the appearance of unanimous support without giving voters the choice that could establish it.",
+      "link": "The quoted words and the audience in Bori appear in the same speech. Read them with the offer to Odili; the argument concerns how Nanga would manufacture the appearance of consent, not the legality of uncontested elections in general.",
+      "sources": [
+        {
+          "author": "Chinua Achebe, quoted in SuperSummary",
+          "title": "A Man of the People: Important Quotes",
+          "url": "https://www.supersummary.com/a-man-of-the-people/important-quotes/",
+          "locator": "Chapter 11 entry, guide page label 112; Nanga explains how his detractors in Bori should read his election. Edition not specified.",
+          "support": "Reproduces the two selected words in Nanga’s request and his stated aim of demonstrating support to people in Bori."
+        },
+        {
+          "title": "Chapter 10 to 13 Summary and Analysis of A Man of the People by Chinua Achebe",
+          "author": "Ridwan Adedeji",
+          "url": "https://literaturepadi.com.ng/2026/02/28/chapter-10-to-13-summary-and-analysis-of-a-man-of-the-people-by-chinua-achebe/",
+          "locator": "Chapter 11 Summary, paragraphs on Nanga's surprise visit and Odili's rejection",
+          "support": "Independently confirms postgraduate scholarship papers, £250 cash and the signed withdrawal condition at the father's house."
+        }
+      ],
+      "original": true
     },
     {
-      "group": "Odili's changing feelings and Edna's letter",
-      "passage": "Peter gives Odili a letter from Edna. She praises his kindness and apologises for her father's treatment of him.",
-      "evidence": "apologises for her father's treatment",
-      "themes": ["voice", "gender", "morality"],
-      "readingA": "The letter gives Edna a way to respond beyond the threatening encounter at her home. Achebe introduces her perspective after Odili's self-examination, allowing her judgement to complicate his account of his courage and intentions.",
-      "readingB": "Her apology also places the work of repairing a man's behaviour on a young woman. Readers may hear concern for Odili while noticing that she must manage the consequences of authority she does not control.",
-      "verdict": "The personal response gives Edna agency in communication, though its apologetic purpose reveals the limits surrounding that agency.",
-      "link": "Her description of pressure to marry Nanga immediately makes the family conflict more serious than an awkward farewell."
+      "kind": "scene",
+      "group": "A signature buys silence",
+      "passage": "At Odili's father's house, Nanga offers Odili a postgraduate scholarship and £250 on condition that he signs a paper withdrawing from the election; Odili refuses.",
+      "evidence": "on condition that he signs a paper withdrawing from the election",
+      "themes": [
+        "power",
+        "morality",
+        "postcolonial"
+      ],
+      "locator": "Chapter 11, Nanga's visit to Odili's father's house",
+      "readingA": "Achebe stages the offer as a conditional transaction inside the family home. The requested signature exposes the purpose of the educational benefit and cash: Nanga seeks to convert private advancement into the removal of public competition.",
+      "readingB": "A scholarship offers a real future to an unemployed teacher, which strengthens the temptation. The father's hospitality supplies social pressure but does not by itself prove that he arranged the offer.",
+      "verdict": "The condition that Odili sign away his candidacy makes Nanga's scholarship and £250 instruments of political control, while the domestic setting lets that bargain intrude into Odili's family relationships.",
+      "link": "Both guides identify the house, scholarship, amount, signed withdrawal condition and refusal in Chapter 11. Interpreting these combined benefits as electoral co-option follows from the explicit condition rather than from a general claim about corruption.",
+      "sources": [
+        {
+          "title": "A Man of the People: Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 11 Summary, final paragraph",
+          "support": "Confirms Nanga is welcomed by Odili's father and offers the secured scholarship plus 250 pounds for a signed promise to step down; Odili refuses."
+        },
+        {
+          "title": "Chapter 10 to 13 Summary and Analysis of A Man of the People by Chinua Achebe",
+          "author": "Ridwan Adedeji",
+          "url": "https://literaturepadi.com.ng/2026/02/28/chapter-10-to-13-summary-and-analysis-of-a-man-of-the-people-by-chinua-achebe/",
+          "locator": "Chapter 11 Summary, paragraphs on Nanga's surprise visit and Odili's rejection",
+          "support": "Independently confirms postgraduate scholarship papers, £250 cash and the signed withdrawal condition at the father's house."
+        }
+      ]
     },
     {
-      "group": "Odili's changing feelings and Edna's letter",
-      "passage": "Edna explains that she does not want the marriage to Nanga. She fears her father's violence because he has accepted so much money from the minister.",
-      "evidence": "fears her father's violence",
-      "themes": ["gender", "power", "morality"],
-      "readingA": "Achebe connects Edna's restricted choice to a financial relationship between men. Her fear shows how Nanga's wealth operates inside a household, turning a marriage decision into an obligation backed by threatened violence.",
-      "readingB": "The explanation also qualifies Odili's hope that affection will settle their situation. Edna's difficulty is material and familial, so a romantic reading that concentrates on her feelings for him risks overlooking the danger she names.",
-      "verdict": "Her stated reluctance supports sympathy for her, while the financial pressure explains why reluctance cannot easily become refusal.",
-      "link": "Nanga later offers Odili money to withdraw politically, revealing another attempt to determine a person's choices through payment."
-    },
-    {
-      "group": "Friendship and the limits of self-defence",
-      "passage": "Edna ends her letter by hoping that she and Odili can remain friends. Odili searches her message for signs of deeper affection.",
-      "evidence": "hoping that she and Odili can remain friends",
-      "themes": ["voice", "gender"],
-      "readingA": "Achebe creates a gap between what Edna communicates and what Odili hopes to discover. Friendship offers genuine connection, but the narrator's romantic attention makes readers assess how much his interpretation depends on desire.",
-      "readingB": "Edna's constrained circumstances may make indirect communication necessary. Her cautious ending could protect a relationship she values without openly challenging her father's plans, rather than simply expressing a lack of romantic interest.",
-      "verdict": "The friendship is explicit; stronger affection remains an interpretation that later actions must support.",
-      "link": "Her rejection of Odili in Chapter 12 prevents readers from treating this hopeful exchange as a secure romantic promise."
-    },
-    {
-      "group": "Friendship and the limits of self-defence",
-      "passage": "Edna congratulates Odili on his new car. Her letter places a sign of his improved fortunes beside her account of being trapped by Nanga's money.",
-      "evidence": "congratulates Odili on his new car",
-      "themes": ["postcolonial", "gender", "power"],
-      "readingA": "The combination shows how material success enters even an intimate exchange. Achebe makes the vehicle socially visible: Odili's political resources help change how others see him, regardless of his opposition to corrupt enrichment.",
-      "readingB": "The congratulations may be ordinary kindness rather than admiration for wealth. Read beside Edna's financial predicament, it can also show that she recognises Odili's new mobility while lacking comparable freedom herself.",
-      "verdict": "The contrast in their circumstances carries more weight than assuming that her congratulations reveal materialism.",
-      "link": "Odili's father also notices the vehicle at Urua, showing that its meaning extends beyond the private relationship."
-    },
-    {
-      "group": "Friendship and the limits of self-defence",
-      "passage": "Odili assembles a team of bodyguards led by Boniface. His campaign now depends on men able to protect him physically.",
-      "evidence": "team of bodyguards led by Boniface",
-      "themes": ["power", "morality", "postcolonial"],
-      "readingA": "Achebe shifts from inward reflection to the practical conditions of political participation. A candidate needs physical protection before he can argue his case, exposing how intimidation limits the freedom that an election should offer.",
-      "readingB": "The guards also make Odili resemble the powerful men he opposes. Even when the purpose is defensive, dependence on force complicates the distinction between reforming politics and the methods already used by its rulers.",
-      "verdict": "The attacks explain the need for protection, but Boniface's later proposal shows that protection can acquire purposes of its own.",
-      "link": "The suggested burning of Nanga's car tests how firmly Odili controls the team hired to defend him."
-    },
-    {
-      "group": "Friendship and the limits of self-defence",
-      "passage": "Repeated attacks by Nanga's Youth Vanguard make campaign journeys dangerous. Odili allows his guards to carry weapons as the threat increases.",
-      "evidence": "allows his guards to carry weapons",
-      "themes": ["power", "morality"],
-      "readingA": "The ordering gives a reason for Odili's concession: violence comes before his permission to arm the guards. Achebe encourages readers to recognise a response to intimidation rather than equating both sides without considering their actions.",
-      "readingB": "The concession still increases the campaign's capacity for violence. A defensive justification may be sincere while making later restraint harder, especially when the guards judge political success differently from their employer.",
-      "verdict": "The sequence supports necessity, but it cannot guarantee how weapons will be used once authorised.",
-      "link": "Boniface's next request turns this growing capacity towards retaliation, forcing Odili to draw a more precise moral boundary."
-    },
-    {
-      "group": "Friendship and the limits of self-defence",
-      "passage": "Boniface asks Odili to pay men to burn Nanga's car. Odili refuses to finance this retaliatory attack despite the danger facing his own campaign.",
-      "evidence": "refuses to finance this retaliatory attack",
-      "themes": ["morality", "power"],
-      "readingA": "Achebe gives Odili a concrete ethical decision rather than a general declaration against corruption. Refusing payment separates protection from revenge and shows that his anger does not determine every choice he makes.",
-      "readingB": "Boniface's proposal exposes the practical disagreement within the opposition campaign. Restraint may preserve Odili's principles while appearing ineffective to men who experience elections as contests decided by intimidation and force.",
-      "verdict": "The refusal is a meaningful limit because it rejects a specific opportunity to retaliate, though it leaves the problem of safety intact.",
-      "link": "His later rejection of Nanga's money repeats the act of refusing a transaction, making conduct more persuasive than political claims."
-    },
-    {
-      "group": "The campaign enters Odili's father's house",
-      "passage": "Odili campaigns from Urua and stays with his father. The family home becomes the base of a challenge to Nanga's political authority.",
-      "evidence": "family home becomes the base",
-      "themes": ["power", "postcolonial", "morality"],
-      "readingA": "Achebe places opposition politics inside a household rather than keeping it in public meeting spaces. The arrangement makes the campaign dependent on family support and exposes relatives to consequences they have not chosen independently.",
-      "readingB": "Returning home also gives Odili a local foundation after losing his job in Anata. His political identity depends on belonging and practical shelter as well as the intellectual convictions associated with the new party.",
-      "verdict": "The setting supplies security for the moment while making political pressure capable of reaching the family directly.",
-      "link": "Chapter 12's punishment of his father turns this shared domestic space into evidence of opposition activity in the authorities' eyes."
-    },
-    {
-      "group": "The campaign enters Odili's father's house",
-      "passage": "Odili's father is impressed by his son's car. The possession gives him an immediately visible measure of what the new political venture has delivered.",
-      "evidence": "father is impressed by his son's car",
-      "themes": ["postcolonial", "power", "voice"],
-      "readingA": "Achebe lets material evidence shape the father's first response to the campaign. The car makes political activity look rewarding before any argument about reform is considered, suggesting why promises of principle may struggle against visible benefits.",
-      "readingB": "A father's pleasure in his son's improved circumstances need not amount to approval of corruption. The response may express family pride, although Odili's viewpoint encourages readers to connect it with a wider appetite for political rewards.",
-      "verdict": "His later doubts about funding make the material emphasis clear, but admiration alone does not establish his whole political outlook.",
-      "link": "Odili's earlier reflection on enjoying the car prevents him from standing entirely outside his father's response."
-    },
-    {
-      "group": "The campaign enters Odili's father's house",
-      "passage": "Odili's father doubts that the C.P.C. can finance a contest against Nanga. Money becomes his measure of the challenger's prospects.",
-      "evidence": "doubts that the C.P.C. can finance a contest",
-      "themes": ["power", "postcolonial"],
-      "readingA": "The doubt directs readers towards unequal resources rather than unequal arguments. Achebe shows that an electoral challenge may fail because one side controls money and influence, even when the challenger has reasons to oppose it.",
-      "readingB": "The father's assessment can be practical rather than merely cynical. He recognises a difficulty that Odili's determination cannot remove, making his scepticism a challenge to the assumption that moral conviction ensures political effectiveness.",
-      "verdict": "The funding problem is real, although treating it as decisive risks accepting the existing imbalance as permanent.",
-      "link": "Max's Chapter 12 defence of taking Koko's money returns to this disadvantage but proposes a method Odili finds morally damaging."
-    },
-    {
-      "group": "The campaign enters Odili's father's house",
-      "passage": "When Nanga arrives, Odili's father welcomes him although the minister identifies Odili as his enemy. Hospitality continues across the political division.",
-      "evidence": "welcomes him although the minister identifies Odili as his enemy",
-      "themes": ["power", "morality"],
-      "readingA": "Achebe contrasts the language of political hostility with the father's reception of the visitor. Domestic courtesy gives Nanga access to a place where Odili might expect protection from public conflict, increasing the pressure of the encounter.",
-      "readingB": "The welcome can also preserve the father's authority over his own household. Refusing to adopt his son's hostility immediately may reflect established obligations of hospitality rather than an intention to betray him.",
-      "verdict": "The welcome is ambiguous in motive, but its effect is concrete: Nanga gains an audience inside the campaign's base.",
-      "link": "The father's criticism in Chapter 12 makes his reception look more receptive to the proposed bargain than neutral courtesy alone."
-    },
-    {
-      "group": "The campaign enters Odili's father's house",
-      "passage": "Odili tries to ignore Nanga's presence. He is then summoned to join the minister and his father for their conversation.",
-      "evidence": "summoned to join the minister and his father",
-      "themes": ["power", "voice"],
-      "readingA": "The movement from avoidance to a required encounter limits Odili's control over the scene. Achebe lets the visitor and the older household authority determine the occasion, putting the challenger in the position of someone called to answer.",
-      "readingB": "Odili's avoidance is itself a choice, perhaps intended to deny Nanga the appearance of friendly relations. It also postpones the direct political confrontation he has publicly undertaken, exposing tension between private resentment and formal opposition.",
-      "verdict": "The summons creates pressure, but Odili's eventual response shows that control of the meeting does not ensure control of his decision.",
-      "link": "The written withdrawal condition that follows makes clear why Nanga needs more than Odili's reluctant attendance."
-    },
-    {
-      "group": "Nanga's bargain and Odili's refusal",
-      "passage": "At Odili's father's house, Nanga offers a scholarship and two hundred and fifty pounds. Odili must sign a promise to withdraw from the election.",
-      "evidence": "sign a promise to withdraw",
-      "themes": ["power", "morality", "postcolonial"],
-      "readingA": "Achebe makes the condition of the offer explicit, exposing a private bargain designed to remove public competition. The required signature seeks an identifiable commitment, so apparent generosity operates as a means of controlling the election.",
-      "readingB": "The combination also gives Odili a plausible alternative future rather than presenting a meaningless temptation. Education and cash address real aspirations, making the pressure stronger because acceptance could look like sensible advancement to his father.",
-      "verdict": "The withdrawal condition governs the offer's meaning: its benefits are inseparable from surrendering political independence.",
-      "link": "Chapter 12's argument over the moral force of Max's signed promise complicates the significance of such commitments."
-    },
-    {
-      "group": "Nanga's bargain and Odili's refusal",
-      "passage": "Nanga brings the scholarship back into his dealings with Odili. An educational opportunity once discussed during their friendship now accompanies a demand for political retreat.",
-      "evidence": "educational opportunity once discussed during their friendship",
-      "themes": ["postcolonial", "power", "morality"],
-      "readingA": "Achebe revisits an earlier promise so that readers reassess patronage across the relationship. Access to further education appears dependent on a minister's intervention, allowing a public opportunity to become a personal instrument of political influence.",
-      "readingB": "The return of the scholarship also reminds readers why Odili initially found Nanga attractive as a patron. The offer exploits an established wish, so the encounter is psychologically more complicated than a stranger's attempt at bribery.",
-      "verdict": "The changed condition reveals the danger of dependence without making Odili's original educational ambition blameworthy.",
-      "link": "Chapter 2's invitation to discuss overseas training now looks less secure as disinterested kindness, altering judgement of Nanga's early welcome."
-    },
-    {
-      "group": "Nanga's bargain and Odili's refusal",
-      "passage": "Nanga tells Odili that Max has already accepted money to abandon the contest. Odili believes his friend would not have surrendered and treats the claim as a lie.",
-      "evidence": "Max has already accepted money",
-      "themes": ["voice", "power", "morality"],
-      "readingA": "Nanga uses the absent friend's supposed example to make refusal look isolated and impractical. Achebe restricts the immediate information to a claim heard by Odili, creating uncertainty at the point when he must make his decision.",
-      "readingB": "Odili's confidence expresses loyalty but also relies on an idealised view of his ally. He assumes payment and surrender belong together, leaving no room for a strategy that accepts money while continuing the campaign.",
-      "verdict": "The claim pressures Odili effectively even though its account of political surrender will prove misleading.",
-      "link": "Max's Chapter 12 admission confirms the payment but denies withdrawal, correcting both Nanga's presentation and Odili's certainty."
-    },
-    {
-      "group": "Nanga's bargain and Odili's refusal",
-      "passage": "Odili rejects Nanga's offer and insults him as an uncultivated man. His refusal preserves the campaign, but his anger makes the confrontation personal.",
-      "evidence": "rejects Nanga's offer and insults him",
-      "themes": ["morality", "voice", "power"],
-      "readingA": "Achebe gives Odili an action that protects his independence under direct pressure. The rejection deserves respect because it prevents the minister from purchasing an opponent's disappearance and costs Odili a valuable opportunity.",
-      "readingB": "The insult introduces educated superiority into the assertion of principle. Odili attacks Nanga's cultural standing as well as his conduct, allowing readers to recognise personal resentment and class prejudice within a defensible decision.",
-      "verdict": "The refusal is stronger evidence of principle than the insult; combining them prevents an uncomplicated heroic reading.",
-      "link": "The opening acceptance of mixed motives prepares readers for this ending, where ethical resistance and wounded pride remain intertwined."
-    },
-    {
-      "group": "Nanga's bargain and Odili's refusal",
-      "passage": "After rejecting the bargain, Odili notices Nanga's men waiting in the Cadillac outside. The minister's visit ends with physical power still close at hand.",
-      "evidence": "Nanga's men waiting in the Cadillac outside",
-      "themes": ["power", "morality"],
-      "readingA": "Achebe places the waiting entourage beside the failed financial approach, making force part of the encounter's setting. Readers leave the chapter aware that rejecting money has not removed the resources available to Odili's opponent.",
-      "readingB": "The observation is filtered through a narrator already expecting violence. Its significance comes from that fear and the earlier attacks; the men's presence alone does not describe a new assault at the house.",
-      "verdict": "The detail sustains threat without resolving it, so Odili's moral success remains separate from his physical security.",
-      "link": "Chapter 12's warning about Dogo at Edna's home extends the same intimidation into the personal relationship, narrowing Odili's freedom further."
+      "kind": "critic",
+      "group": "Principle with educated contempt",
+      "passage": "David Carroll argues that Odili's European-style education shapes a theoretical public morality and an alienated judgement of local loyalties, while Nanga combines a survival ethic with genuine rapport with his constituents.",
+      "evidence": "Odili's European-style education shapes a theoretical public morality",
+      "themes": [
+        "voice",
+        "morality",
+        "postcolonial"
+      ],
+      "locator": "Novel-wide lens: David Carroll, Chinua Achebe (Palgrave Macmillan, 1990), chapter 5, pp. 119–120; application: Chapter 11, Odili's refusal and insult",
+      "readingA": "Carroll's contrast between the two men's moral perspectives offers a lens for the confrontation. In Chapter 11 Achebe couples Odili's refusal of the payoff with an insult about Nanga's lack of cultivation; the action defends independence while the insult exposes educated status-consciousness. This chapter application is ours.",
+      "readingB": "Carroll's observation concerns the novel-wide relationship, especially Odili's early detachment. Chapter 11 also gives Odili a specific principled refusal, so educated contempt does not exhaust the meaning of his resistance.",
+      "verdict": "Read through Carroll's account of Odili's education-shaped moral detachment, the Chapter 11 insult about Nanga's lack of cultivation complicates the refusal: Odili protects his independence while asserting cultural superiority.",
+      "link": "Carroll's publisher-hosted preview, pp. 119–120, supports the attributed contrast, not this particular Chapter 11 conclusion. The chapter guide verifies that Odili refuses the offer and insults Nanga, and its analysis connects the insult with intellectual difference; no exact novel wording is reproduced.",
+      "sources": [
+        {
+          "title": "A Man of the People, chapter 5 in Chinua Achebe",
+          "author": "David Carroll",
+          "url": "https://page-one.springer.com/pdf/preview/10.1057/9780230375215_5",
+          "locator": "Chinua Achebe, Palgrave Macmillan, 1990, pp. 119–120, public preview",
+          "support": "Carroll describes Odili's education-derived theoretical morality and refusal to value local loyalties; he contrasts this with Nanga's survival morality and rapport with the people. This is a scholarly novel-wide claim, not a Chapter 11-specific statement."
+        },
+        {
+          "title": "A Man of the People: Chapter 9–13 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
+          "locator": "Chapter 11 Summary, final paragraph; Chapter 9–13 analysis, paragraph on the visit to Odili's father",
+          "support": "Verifies refusal and insult in Chapter 11; the analysis explains that Odili emphasises his intellectual difference from Nanga. Used to locate the scene, not to attribute the chapter application to Carroll."
+        },
+        {
+          "title": "Chapter 10 to 13 Summary and Analysis of A Man of the People by Chinua Achebe",
+          "author": "Ridwan Adedeji",
+          "url": "https://literaturepadi.com.ng/2026/02/28/chapter-10-to-13-summary-and-analysis-of-a-man-of-the-people-by-chinua-achebe/",
+          "locator": "Chapter 11 Summary, final paragraph",
+          "support": "Independently corroborates Odili's rejection and derogatory insult at the end of Nanga's visit."
+        }
+      ]
     }
   ],
   "question": "How does Achebe make Odili's rejection of Nanga's offer in Chapter 11 both an assertion of principle and a revealing moment of character?",

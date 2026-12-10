@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { scenes } from "./catalog";
+import { blockKind, scenes } from "./catalog";
 import {
   checkResponse,
   dailyTask,
@@ -72,7 +72,7 @@ describe("site-authored catalog exercises", () => {
     for (let chapterIndex = 0; chapterIndex < scenes.length; chapterIndex++) {
       for (let skill = 0; skill < 4; skill++) {
         const task = makeTask(chapterIndex, skill);
-        expect(task.block).toBe(scenes[chapterIndex].blocks[0]);
+        expect(scenes[chapterIndex].blocks).toContain(task.block);
         expect(task.check.choices).toHaveLength(4);
         expect(new Set(task.check.choices).size).toBe(4);
         expect(task.check.correct).toBeGreaterThanOrEqual(0);
@@ -81,7 +81,7 @@ describe("site-authored catalog exercises", () => {
           20
         );
         expect(task.check.explanation).toContain(task.block.verdict);
-        expect(task.model).toContain(task.block.readingA);
+        expect(task.model).toBe(task.block.verdict);
         expect(task.studyPoints).toContain(task.block.link);
         expect(task.question).not.toBe(task.scene.question);
         positions.add(task.check.correct);
@@ -96,15 +96,18 @@ describe("site-authored catalog exercises", () => {
     expect(new Set(tasks.map(t => t.question)).size).toBe(24);
     for (const task of tasks) {
       expect(task.scene.blocks).toContain(task.block);
-      expect(task.block.passage).toContain(task.block.evidence);
-      if (!task.block.original)
+      if (blockKind(task.block) === "achebe-quotation")
+        expect(task.block.passage).toContain(task.block.evidence);
+      if (blockKind(task.block) === "study-paraphrase")
         expect(task.question).toContain("study paraphrase");
+      if (blockKind(task.block) === "critical-paraphrase")
+        expect(task.question).toContain("critical");
     }
   });
   it("prepares editable AO1–AO4 analysis without a network call or official mark", () => {
     const task = makeTask(0, 0);
     const discussion = taskDiscussion(task, "A student's complete draft");
-    expect(discussion.kind).toBe("achebe-quotation");
+    expect(discussion.kind).toBe(blockKind(task.block));
     expect(discussion.passage).toBe(task.block.passage);
     expect(discussion.prompt).toContain("AO1–AO4");
     expect(discussion.prompt).toContain(
@@ -112,9 +115,8 @@ describe("site-authored catalog exercises", () => {
     );
     expect(discussion.prompt).toContain(task.question);
     expect(discussion.prompt).toContain("A student's complete draft");
-    expect(taskDiscussion(makeTask(1, 1), "draft").kind).toBe(
-      "study-paraphrase"
-    );
+    const other = makeTask(1, 1);
+    expect(taskDiscussion(other, "draft").kind).toBe(blockKind(other.block));
   });
 });
 
@@ -193,4 +195,90 @@ describe("editable draft and honest review progress", () => {
       expect(result.response).toBe(answer);
     }
   );
+});
+
+// Exercise the new contract even while the chapter bank is being populated.
+describe("curated card integrity", () => {
+  it("grounds non-first-card quizzes in the card actually displayed", () => {
+    for (let chapter = 0; chapter < scenes.length; chapter++) {
+      for (let at = 0; at < scenes[chapter].blocks.length; at++) {
+        const task = makeTask(chapter, at, at);
+        expect(task.block).toBe(scenes[chapter].blocks[at]);
+        expect(task.check.stem).toContain(task.block.group);
+        expect(task.check.choices[task.check.correct]).toBe(task.block.verdict);
+        expect(task.check.explanation).toContain(task.block.readingB);
+        expect(task.check.stem).not.toContain("No one can deny");
+      }
+    }
+  });
+  it("rotates through every actual card count rather than only chapter openings", () => {
+    for (let chapter = 0; chapter < scenes.length; chapter++) {
+      const seen = new Set(
+        Array.from(
+          { length: scenes[chapter].blocks.length },
+          (_, cycle) => makeTask(chapter + cycle * scenes.length, 0).block
+        )
+      );
+      expect(seen.size).toBe(scenes[chapter].blocks.length);
+    }
+  });
+  it("treats critical cards as secondary even if a legacy original flag is present", () => {
+    const scene = scenes[0];
+    const old = scene.blocks[1];
+    scene.blocks[1] = {
+      ...old,
+      kind: "critic",
+      original: true,
+      group: "Critical argument about patronage",
+      passage: "A critic interprets patronage as a test of independence.",
+      evidence: "The critical interpretation of patronage",
+      locator: "Chapter 1 · Critical perspective",
+      sources: [
+        {
+          author: "Named critic",
+          title: "Critical essay",
+          url: "https://example.com/essay",
+          locator: "Section 2",
+          support: "An argument about patronage",
+        },
+      ],
+    };
+    try {
+      for (let skill = 0; skill < 4; skill++) {
+        const task = makeTask(0, skill, 1);
+        const request = taskDiscussion(task, "My draft");
+        expect(request.kind).toBe("critical-paraphrase");
+        expect(request.passage).toBe(scene.blocks[1].passage);
+        expect(task.question).toContain("critical");
+        expect(task.question).not.toContain("supplied Achebe quotation");
+        expect(request.context).toContain("Named critic");
+        expect(request.context).toContain("An argument about patronage");
+      }
+    } finally {
+      scene.blocks[1] = old;
+    }
+  });
+  it("versions evidence, judgements and rotated choices without modifying saved attempts", () => {
+    const scene = scenes[0];
+    const original = scene.blocks[0];
+    const before = makeTask(0, 0, 0);
+    const saved = {
+      [before.key]: { ...emptyProgress(), draft: "Original saved words" },
+    };
+    try {
+      scene.blocks[0] = {
+        ...original,
+        verdict: "A changed qualified judgement.",
+      };
+      const changed = makeTask(0, 0, 0);
+      expect(changed.key).not.toBe(before.key);
+      expect(saved[changed.key]).toBeUndefined();
+      expect(saved[before.key].draft).toBe("Original saved words");
+    } finally {
+      scene.blocks[0] = original;
+    }
+    const rotated = makeTask(scenes.length, 0, 0);
+    expect(rotated.key).not.toBe(before.key);
+    expect(before.key).toContain("curated-v2-");
+  });
 });

@@ -44,7 +44,17 @@ export const themes = {
 } as const;
 export type Theme = keyof typeof themes;
 export const themeIds = Object.keys(themes) as Theme[];
+export type CardSource = {
+  author: string;
+  title: string;
+  url: string;
+  locator: string;
+  support: string;
+};
 export type Block = {
+  kind: "primary" | "scene" | "critic";
+  locator: string;
+  sources: CardSource[];
   group: string;
   passage: string;
   evidence: string;
@@ -110,29 +120,31 @@ export const encyclopediaURL =
   "https://www.britannica.com/biography/Chinua-Achebe";
 export const criticismURL =
   "https://link.springer.com/chapter/10.1057/9780230375215_5";
-export const openingAttribution =
-  "Chinua Achebe, A Man of the People, Chapter 1, opening paragraph. The excerpts are not consecutive. Page numbers vary by edition.";
-
 export function chapterName(n: number) {
   return `Chapter ${String(n).padStart(2, "0")}`;
 }
 
+export function blockKind(block: Block): SourceKind {
+  if (block.kind === "critic") return "critical-paraphrase";
+  return block.kind === "primary" ? "achebe-quotation" : "study-paraphrase";
+}
+
 export function chapterDiscussion(scene: Scene, index: number): Discussion {
   const block = scene.blocks[index] ?? scene.blocks[0];
-  const nearby = block.original
-    ? scene.blocks.filter(b => b.original)
-    : scene.blocks.filter(b => b.group === block.group && !b.original);
+  const sources = (block.sources ?? []).map(
+    s => `${s.author}: ${s.title}, ${s.locator}. ${s.support} ${s.url}`
+  );
   return {
-    title: `${chapterName(scene.chapter)} · ${scene.title}`,
-    kind: block.original ? "achebe-quotation" : "study-paraphrase",
-    passage: nearby.map(b => b.passage).join("\n"),
+    title: `${chapterName(scene.chapter)} · ${block.group}`,
+    kind: blockKind(block),
+    passage: block.passage,
     evidence: block.evidence,
     notebook: {
       key: `chapter:${scene.chapter}`,
       at: scene.blocks.indexOf(block),
       tags: block.themes,
     },
-    context: `Scene: ${block.group}\nBefore: ${scene.before}\nAfter: ${scene.after}\nReading note: ${block.link}`,
+    context: [block.locator, block.link, ...sources].filter(Boolean).join("\n"),
   };
 }
 

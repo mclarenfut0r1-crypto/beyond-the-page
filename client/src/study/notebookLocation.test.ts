@@ -1,9 +1,9 @@
 import { describe, it, expect } from "vitest";
-import { noteLocation, reanchorNote } from "./notebookLocation";
+import { noteCard, noteLocation, reanchorNote } from "./notebookLocation";
 import { scenes, type Note } from "./catalog";
 const n: Note = { id: "test", themes: [], text: "My reading", quote: "" };
 describe("notebook source references", () => {
-  it("reports the visible guide line independently of edition page numbers", () => {
+  it("reports the visible card locator independently of edition page numbers", () => {
     const s = scenes[0];
     expect(
       noteLocation(
@@ -11,11 +11,11 @@ describe("notebook source references", () => {
         { ...n, quote: s.blocks[2].evidence, at: 2 },
         []
       )
-    ).toBe("Chapter 01 · Guide line 03");
+    ).toBe(`Chapter 01 · Card 03 · ${s.blocks[2].locator}`);
   });
   it("does not invent a reference for a missing quote", () =>
     expect(noteLocation("chapter:2", { ...n, quote: "absent" }, [])).toBe(
-      "Chapter 02"
+      "Chapter 02 · Retired guide note · Saved text only"
     ));
   it("respects an edition-specific PDF reference supplied by the student", () =>
     expect(
@@ -51,4 +51,19 @@ it("clears ambiguous anchors after edits", () => {
   );
   expect(result.at).toBeUndefined();
   expect(result.location).toBe("A");
+});
+
+it("keeps a mismatched saved offset retired even if the old quote exists elsewhere", () => {
+  const scene = scenes[0];
+  const note = { ...n, quote: scene.blocks[1].evidence, at: 0 };
+  expect(noteCard(scene, note)).toBeUndefined();
+  expect(noteLocation("chapter:1", note, [])).toContain("Retired guide note");
+  expect(note.quote).toBe(scene.blocks[1].evidence);
+});
+it("only recovers unanchored legacy notes when the saved evidence is unique", () => {
+  const scene = scenes[0];
+  const note = { ...n, quote: scene.blocks[1].evidence };
+  expect(noteCard(scene, note)).toBe(scene.blocks[1]);
+  const ambiguous = { ...scene, blocks: [scene.blocks[1], scene.blocks[1]] };
+  expect(noteCard(ambiguous, note)).toBeUndefined();
 });

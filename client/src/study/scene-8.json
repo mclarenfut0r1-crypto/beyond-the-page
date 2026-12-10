@@ -7,204 +7,156 @@
   "source": "https://www.supersummary.com/a-man-of-the-people/chapter-7-8/",
   "blocks": [
     {
-      "group": "Injured pride and the revenge plan",
-      "passage": "At Max's house, Odili feels unable to attack Nanga directly because the minister has official standing and a bodyguard.",
-      "evidence": "official standing and a bodyguard",
-      "themes": ["power", "morality"],
-      "readingA": "Achebe makes Odili's helplessness a consequence of unequal power. The minister's protection explains why leaving his house cannot by itself restore the younger man's sense of independence.",
-      "readingB": "Odili measures his situation through the possibility of striking back. His attention to Nanga's defences may therefore reveal the persistence of wounded pride rather than a developed criticism of political privilege.",
-      "verdict": "The protection is a real obstacle, but Odili's chosen response will determine whether his resistance serves anyone beyond himself.",
-      "link": "His next decision redirects the attack towards Edna, making the reader question who pays for Nanga's immunity."
+      "kind": "critic",
+      "group": "Edna beyond male revenge",
+      "passage": "Thomas Jay Lynn argues that the novel humanizes its leading women's predicaments and validates their choices; female self-possession matters to national independence.",
+      "evidence": "female self-possession matters to national independence",
+      "themes": [
+        "gender",
+        "morality",
+        "postcolonial"
+      ],
+      "locator": "Lynn, Abstract; chapter application: Chapter 8, Odili's revenge plan at Max's house",
+      "readingA": "Lynn's novel-wide lens directs attention to women's choices. My Chapter 8 application concerns the plot's sequence: Odili plans to pursue Edna as retaliation before joining the opposition, making her a means of restoring his standing against Nanga.",
+      "readingB": "Lynn's abstract describes the novel as a whole, not this episode. Chapter 8 establishes Odili's intention; it does not establish Edna's consent or determine her later response.",
+      "verdict": "By placing Odili's plan to pursue Edna before his party membership, Achebe exposes a political opponent whose desire for male revenge initially overrides the woman's independent wishes.",
+      "link": "Lynn's public abstract supplies the critical claim about female choice and independence. BookRags independently locates the Edna revenge decision in Chapter 8; applying Lynn's lens to that decision is this card's argument, not Lynn's stated chapter reading.",
+      "sources": [
+        {
+          "title": "Self-possession and the crisis of the post-colony in Achebe's A Man of the People",
+          "author": "Thomas Jay Lynn",
+          "url": "https://journals.sagepub.com/doi/10.1177/0021989421989086",
+          "locator": "Abstract; first published online 1 March 2021, The Journal of Commonwealth Literature 58(2), June 2023",
+          "support": "The abstract credits leading women with choices and self-ownership, and links female independence to the post-independent nation's potential. The Edna revenge application is mine."
+        },
+        {
+          "title": "A Man of the People — Chapter 8 Summary & Analysis",
+          "author": "BookRags editorial guide (unsigned)",
+          "url": "https://www.bookrags.com/studyguide-a-man-of-the-people/chapanal008.html",
+          "locator": "Summary, first paragraph",
+          "support": "The public summary identifies Odili's humiliation at Max's house and his decision to seek Edna, Nanga's intended second wife, for revenge."
+        }
+      ]
     },
     {
-      "group": "Injured pride and the revenge plan",
-      "passage": "Odili chooses to pursue Edna, Nanga's intended second wife, as a way of retaliating for what happened with Elsie.",
-      "evidence": "pursue Edna, Nanga's intended second wife",
-      "themes": ["gender", "morality", "power"],
-      "readingA": "The choice exposes the gendered terms of Odili's revenge: he imagines another woman's intimacy as something that can injure a rival man. Edna enters his plan before her own wishes receive attention.",
-      "readingB": "The intended marriage gives Odili a vulnerable point in Nanga's otherwise protected life. His calculation also shows how private relationships become entangled with the minister's public authority.",
-      "verdict": "The strategic explanation clarifies his choice, but the lack of concern for Edna makes its ethical cost more troubling.",
-      "link": "Nanga's offer of substitute women in Chapter 7 makes Odili's apparent opposition resemble the behaviour he resents."
+      "kind": "primary",
+      "group": "A sudden language retreat",
+      "passage": "dropped the pidgin",
+      "evidence": "dropped the pidgin",
+      "themes": [
+        "voice",
+        "power",
+        "postcolonial"
+      ],
+      "locator": "Chapter 8, founding-party meeting; SuperSummary Important Quotes, Chapter 8 entry describing the speaker's apology to the lady",
+      "readingA": "The abrupt action verb presents code-switching as a deliberate abandonment. During a meeting of a party claiming to represent ordinary people, a member apologises to the woman present and returns to English after a coarse pidgin remark; the small linguistic action tests the group's public claim against its conversational habits.",
+      "readingB": "The apology follows vulgar bodily imagery and is addressed to a woman. Courtesy about the remark's content is a plausible motive, so the switch alone does not prove contempt for pidgin speakers.",
+      "verdict": "The member's abrupt abandonment of pidgin after apologising to the woman makes the party's representative claim uneasy, although his embarrassment may concern vulgarity rather than the language itself.",
+      "link": "The public quotation guide reproduces these exact three novel words in an entry explicitly labelled Chapter 8. Its surrounding quotation verifies the apology and abrupt switch; the interpretation of class distance is my inference.",
+      "sources": [
+        {
+          "title": "A Man of the People — Important Quotes",
+          "author": "Chinua Achebe, quoted in SuperSummary's unsigned editorial guide",
+          "url": "https://www.supersummary.com/a-man-of-the-people/important-quotes/",
+          "locator": "Important Quotes, Chapter 8 entry about neutrality and the speaker's apology to the lady",
+          "support": "Exact verified micro-quotation: dropped the pidgin. The surrounding passage places the apology before the abandonment of pidgin. The guide supplies a chapter locator but no edition for its page number, so no print page is adopted."
+        }
+      ],
+      "original": true
     },
     {
-      "group": "Injured pride and the revenge plan",
-      "passage": "Odili comes to regard revenge as a duty required by his injured pride, rather than merely an available opportunity.",
-      "evidence": "revenge as a duty required by his injured pride",
-      "themes": ["morality", "voice"],
-      "readingA": "Odili gives emotional necessity the force of a moral obligation. Achebe lets readers see how a narrator can make his own desire appear compulsory without demonstrating that it is just.",
-      "readingB": "His determination can also register an attempt to recover agency after a humiliating encounter. The movement from paralysis to purpose gives his decision an understandable psychological urgency.",
-      "verdict": "The source of the obligation remains his pride, so understanding his urgency need not mean accepting his justification.",
-      "link": "The later invitation to join a reforming party offers a public outlet for this private determination, complicating the reader's trust in his commitment."
+      "kind": "scene",
+      "group": "Representation postponed until later",
+      "passage": "At the Common People's Convention's founding meeting, Odili asks how a group of professionals can represent ordinary people; the founders answer that wider membership will follow the planning stage.",
+      "evidence": "wider membership will follow the planning stage",
+      "themes": [
+        "power",
+        "postcolonial",
+        "voice"
+      ],
+      "locator": "Chapter 8, evening meeting at Max's house",
+      "readingA": "Achebe uses a question-and-answer exchange to expose a gap between the party's name and its present membership. The reply moves popular participation into the future while professionals retain control of the initial plans.",
+      "readingB": "A small professional founding group may be a practical starting point. The scene tests representation at the planning stage, not the eventual membership or policies of the party.",
+      "verdict": "Odili's question about the professional founders tests the Common People's Convention's name against its membership, while their promise of later recruitment leaves ordinary people outside the first decisions.",
+      "link": "BookRags independently verifies the question, professional composition and promise of later inclusion. SuperSummary corroborates the planning-stage explanation and identifies workers and unemployed people as intended recruits; the inference about initial control is mine.",
+      "sources": [
+        {
+          "title": "A Man of the People — Chapter 8 Summary & Analysis",
+          "author": "BookRags editorial guide (unsigned)",
+          "url": "https://www.bookrags.com/studyguide-a-man-of-the-people/chapanal008.html",
+          "locator": "Summary, second paragraph",
+          "support": "The public paragraph places the meeting at Max's house and records Odili's objection to an all-professional group and the assurance that all will be welcome later."
+        },
+        {
+          "title": "A Man of the People — Chapter 7–8 Summary & Analysis",
+          "author": "SuperSummary editorial guide (unsigned)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-7-8/",
+          "locator": "Chapter 8 Summary, paragraph beginning with Odili's invitation to the new party",
+          "support": "Corroborates the planning-stage defence and the proposed inclusion of workers and unemployed people; used as corroboration after the independent BookRags check."
+        }
+      ]
     },
     {
-      "group": "Injured pride and the revenge plan",
-      "passage": "When Odili tells Max about Elsie, he leaves out details that expose his humiliation and concentrates on his intended revenge.",
-      "evidence": "he leaves out details that expose his humiliation",
-      "themes": ["voice", "morality"],
-      "readingA": "The selective account shows Odili managing his image even with a friend. Achebe makes the act of telling part of the problem: a report can conceal vulnerability while appearing to explain events.",
-      "readingB": "Odili's admission of the omissions gives readers information Max lacks. His retrospective candour creates some trust because he reveals the self-protection shaping his earlier account.",
-      "verdict": "The admission supports an honest reading of his narration, while the omission exposes how unreliable his account within the story can be.",
-      "link": "His questions at the party meeting later display public confidence, which readers can compare with this concealed personal embarrassment."
+      "kind": "scene",
+      "group": "Two audiences for humiliation",
+      "passage": "When Odili tells Max about Nanga and Elsie, he omits humiliating details; his narration nevertheless discloses that omission to the reader.",
+      "evidence": "his narration nevertheless discloses that omission to the reader",
+      "themes": [
+        "voice",
+        "morality"
+      ],
+      "locator": "Chapter 8, Odili's account to Max after deciding on revenge",
+      "readingA": "Achebe separates the account delivered inside the story from the retrospective account delivered to readers. Max receives a managed grievance, while readers see the injured pride shaping it; disclosure makes self-protection visible without making Odili wholly dishonest.",
+      "readingB": "Admitting the omission also gives Odili credit for candour. This incident supports selective self-presentation to Max, rather than a claim that every part of the novel's narration is false.",
+      "verdict": "Odili's admission that he withheld humiliating details from Max gives readers a fuller account than his friend receives, exposing self-protection while also allowing retrospective candour.",
+      "link": "SuperSummary's Chapter 8 summary reproduces Odili's admission of omission and locates it in the conversation with Max. Kodah independently supplies a published novel-wide account of subjective first-person disclosure; the two-audience distinction is my application.",
+      "sources": [
+        {
+          "title": "A Man of the People — Chapter 7–8 Summary & Analysis",
+          "author": "SuperSummary editorial guide (unsigned)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-7-8/",
+          "locator": "Chapter 8 Summary, second paragraph, Odili's report to Max",
+          "support": "The guide reproduces an admission that Odili omits details to minimise humiliation and concentrate on revenge. This card paraphrases that event without reproducing further novel words."
+        },
+        {
+          "title": "Discourse of Denunciation: A Critical Reading of Chinua Achebe's Man of The People",
+          "author": "Mawuloe Koffi Kodah",
+          "url": "https://www.ajol.info/index.php/gjl/article/download/164006/153495",
+          "locator": "Ghana Journal of Linguistics 6.2 (2017), section 3.1, article p. 160",
+          "support": "Kodah describes the narrator as an active character who moderates disclosure from a subjective perspective. This is a novel-wide claim; Kodah does not analyse the conversation with Max here."
+        }
+      ]
     },
     {
-      "group": "Injured pride and the revenge plan",
-      "passage": "In explaining his selective account, Odili gives revenge priority over the details of the encounter with Elsie.",
-      "evidence": "gives revenge priority over the details",
-      "themes": ["voice", "gender", "morality"],
-      "readingA": "His narrowing attention turns a complicated encounter into a usable grievance. Elsie's experience becomes less important than the insult Odili believes he has suffered, limiting the perspective available to readers.",
-      "readingB": "The same concentration makes his next actions intelligible. Achebe establishes a firm emotional cause before expanding the story into party politics, so the change of setting does not erase his motive.",
-      "verdict": "The clear causal connection helps readers follow Odili, but the sidelining of Elsie weakens his claim to moral authority.",
-      "link": "The party invitation immediately broadens his opportunities, making it harder to separate political ambition from this concentrated grievance."
-    },
-    {
-      "group": "A people's party formed by professionals",
-      "passage": "Max introduces Odili to friends who are founding the Common People's Convention, and Odili agrees to join them.",
-      "evidence": "friends who are founding the Common People's Convention",
-      "themes": ["power", "morality"],
-      "readingA": "The introduction gives opposition politics an organised form beyond Odili's solitary revenge. Friendship provides access to collective action and offers him a chance to develop a broader purpose.",
-      "readingB": "Entry through Max's personal circle also resembles the network-based access that brought Odili close to Nanga. A new political position does not necessarily produce a new way of acquiring influence.",
-      "verdict": "The collective organisation is a genuine difference, but its dependence on personal connections deserves scrutiny.",
-      "link": "Odili's immediate question about the founders' social backgrounds tests whether this friendship network can become a party representing people outside it."
-    },
-    {
-      "group": "A people's party formed by professionals",
-      "passage": "Odili thanks the founders for admitting him, then asks why a party for ordinary people consists of professionals.",
-      "evidence": "a party for ordinary people consists of professionals",
-      "themes": ["power", "voice", "postcolonial"],
-      "readingA": "The question brings the party's representative claim under immediate examination. Achebe gives Odili a critical function here: he notices that the people named by the organisation are absent from its founding group.",
-      "readingB": "His challenge follows his acceptance and thanks, so he questions the group from a position of belonging. Readers may hear comfortable internal criticism rather than a willingness to reject elite leadership.",
-      "verdict": "The question is substantial, but the response he accepts will show how demanding his test actually is.",
-      "link": "The founders' promise of later recruitment answers the objection by shifting popular participation into the future."
-    },
-    {
-      "group": "A people's party formed by professionals",
-      "passage": "The founders explain that the party is still being planned and that workers and unemployed people will be included later.",
-      "evidence": "workers and unemployed people will be included later",
-      "themes": ["power", "postcolonial"],
-      "readingA": "Their answer recognises practical stages in building an organisation. A small founding group may need to establish arrangements before inviting a larger membership, so present composition need not settle its future character.",
-      "readingB": "The promise postpones the very participation that would justify the party's name. Professionals remain the decision-makers now, while less privileged people appear as future recruits to plans already taking shape.",
-      "verdict": "Later members' influence over policy would distinguish a practical beginning from permanent control by an educated minority.",
-      "link": "The following defence of intellectual leadership makes the current imbalance sound principled as well as temporary."
-    },
-    {
-      "group": "A people's party formed by professionals",
-      "passage": "A woman at the meeting argues that intellectuals have initiated major revolutions, and Odili accepts her explanation of the founders' role.",
-      "evidence": "intellectuals have initiated major revolutions",
-      "themes": ["power", "postcolonial", "voice"],
-      "readingA": "The historical comparison gives educated leadership a record of public service. It allows the founders to imagine their skills contributing to change rather than automatically disqualifying them from representing ordinary people.",
-      "readingB": "Odili's satisfaction may expose the appeal of an argument that flatters his own educated identity. The appeal to revolutionary precedent answers who can lead more readily than who will be heard.",
-      "verdict": "His quick acceptance leaves the distribution of authority less thoroughly examined than the founders' capacity to organise.",
-      "link": "The meeting's retreat from pidgin to English subsequently tests its claims through everyday behaviour rather than historical examples."
-    },
-    {
-      "group": "A people's party formed by professionals",
-      "passage": "During the meeting, a member briefly uses pidgin, apologises and returns to English.",
-      "evidence": "briefly uses pidgin, apologises and returns to English",
-      "themes": ["voice", "postcolonial", "power"],
-      "readingA": "Achebe places a small linguistic action beside the party's large representative claims. The apology makes a language associated with ordinary communication seem less acceptable in a discussion conducted on ordinary people's behalf.",
-      "readingB": "English may provide a shared professional medium for this planning meeting. The change alone does not establish how the party will speak when it addresses a wider electorate.",
-      "verdict": "The apology, rather than English itself, makes the social judgement attached to the language especially revealing.",
-      "link": "The promise to include workers later now carries an additional question: will their voices alter the group's accepted habits?"
-    },
-    {
-      "group": "Building the party and recalling independence",
-      "passage": "Max welcomes Odili's questioning and recalls his school reputation for diligence to the other founders.",
-      "evidence": "recalls his school reputation for diligence",
-      "themes": ["voice", "power"],
-      "readingA": "Max's response makes scrutiny a valued quality in the new group. His memory connects Odili's intervention with an established habit of careful enquiry rather than treating it as disloyalty.",
-      "readingB": "The friendly recognition also absorbs the challenge into the founders' social circle. Praise may make Odili feel accepted without requiring the group to change its composition or procedures.",
-      "verdict": "The response is more welcoming than defensive, but recognition of the questioner is not yet an answer to the representation problem.",
-      "link": "Max's subsequent discussion of long-term party building gives readers a more concrete measure of the organisation's seriousness."
-    },
-    {
-      "group": "Building the party and recalling independence",
-      "passage": "After the meeting, Max tells Odili that the new party will not win the next election and must first be built up.",
-      "evidence": "will not win the next election",
-      "themes": ["power", "morality"],
-      "readingA": "The admission distinguishes Max's commitment from a simple pursuit of immediate office. Achebe gives reform a longer timescale than Odili's desire to retaliate, creating tension between patient organisation and personal urgency.",
-      "readingB": "The expected defeat also reveals how difficult it is to challenge entrenched rulers. Sincerity may not be enough to create effective resistance in a system dominated by existing power.",
-      "verdict": "Max's realism strengthens confidence in his intentions while reducing confidence that good intentions can soon change the government.",
-      "link": "Odili's next question about money brings this long-term ambition down to the immediate resources an election requires."
-    },
-    {
-      "group": "Building the party and recalling independence",
-      "passage": "Odili asks Max where the party will find the money to contest an election.",
-      "evidence": "where the party will find the money",
-      "themes": ["power", "morality"],
-      "readingA": "The practical question prevents the discussion from remaining an expression of shared discontent. Achebe shows Odili recognising that an alternative government requires material support as well as persuasive ideals.",
-      "readingB": "Funding also opens a route by which dependence can compromise reform. Once the party needs resources, readers must consider whether its supporters will expect influence in return.",
-      "verdict": "The question demonstrates practical awareness; the conditions attached to financial support will determine its moral consequences.",
-      "link": "Max's distinction between election funds and bribes attempts to set a boundary before the later revelation of government involvement tests it."
-    },
-    {
-      "group": "Building the party and recalling independence",
-      "passage": "Max expects enough money to run a campaign but proposes leaving bribery to rival parties and exposing their corruption.",
-      "evidence": "leaving bribery to rival parties and exposing their corruption",
-      "themes": ["morality", "power"],
-      "readingA": "Max defines an ethical difference through a proposed method, not merely a party name. Exposure would ask voters to judge the ruling parties rather than purchasing their support in the same way.",
-      "readingB": "The plan may underestimate how strongly money shapes electoral behaviour. A campaign based on revealing misconduct assumes that voters have both the freedom and the inclination to punish it.",
-      "verdict": "His refusal of bribery gives reform a clear standard, though the chapter has not yet shown how successfully that standard can survive campaigning.",
-      "link": "The hopeful independence poem that follows places this proposed fresh start beside an earlier promise that failed."
-    },
-    {
-      "group": "Building the party and recalling independence",
-      "passage": "Max reads Odili a poem he wrote seven years earlier, around the beginning of their country's independence.",
-      "evidence": "a poem he wrote seven years earlier",
-      "themes": ["postcolonial", "voice", "morality"],
-      "readingA": "The old poem introduces a record of hope preceding the present political disappointment. Achebe broadens the men's conversation from campaign tactics to the expectations attached to national independence.",
-      "readingB": "The poem also presents Max through an intimate act of sharing his earlier self. His commitment gains a personal history, although the educated friends' shared response remains socially narrower than the nation they discuss.",
-      "verdict": "Its age gives Max's idealism continuity, while its private audience leaves the question of wider identification open.",
-      "link": "Their sadness at the contrast with current government turns this remembered hope into a judgement on present political life."
-    },
-    {
-      "group": "Accepting office and an insider's help",
-      "passage": "Both men are saddened by the distance between the poem's independence hopes and the government's corrupt political conduct.",
-      "evidence": "the distance between the poem's independence hopes and the government's corrupt political conduct",
-      "themes": ["postcolonial", "morality"],
-      "readingA": "The shared sadness gives opposition an emotional basis beyond Odili's humiliation. The contrast between remembered expectations and current conduct allows readers to recognise a genuinely public loss.",
-      "readingB": "Their response may also make reform attractive as a recovery of their own disappointed youth. Longing for an earlier ideal can unite them without specifying how a different government would meet ordinary people's needs.",
-      "verdict": "The national comparison widens Odili's concerns, but practical choices must show whether that feeling becomes accountable political action.",
-      "link": "His acceptance of an organising role next turns this reflective conversation into a commitment with responsibilities."
-    },
-    {
-      "group": "Accepting office and an insider's help",
-      "passage": "Max offers Odili the position of organising secretary in the Common People's Convention, and Odili accepts.",
-      "evidence": "the position of organising secretary",
-      "themes": ["power", "morality"],
-      "readingA": "The offer converts sympathy with a new party into a defined task. Achebe gives Odili a possible means of serving collective aims, making political activity more substantial than resentment expressed to a friend.",
-      "readingB": "A position also gives his desire for revenge access to organisation and influence. The sequence leaves readers unsure how far the public role has changed the personal motive established at the chapter's beginning.",
-      "verdict": "Accepting responsibility creates the possibility of growth, but the title alone does not establish a reformed purpose.",
-      "link": "The revelation about a junior minister immediately tests the moral independence of the organisation Odili has agreed to serve."
-    },
-    {
-      "group": "Accepting office and an insider's help",
-      "passage": "Odili discovers that a junior government minister helped bring the party into being and objects to starting with such a connection.",
-      "evidence": "a junior government minister helped bring the party into being",
-      "themes": ["morality", "power"],
-      "readingA": "His objection demonstrates that resentment has not erased his concern about corruption. Achebe lets him challenge his own side, giving readers grounds to distinguish him from an entirely opportunistic opponent.",
-      "readingB": "The objection also concentrates on the party's beginning and reputation. Odili may want an uncontaminated identity without yet considering whether useful dissent can emerge from within the government.",
-      "verdict": "His concern is credible, but the minister's actual contribution and interests matter more than association alone.",
-      "link": "Max's explanation of the minister's reluctance to lose salary introduces a personal incentive into the discussion of public reform."
-    },
-    {
-      "group": "Accepting office and an insider's help",
-      "passage": "Max explains that resigning from government would cost the junior minister a substantial part of his income.",
-      "evidence": "cost the junior minister a substantial part of his income",
-      "themes": ["morality", "power"],
-      "readingA": "The explanation makes compromise appear as a practical problem faced by an individual. Max acknowledges the cost of breaking with government instead of assuming that political sympathy automatically produces personal sacrifice.",
-      "readingB": "Keeping the salary while supporting an opposition party also reproduces the priority given to private benefit. Achebe brings economic self-interest close to the new party's idealism, making its ethical boundary less secure.",
-      "verdict": "The sacrifice explains the reluctance, but does not settle whether retaining government benefits is consistent with the minister's reforming aims.",
-      "link": "The earlier contrast between independence hope and corrupt conduct becomes sharper when the new movement accommodates this financial calculation."
-    },
-    {
-      "group": "Accepting office and an insider's help",
-      "passage": "Odili remains uneasy but accepts Max's argument that an insider can help them through useful information.",
-      "evidence": "accepts Max's argument that an insider can help them",
-      "themes": ["morality", "power"],
-      "readingA": "The acceptance can show a necessary adjustment from moral purity to effective opposition. Access to information may allow a weak party to expose wrongdoing that outsiders could not otherwise uncover.",
-      "readingB": "It also closes the chapter with a concession shortly after the celebration of independence ideals. Odili's unease registers the possibility that useful connections will gradually make the opposition resemble its opponents.",
-      "verdict": "His lingering discomfort keeps the compromise visible; how the information is used would help distinguish scrutiny from dependence.",
-      "link": "Chapter 9's pursuit of Edna returns readers to his original revenge plan, preventing party membership from supplying an easy moral resolution."
+      "kind": "scene",
+      "group": "An insider tests clean beginnings",
+      "passage": "Odili objects when he learns that a junior government minister helped form the opposition party, but accepts Max's defence of keeping a useful insider despite remaining uneasy.",
+      "evidence": "accepts Max's defence of keeping a useful insider",
+      "themes": [
+        "morality",
+        "power"
+      ],
+      "locator": "Chapter 8, discussion with Max after the founding meeting",
+      "readingA": "Achebe stages moral disagreement within the opposition rather than reserving scrutiny for Nanga. Max combines practical information with the salary cost of resignation; Odili's concession shows how a clean political beginning can already require accommodation with government interests.",
+      "readingB": "A minister's position does not by itself establish corruption. Max presents him as a nationalist, and useful information could support effective scrutiny of the government rather than dependence on it.",
+      "verdict": "Odili's uneasy acceptance of the junior minister shows the opposition negotiating its own ethical boundary, since Max's practical defence makes continued government membership compatible with reform.",
+      "link": "The Chapter 8 summary verifies the minister's involvement, salary issue, information and Odili's concession. A separate Chapter 8 quotation entry verifies Max's defence of the minister's nationalism and reluctance to resign; the ethical-boundary argument is my inference.",
+      "sources": [
+        {
+          "title": "A Man of the People — Important Quotes",
+          "author": "Chinua Achebe, quoted in SuperSummary's unsigned editorial guide",
+          "url": "https://www.supersummary.com/a-man-of-the-people/important-quotes/",
+          "locator": "Important Quotes, Chapter 8 entry in which Max distinguishes their minister from Nanga",
+          "support": "The public chapter-located entry records Max's defence of the minister as a nationalist who need not resign merely because he is unhappy with the government. No direct novel words are reproduced in this card."
+        },
+        {
+          "title": "A Man of the People — Chapter 7–8 Summary & Analysis",
+          "author": "SuperSummary editorial guide (unsigned)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-7-8/",
+          "locator": "Chapter 8 Summary, final paragraph; Chapter 7–8 Analysis, final paragraph",
+          "support": "Records the junior minister's role, the financial cost of resignation and the usefulness of inside information; the analysis states that Odili relents while remaining uneasy."
+        }
+      ]
     }
   ],
   "question": "How does Achebe strikingly reveal Odili's motives for opposing Nanga in Chapter 8?",

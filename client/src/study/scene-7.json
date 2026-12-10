@@ -7,204 +7,151 @@
   "source": "https://www.supersummary.com/a-man-of-the-people/chapter-7-8/",
   "blocks": [
     {
-      "group": "Compliments and the newspaper payment",
-      "passage": "After the exhibition, Jalio and the Daily Matchet editor compliment Nanga and request a copy of his speech.",
-      "evidence": "request a copy of his speech",
-      "themes": ["voice", "power"],
-      "readingA": "The request extends Nanga's performance beyond its immediate audience. Achebe shows how a minister's speech can gain further authority when cultural figures and journalists help circulate it.",
-      "readingB": "Their interest also exposes a gap between public reception and Odili's judgement of Nanga's literary knowledge. The minister's success may depend more on sociability and office than on expertise.",
-      "verdict": "The compliments establish reception rather than intellectual merit; Odili's scepticism makes their grounds worth questioning.",
-      "link": "The earlier exhibition in Chapter 6 supplies the performance, while the coming recollection of payment makes this apparently spontaneous approval seem less independent."
+      "kind": "scene",
+      "group": "Payment before the headline",
+      "passage": "Odili interrupts the post-exhibition encounter to recall Nanga giving the Daily Matchet editor five pounds after a complaint about rent. The account then returns to the editor's promise of front-page coverage for Nanga's speech.",
+      "evidence": "five pounds",
+      "themes": [
+        "power",
+        "voice",
+        "morality"
+      ],
+      "locator": "Chapter 7, opening encounter with Jalio and the Daily Matchet editor; recollection of the earlier visit",
+      "readingA": "Achebe inserts a flashback between the editor's compliments and his promise of coverage. Giving readers the payment first makes the later publicity look like an exchange of favours rather than independent editorial judgement.",
+      "readingB": "The editor holds damaging information and asks for help with rent, so power is negotiated rather than exercised by Nanga alone. The sequence questions the coverage's independence without establishing that every compliment is false.",
+      "verdict": "By placing the recollection of Nanga's five-pound payment before the editor's front-page promise, Achebe makes favourable publicity appear dependent on private favours.",
+      "link": "SuperSummary's Chapter 7 Summary, first paragraph, verifies the rent complaint, five pounds, withheld information and front-page promise in that order. The account of narrative order and its effect is this card's application, not quoted primary wording or a scholar's claim.",
+      "sources": [
+        {
+          "title": "A Man of the People: Chapter 7–8 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-7-8/",
+          "locator": "Chapter 7 Summary, first paragraph",
+          "support": "The chapter-located summary describes the earlier payment after the editor's rent complaint and then returns to his front-page promise. This supports scene facts, not exact novel language."
+        }
+      ]
     },
     {
-      "group": "Compliments and the newspaper payment",
-      "passage": "Odili remembers the editor visiting Nanga a few days earlier. Both men had found the visitor's eating, drinking and stories tiresome.",
-      "evidence": "Both men had found the visitor",
-      "themes": ["voice", "morality", "power"],
-      "readingA": "The recollection briefly places narrator and minister on the same side. Their shared irritation makes Odili's accommodation to Nanga visible before the later quarrel separates them.",
-      "readingB": "Odili's concentration on the visitor's bad manners can distract from the more serious question of compromised reporting. Personal distaste does not necessarily produce a clear ethical objection.",
-      "verdict": "Shared annoyance is stronger evidence of temporary intimacy than of principled resistance to corruption.",
-      "link": "When Odili later denounces Nanga after the incident with Elsie, this earlier companionship complicates any impression that he has consistently stood apart from the minister."
+      "kind": "scene",
+      "group": "Listening without entering",
+      "passage": "Outside Elsie's room, Odili hears Nanga and Elsie together. After hearing Elsie cry his name, he returns to his own room instead of entering.",
+      "evidence": "he returns to his own room instead of entering",
+      "themes": [
+        "voice",
+        "gender",
+        "morality"
+      ],
+      "locator": "Chapter 7, upstairs discovery after Nanga retires",
+      "readingA": "Achebe presents the encounter through Odili's hearing and retreat, rather than an inside view of the room. This restricted first-person access makes his shock immediate while leaving Elsie's experience outside the account.",
+      "readingB": "Retreat can register paralysis and humiliation rather than indifference. Neither Odili's distress nor the heard cry settles Elsie's intentions, and the card does not assert consent or coercion.",
+      "verdict": "Odili's retreat after hearing Elsie call his name makes his distress vivid, but Achebe's restricted viewpoint leaves her experience unresolved.",
+      "link": "SuperSummary locates the heard voices, cry and retreat in Chapter 7. GradeSaver independently corroborates the laughter, Odili's inability to open the door and his bodily distress; it covers several chapters, so its section is not used as a chapter number. The interpretation of restricted access is original study analysis.",
+      "sources": [
+        {
+          "title": "A Man of the People: Chapter 7–8 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-7-8/",
+          "locator": "Chapter 7 Summary, paragraph beginning with Odili going upstairs",
+          "support": "Verifies that Odili hears voices, leaves, hears Elsie cry his name and returns to his room. No novel wording is reproduced here."
+        },
+        {
+          "title": "A Man of the People: Summary and Analysis of ‘Elsie and Chief Nanga’",
+          "author": "GradeSaver (unsigned study guide)",
+          "url": "https://www.gradesaver.com/a-man-of-the-people/study-guide/summary-elsie-and-chief-nanga",
+          "locator": "Summary, second paragraph; Analysis, opening paragraph",
+          "support": "Corroborates the overheard laughter and Odili's failure to open the door. Its description of physical distress supports the scene context; its broader analysis is not presented as scholarly criticism."
+        }
+      ]
     },
     {
-      "group": "Compliments and the newspaper payment",
-      "passage": "Odili recalls that a complaint about unpaid rent had earlier brought the editor five pounds from Nanga. The editor had been withholding information that could damage the minister's interests.",
-      "evidence": "a complaint about unpaid rent had earlier brought the editor five pounds",
-      "themes": ["power", "morality", "voice"],
-      "readingA": "The modest payment connects private financial need with the suppression of public information. Achebe makes corruption appear through an ordinary social exchange rather than an elaborate conspiracy.",
-      "readingB": "The editor's possession of damaging information gives him bargaining power. His complaint can therefore be understood as pressure on Nanga, making the transaction mutually opportunistic.",
-      "verdict": "The editor has leverage, but the payment still undermines the press's independence; mutual initiative does not make the arrangement ethical.",
-      "link": "Nanga's later offer of other women repeats the attempt to resolve difficulty through a benefit, although Odili will refuse that proposed exchange."
-    },
-    {
-      "group": "Compliments and the newspaper payment",
-      "passage": "After the editor's earlier departure, Nanga explains the payment and says that he accepts constructive press criticism. He dismisses the criticism he actually receives.",
-      "evidence": "accepts constructive press criticism",
-      "themes": ["power", "voice", "morality"],
-      "readingA": "Nanga presents himself as reasonable while retaining the right to decide which criticism deserves publication. Achebe exposes a form of control that can pass as tolerance.",
-      "readingB": "His complaint may also acknowledge the editor's opportunism. A compromised journalist can make legitimate scrutiny easier for a politician to dismiss as personal harassment.",
-      "verdict": "The payment gives Nanga's defence a self-serving context: he has acted to limit reporting before discussing its quality.",
-      "link": "The editor's forthcoming front-page promise shows the practical result of their relationship, shifting the reader's attention from Nanga's stated openness to the coverage he obtains."
-    },
-    {
-      "group": "Compliments and the newspaper payment",
-      "passage": "Returning to the encounter after the exhibition, Odili records the editor's promise to place Nanga's speech on the front page.",
-      "evidence": "place Nanga's speech on the front page",
-      "themes": ["voice", "power"],
-      "readingA": "The return from recollection changes the meaning of the promise. Readers now connect favourable publicity with the earlier money instead of taking the editor's praise at face value.",
-      "readingB": "The promise concerns prominence as well as approval. Nanga gains access to a position from which his version of public life can dominate readers' attention.",
-      "verdict": "Narrative order makes the payment the strongest reason to question the coverage, without requiring every compliment to be insincere.",
-      "link": "The movement into Nanga's house next brings public influence beside private authority, encouraging readers to compare the minister's management of both settings."
-    },
-    {
-      "group": "The journey home and delayed intimacy",
-      "passage": "In the limousine, Odili praises Nanga's speech while touching Elsie affectionately and anticipating time alone with her.",
-      "evidence": "Odili praises Nanga's speech",
-      "themes": ["morality", "gender", "power"],
-      "readingA": "Odili's compliment follows his awareness of the newspaper arrangement. Achebe places enjoyment of the minister's hospitality alongside knowledge that should trouble him, revealing the ease of accommodation.",
-      "readingB": "His attention to Elsie suggests that political scrutiny has become secondary to private pleasure. The compliment may be social politeness rather than a considered endorsement of Nanga.",
-      "verdict": "Whatever the compliment's sincerity, Odili remains comfortably involved in the evening rather than acting on his critical knowledge.",
-      "link": "His later departure after sexual humiliation makes this comfortable journey important: the personal injury, rather than the press payment, produces the decisive break."
-    },
-    {
-      "group": "The journey home and delayed intimacy",
-      "passage": "At home, Nanga directs that Elsie's belongings be taken to Mrs Nanga's room while his wife is away.",
-      "evidence": "taken to Mrs Nanga's room",
-      "themes": ["gender", "power"],
-      "readingA": "The room assignment displays Nanga's authority over the household. Elsie's place in the house is decided by its male host, while the absent wife's private space becomes available for another guest.",
-      "readingB": "For Odili, a separate room initially appears to protect social appearances. The arrangement can seem considerate before subsequent events change his interpretation of it.",
-      "verdict": "The later encounter makes the assignment consequential, but its initial appearance explains why Odili accepts it rather than openly challenging Nanga.",
-      "link": "Nanga's eventual presence in that room turns the apparently respectable accommodation into a setting for the rupture between host and guest."
-    },
-    {
-      "group": "The journey home and delayed intimacy",
-      "passage": "Odili overcomes his irritation about Elsie's separate room by appealing to decorum. He plans to bring her downstairs after dinner.",
-      "evidence": "appealing to decorum",
-      "themes": ["morality", "gender", "voice"],
-      "readingA": "Odili reconciles respectable appearances with his own expectations of intimacy. Achebe lets the narrator expose a difference between the standards he publicly accepts and the behaviour he privately plans.",
-      "readingB": "His adjustment can also show ordinary tact within another person's home. Accepting the arrangement need not mean that he has understood all its implications.",
-      "verdict": "The private plan makes self-interest part of his reasoning, even if consideration for household appearances is genuine.",
-      "link": "When he later imagines expelling Elsie from Nanga's house, his concern with decorum gives way to a punishment he has no clear authority to impose."
-    },
-    {
-      "group": "The journey home and delayed intimacy",
-      "passage": "After supper, Nanga rereads the speech he has already delivered. Odili grows angry because the minister does not retire.",
-      "evidence": "rereads the speech he has already delivered",
-      "themes": ["power", "voice"],
-      "readingA": "The repeated attention to the speech keeps Nanga's public performance present inside the home. Achebe delays Odili's intended meeting with Elsie through the minister's control of the evening's pace.",
-      "readingB": "Odili's irritation makes an apparently harmless activity look obstructive. His expectations govern the narration, so readers experience the delay through his impatience rather than Nanga's explanation.",
-      "verdict": "The delay clearly frustrates Odili; a deliberate plan by Nanga is less secure than the narrator's sense of obstruction.",
-      "link": "The speech that brought public applause now postpones private pleasure, changing its significance for Odili and exposing how personal interest colours his judgements."
-    },
-    {
-      "group": "The journey home and delayed intimacy",
-      "passage": "After about an hour, Nanga finally goes to bed. Odili then goes upstairs to Elsie's room.",
-      "evidence": "Odili then goes upstairs",
-      "themes": ["power", "gender"],
-      "readingA": "Odili treats the host's retirement as permission to act on his own plan. The sequence gives readers his expectation of release immediately before that expectation is defeated.",
-      "readingB": "His dependence on Nanga's movements reveals the limits of his freedom within the luxurious house. Even the timing of a private encounter is organised around the minister.",
-      "verdict": "The order of actions creates surprise while also showing how thoroughly Odili's pleasure depends on his host's arrangements.",
-      "link": "The voices heard upstairs reverse the anticipated outcome: the end of waiting brings discovery rather than the intimacy Odili expects."
-    },
-    {
-      "group": "The closed door and the punitive wait",
-      "passage": "Outside Elsie's room, Odili hears her talking and laughing with Nanga. His expectation of finding her alone collapses.",
-      "evidence": "talking and laughing with Nanga",
-      "themes": ["voice", "gender"],
-      "readingA": "Achebe makes the discovery auditory rather than visual. Readers receive the encounter through Odili's listening, sharing his surprise without gaining a direct account of what happens inside.",
-      "readingB": "The laughter threatens Odili's assumed place in Elsie's affections. Its impact exposes how confidently he has treated the evening's intimacy as already settled.",
-      "verdict": "The sounds establish an unexpected encounter; Odili's sense of betrayal adds a judgement shaped by his own expectations.",
-      "link": "His earlier assurance in Chapter 6 that the relationship is not serious now clashes with the intensity of his reaction, making his self-presentation less reliable."
-    },
-    {
-      "group": "The closed door and the punitive wait",
-      "passage": "When Odili hears Elsie cry his name, he retreats instead of entering. He returns to his own room.",
-      "evidence": "he retreats instead of entering",
-      "themes": ["gender", "voice", "morality"],
-      "readingA": "The retreat presents humiliation as disabling. Achebe gives Odili a failed action rather than a triumphant confrontation, making the narrator's vulnerability available to readers.",
-      "readingB": "Remaining outside also leaves Elsie's experience unexplored. Odili's distress becomes the narrative centre while a direct conversation with her is postponed and then never achieved here.",
-      "verdict": "His pain deserves sympathy, but the restricted viewpoint prevents that sympathy from settling Elsie's intentions or experience.",
-      "link": "His subsequent imagined punishment shows that withdrawal does not end judgement: without entering or asking her, Odili begins deciding how Elsie should answer for the encounter."
-    },
-    {
-      "group": "The closed door and the punitive wait",
-      "passage": "Back in his room, Odili packs a suitcase while feeling indignant, but he does not immediately leave the house.",
-      "evidence": "packs a suitcase",
-      "themes": ["power", "morality"],
-      "readingA": "Packing is a practical attempt to recover control after the helpless retreat. Achebe translates emotion into preparation for leaving the relationship of hospitality that has exposed Odili to injury.",
-      "readingB": "The delayed departure shows that separation is not yet his only aim. He remains available for an encounter that might restore his pride or allow him to punish Elsie.",
-      "verdict": "The suitcase signals resistance, but continued waiting keeps that resistance entangled with expectations of personal vindication.",
-      "link": "Only after wandering outside and arguing with Nanga does he finally take his belongings away, so preparation and decisive action remain separated by further emotional conflict."
-    },
-    {
-      "group": "The closed door and the punitive wait",
-      "passage": "Odili waits downstairs, imagining that Elsie will arrive ashamed. He plans to send her away from Nanga's house.",
-      "evidence": "imagining that Elsie will arrive ashamed",
-      "themes": ["gender", "morality", "power"],
-      "readingA": "The imagined meeting turns injury into an assertion of authority over Elsie. Achebe exposes possessiveness through the punishment Odili prepares before hearing her account.",
-      "readingB": "The fantasy also offers him an emotional reversal: Elsie would become the person seeking acceptance while he could refuse it. His confidence in her shame may be a defence against rejection.",
-      "verdict": "The imagined reversal explains his need for control, but it also reveals a judgement organised around his pride rather than dialogue.",
-      "link": "Chapter 8's plan to pursue Edna extends this response, transferring a contest between men into another woman's relationship and complicating his claim to moral independence."
-    },
-    {
-      "group": "The closed door and the punitive wait",
-      "passage": "Odili falls asleep while waiting and wakes to find that Elsie has not come downstairs. He struggles against tears before leaving to walk through Bori.",
-      "evidence": "Elsie has not come downstairs",
-      "themes": ["voice", "gender"],
-      "readingA": "The failed meeting denies Odili the outcome he has rehearsed. Achebe lets the passage of time expose the distance between his imagined control and events beyond his command.",
-      "readingB": "His struggle with tears reveals attachment beneath indignation. Readers may understand the earlier punitive fantasy as covering a fear that Elsie does not need his approval.",
-      "verdict": "Her absence defeats his expectation; its emotional effect is clear even though her reasons remain outside his account.",
-      "link": "The walk through Bori replaces the enclosed household with public space, allowing a temporary change in his surroundings without immediately resolving the hurt."
-    },
-    {
-      "group": "The confrontation and departure for Max's",
-      "passage": "Odili wanders through Bori for several hours before returning to Nanga's house to face the aftermath of the night.",
-      "evidence": "wanders through Bori for several hours",
-      "themes": ["voice", "morality"],
-      "readingA": "The extended walk interrupts the domestic conflict and gives Odili time away from the minister's household. Achebe slows the movement towards confrontation instead of making anger lead directly to action.",
-      "readingB": "The wandering can also register displacement: Odili has prepared to leave but has not yet secured a different place to belong. Freedom from the house initially takes the form of aimlessness.",
-      "verdict": "The interval offers distance without proving emotional recovery, since his return still leads to a hostile exchange.",
-      "link": "The later welcome at Max's gives this unsettled departure a destination and contrasts wandering alone with companionship outside Nanga's patronage."
-    },
-    {
-      "group": "The confrontation and departure for Max's",
-      "passage": "When Odili returns, Nanga asks where he has been and expresses concern. Odili tells him never to speak to him again.",
-      "evidence": "Nanga asks where he has been",
-      "themes": ["power", "morality", "voice"],
-      "readingA": "Nanga's concern preserves the manner of a caring host after behaviour Odili experiences as betrayal. Achebe keeps charm and injury together, preventing an uncomplicated portrait of either benevolence or open hostility.",
-      "readingB": "Odili's refusal ends the familiar exchange through which the minister usually restores ease. His direct rejection marks a change from privately judging Nanga to confronting him.",
-      "verdict": "The concern may be genuine, but it cannot repair the relationship on Nanga's usual terms because Odili now refuses those terms.",
-      "link": "Earlier shared irritation with the editor placed the two men together; this exchange turns their conversation into an explicit struggle over whether that intimacy can continue."
-    },
-    {
-      "group": "The confrontation and departure for Max's",
-      "passage": "During their argument, Nanga apologizes and offers him other women. Odili rejects the attempt to make peace.",
+      "kind": "scene",
+      "group": "Women offered as compensation",
+      "passage": "During their argument after Odili returns from walking through Bori, Nanga apologizes and offers him other women. Odili rejects the offer and leaves with his belongings.",
       "evidence": "Nanga apologizes and offers him other women",
-      "themes": ["gender", "power", "morality"],
-      "readingA": "The proposed compensation treats women as interchangeable resources. Achebe shows Nanga addressing Odili's loss through access to substitutes rather than understanding the attachment that has been injured.",
-      "readingB": "Odili's rejection distinguishes him from the editor who accepted money. Yet the immediate cause of resistance is personal humiliation, making his independence less securely principled than he may wish.",
-      "verdict": "Refusal disrupts Nanga's transactional habits, but its motive remains complicated by the contrast with Odili's earlier tolerance of the press payment.",
-      "link": "The five-pound transaction supplies a concrete comparison: benefits resolve that conflict, whereas the offer here intensifies the reader's awareness of Nanga's limited understanding."
+      "themes": [
+        "gender",
+        "power",
+        "morality"
+      ],
+      "locator": "Chapter 7, confrontation at Nanga's house before Odili leaves for Max's",
+      "readingA": "Achebe places Nanga's proposed sexual compensation after the press-payment episode. The parallel shows a transactional habit: Nanga tries to end a conflict by supplying a benefit, treating women as substitutable resources.",
+      "readingB": "Odili's refusal interrupts that habit, but personal injury prompts the break after he has tolerated the earlier press transaction. His resistance can express attachment and wounded pride alongside ethical objection.",
+      "verdict": "Nanga's offer of other women repeats the chapter's earlier exchange of favours, while Odili's refusal exposes both a limit to that power and the personal motive behind his resistance.",
+      "link": "SuperSummary's Chapter 7 Summary directly verifies the apology, offer, further argument and departure. Its opening paragraph supplies the comparison with the editor's payment. The connection between these episodes and the interpretation of substitution are this card's analysis.",
+      "sources": [
+        {
+          "title": "A Man of the People: Chapter 7–8 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-7-8/",
+          "locator": "Chapter 7 Summary, opening and final paragraphs",
+          "support": "Supports both the five-pound transaction and Nanga's later offer of other women. The summary records that Odili argues further and leaves rather than accepting the offer."
+        }
+      ]
     },
     {
-      "group": "The confrontation and departure for Max's",
-      "passage": "Before leaving with his belongings, Odili sees Elsie. She does not speak to him.",
-      "evidence": "She does not speak to him",
-      "themes": ["voice", "gender"],
-      "readingA": "The final encounter gives Odili no explanation or apology. Achebe withholds the conversation that could test his assumptions, leaving the rupture unresolved from Elsie's perspective.",
-      "readingB": "Her silence can also resist the role he has imagined for her as an ashamed petitioner. The narrative records her refusal or inability to speak without giving Odili the vindication he expected.",
-      "verdict": "The silence defeats his predicted scene; embarrassment, anger or deliberate refusal would require her own account to distinguish.",
-      "link": "His downstairs fantasy depended on Elsie seeking him out. This actual meeting exposes the difference between that imagined submission and the limited response he receives."
+      "kind": "primary",
+      "group": "A threat of reversal",
+      "passage": "last laugh",
+      "evidence": "last laugh",
+      "themes": [
+        "voice",
+        "power",
+        "morality"
+      ],
+      "locator": "Chapter 7, Odili's threat during the confrontation after his walk through Bori; GradeSaver ‘Elsie and Chief Nanga’, Summary, fourth paragraph",
+      "readingA": "Odili uses a competitive idiom in direct speech to promise that the present victor will eventually lose. In the confrontation after the encounter with Elsie, this language makes restoring his own position a stated aim of resistance.",
+      "readingB": "The threat may also be an attempt to recover dignity after being humiliated by a powerful host. Its personal context complicates Odili's moral authority without erasing Nanga's wrongdoing.",
+      "verdict": "Odili's competitive threat during the confrontation presents his opposition as a desired reversal of humiliation, so readers must weigh wounded pride alongside his accusation of corruption.",
+      "link": "GradeSaver reproduces this exact two-word fragment as Odili's threat in the confrontation. SuperSummary independently locates the return from Bori, argument and departure in Chapter 7. The micro-quotation is verified through the commercial guide, not through a publisher edition; the guide's uneditioned page number is omitted.",
+      "sources": [
+        {
+          "title": "A Man of the People: Summary and Analysis of ‘Elsie and Chief Nanga’",
+          "author": "GradeSaver (unsigned study guide); quotation attributed there to Odili in Chinua Achebe's novel",
+          "url": "https://www.gradesaver.com/a-man-of-the-people/study-guide/summary-elsie-and-chief-nanga",
+          "locator": "Summary, fourth paragraph, confrontation after the walk through Bori",
+          "support": "The guide explicitly puts the two-word phrase in quotation marks and attributes the assurance to Odili, not Nanga. The card reproduces only those two novel words."
+        },
+        {
+          "title": "A Man of the People: Chapter 7–8 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-7-8/",
+          "locator": "Chapter 7 Summary, final paragraph",
+          "support": "Independently fixes this confrontation after Odili's return from walking in Bori within Chapter 7; it does not verify the quoted wording."
+        }
+      ],
+      "original": true
     },
     {
-      "group": "The confrontation and departure for Max's",
-      "passage": "Odili reaches Max's home, where the friends laugh together. He feels happier there and regrets having stayed with Nanga.",
-      "evidence": "the friends laugh together",
-      "themes": ["power", "morality"],
-      "readingA": "Shared laughter restores companionship after isolation and conflict. Achebe ends the chapter with an alternative to the minister's hospitality, showing that Odili can find belonging beyond powerful patronage.",
-      "readingB": "His regret may also simplify his earlier willingness to enjoy Nanga's advantages. The relief of departure encourages a retrospective judgement that overlooks how attractive the arrangement once seemed.",
-      "verdict": "The new setting offers real emotional recovery, while the next chapter will test whether separation also produces clearer ethical choices.",
-      "link": "Max's invitation into the Common People's Convention in Chapter 8 turns this refuge into a political connection, but Odili's revenge against Nanga complicates the purpose of that new allegiance."
+      "kind": "critic",
+      "group": "Elsie beyond expected shame",
+      "passage": "Thomas Jay Lynn argues that the novel humanizes its leading women's predicaments and validates their choices; he includes Elsie among women seeking emotional and financial self-possession.",
+      "evidence": "validates their choices",
+      "themes": [
+        "gender",
+        "voice",
+        "postcolonial"
+      ],
+      "locator": "Lynn, ‘Self-possession and the crisis of the post-colony in Achebe's A Man of the People’, public abstract; application: Chapter 7, Odili's imagined punishment and Elsie's silence before departure",
+      "readingA": "Lynn's novel-wide feminist lens directs attention beyond the male rivalry. Applied here, Achebe's contrast between Odili's imagined ashamed petitioner and Elsie's actual silence exposes the gap between his expected authority and her response.",
+      "readingB": "Lynn's public abstract does not analyse this particular silence. Silence can register embarrassment, anger or refusal; the chapter gives no direct explanation from Elsie, so calling it deliberate self-possession would overstate the scene.",
+      "verdict": "Read through Lynn's account of female self-possession, Elsie's silence after Odili has imagined her shame challenges his expectation that she will seek his judgement, although her motive remains unspoken.",
+      "link": "The Sage abstract genuinely supports Lynn's claims about humanized female predicaments, validated choices and Elsie's inclusion in the self-possession argument. SuperSummary verifies Odili's fantasy of punishing her and her final silence in Chapter 7. Connecting that structural contrast to Lynn's lens is this card's application, not a claim attributed to Lynn.",
+      "sources": [
+        {
+          "title": "Self-possession and the crisis of the post-colony in Achebe's A Man of the People",
+          "author": "Thomas Jay Lynn",
+          "url": "https://journals.sagepub.com/doi/10.1177/0021989421989086",
+          "locator": "Abstract; The Journal of Commonwealth Literature, volume 58, issue 2 (June 2023); first published online 1 March 2021",
+          "support": "The public abstract argues that leading women are humanized and their choices validated, names Elsie, and connects women's emotional and financial self-possession with national independence and patriarchal restriction. This card paraphrases only that accessible argument."
+        },
+        {
+          "title": "A Man of the People: Chapter 7–8 Summary & Analysis",
+          "author": "SuperSummary (unsigned study guide)",
+          "url": "https://www.supersummary.com/a-man-of-the-people/chapter-7-8/",
+          "locator": "Chapter 7 Summary, upstairs-discovery paragraph and final paragraph",
+          "support": "Verifies that Odili imagines Elsie ashamed and plans to send her away; at their actual encounter before his departure she does not speak. These facts support the chapter application, not Lynn's authorship of it."
+        }
+      ]
     }
   ],
   "question": "How does Achebe use the movement from the newspaper transaction to the confrontation at Nanga's house in Chapter 7 to complicate the reader's understanding of power and Odili's character?",
