@@ -9,6 +9,7 @@ import {
 } from "./ReaderEvidence";
 import { scenes, type Block, type Scene } from "./catalog";
 vi.stubGlobal("React", React);
+vi.mock("./StandingFileBox", () => ({ StandingFileBox: () => null }));
 const noop = () => {};
 const block: Block = {
   kind: "primary",
@@ -77,13 +78,24 @@ function screen(html: string) {
   return html.split('<article class="annotations-print">')[0];
 }
 describe("sequential reader contracts", () => {
-  it("starts at the complete chapter rack without opening a chapter or annotation", () => {
+  it("starts at the complete chapter archive without opening a chapter or annotation", () => {
     const html = render(null);
     expect(html).toContain('data-reader-stage="1"');
     expect((html.match(/data-chapter=/g) ?? []).length).toBe(13);
     scenes.forEach(s =>
       expect(html).toContain(`id="reader-folder-${s.chapter}"`)
     );
+    expect(html).toContain('class="cabinet"');
+    expect(html).toContain('data-active="1"');
+    expect(html).toContain('class="cabinet-stage"');
+    expect(html).toContain('class="cabinet-console"');
+    expect(html).toContain('class="cabinet-tabs"');
+    expect(html).toContain('aria-live="polite"');
+    expect(html).toContain('aria-label="Previous folder"');
+    expect(html).toContain('aria-label="Next folder"');
+    expect(html).toContain("The chapter files.");
+    expect(html).not.toContain("reader-folder-rack");
+    expect(html).not.toContain("reader-folder__face");
     expect(html).not.toContain("reader-evidence-shelf");
     expect(html).not.toContain("reader-focused");
   });

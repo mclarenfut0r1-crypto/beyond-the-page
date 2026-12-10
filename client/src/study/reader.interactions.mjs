@@ -43,13 +43,79 @@ async function backToEvidence() {
 try {
   await page.goto(baseURL, { waitUntil: "networkidle" });
   await stage(1);
-  assert.equal(await page.locator("[data-chapter]").count(), 13);
+  assert.equal(await page.locator(".cabinet-tabs [data-chapter]").count(), 13);
+  assert.equal(await page.locator(".reader-folder-rack").count(), 0);
+  const cabinet = page.locator(".cabinet");
+  async function activeChapter(n) {
+    await page.waitForFunction(
+      value =>
+        document.querySelector(".cabinet")?.dataset.active === String(value),
+      n
+    );
+    assert.equal(
+      await page
+        .locator('.cabinet-tabs [aria-current="true"]')
+        .getAttribute("data-chapter"),
+      String(n)
+    );
+    assert.equal(
+      await page.locator(".cabinet-folio > span").first().innerText(),
+      String(n).padStart(2, "0")
+    );
+    const label = await page
+      .locator(`#reader-folder-${n}`)
+      .getAttribute("aria-label");
+    assert.ok(label.endsWith(await page.locator(".cabinet-title").innerText()));
+  }
+  await activeChapter(1);
+  await page.getByRole("button", { name: "Next folder", exact: true }).click();
+  await activeChapter(2);
+  await stage(1);
+  await page
+    .getByRole("button", { name: "Previous folder", exact: true })
+    .click();
+  await activeChapter(1);
+  assert.equal(
+    await page
+      .getByRole("button", { name: "Previous folder", exact: true })
+      .isDisabled(),
+    true
+  );
+  // Hover previews, but a stationary pointer cannot undo arrow-key browsing.
+  await page.locator("#reader-folder-4").hover();
+  await activeChapter(4);
+  await page.locator("#reader-folder-4").focus();
+  await page.keyboard.press("ArrowRight");
+  assert.equal(await currentFocus(), "reader-folder-5");
+  await activeChapter(5);
+  await page.waitForTimeout(120);
+  await activeChapter(5);
+  await page.keyboard.press("ArrowLeft");
+  assert.equal(await currentFocus(), "reader-folder-4");
+  await activeChapter(4);
+  // A number click opens in one step, including the selected opening state.
+  await page.locator("#reader-folder-13").evaluate(button => button.click());
+  await activeChapter(13);
+  assert.equal(await cabinet.getAttribute("data-opening"), "13");
+  await stage(2);
+  await page.getByRole("button", { name: "All chapters", exact: true }).click();
+  await stage(1);
+  assert.equal(await currentFocus(), "reader-folder-13");
+  await activeChapter(13);
+  assert.equal(
+    await page
+      .getByRole("button", { name: "Next folder", exact: true })
+      .isDisabled(),
+    true
+  );
   assert.equal(await page.locator(".reader-focused").count(), 0);
   await page.locator("#reader-folder-1").focus();
   await page.keyboard.press("End");
   assert.equal(await currentFocus(), "reader-folder-13");
+  await activeChapter(13);
   await page.keyboard.press("Home");
   assert.equal(await currentFocus(), "reader-folder-1");
+  await activeChapter(1);
   await page.keyboard.press("Enter");
   await stage(2);
   assert.equal(await currentFocus(), "reader-chapter-title");
@@ -108,8 +174,9 @@ try {
   await page.getByRole("button", { name: "All chapters", exact: true }).click();
   await stage(1);
   assert.equal(await currentFocus(), "reader-folder-1");
+  await activeChapter(1);
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await page.locator("#reader-folder-1").click();
+  await page.getByRole("button", { name: "Open chapter", exact: true }).click();
   await stage(2);
   await page.locator("#reader-evidence-1-0").click();
   await stage(3);
@@ -220,7 +287,7 @@ try {
   await page.emulateMedia({ media: "screen" });
   assert.deepEqual(errors, []);
   console.log(
-    "PASS: 13-folder rack; keyboard; click; drag threshold; real horizontal touch; vertical scrolling; single annotation; source links; back focus; reduced motion; mobile overflow."
+    "PASS: 13-file cabinet; preview; browse boundaries; stationary pointer; keyboard; one-step click; open action; drag threshold; real horizontal touch; vertical scrolling; single annotation; source links; back focus; reduced motion; mobile overflow."
   );
 } finally {
   await browser.close();

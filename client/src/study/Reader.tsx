@@ -1,9 +1,8 @@
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   ArrowLeft,
   ArrowRight,
   ArrowUpRight,
-  BookOpen,
   ChevronRight,
   NotebookPen,
   Printer,
@@ -23,6 +22,7 @@ import {
 } from "./catalog";
 import { Tag } from "./ui";
 import { ReaderEvidence, evidenceLabel } from "./ReaderEvidence";
+import { ChapterCabinet } from "./ChapterCabinet";
 import "./reader.css";
 
 const number = (n: number) => String(n).padStart(2, "0");
@@ -160,7 +160,8 @@ export function Reader({
     if (pending.current) return;
     pending.current = true;
     setOpeningChapter(n);
-    timer.current = setTimeout(() => onChapter(n), reducedMotion() ? 0 : 420);
+    if (reducedMotion()) onChapter(n);
+    else timer.current = setTimeout(() => onChapter(n), 560);
   }
   function openEvidence(i: number) {
     if (pending.current) return;
@@ -233,80 +234,12 @@ export function Reader({
                 The reading room · A Man of the People
               </div>
               <h2 id="reader-rack-title" tabIndex={-1}>
-                Thirteen chapters.
-                <br />
-                <em>One detail at a time.</em>
+                The chapter files.
               </h2>
             </div>
-            <p>
-              Choose a chapter folder. Then pull out a piece of evidence to read
-              its annotation.
-            </p>
+            <p>Browse the files, then open a chapter to choose its evidence.</p>
           </header>
-          <div
-            className={`reader-folder-rack${openingChapter ? " is-selecting" : ""}`}
-            aria-label="Chapter folders"
-          >
-            <ol>
-              {scenes.map((s, i) => (
-                <li
-                  key={s.chapter}
-                  style={
-                    {
-                      "--folder-i": i,
-                      "--folder-tone":
-                        i % 3 === 0
-                          ? "#c6c3bc"
-                          : i % 3 === 1
-                            ? "#b4b2ad"
-                            : "#d2cfc7",
-                    } as CSSProperties
-                  }
-                >
-                  <button
-                    type="button"
-                    id={`reader-folder-${s.chapter}`}
-                    data-chapter={s.chapter}
-                    className={`reader-folder${openingChapter === s.chapter ? " is-opening" : ""}`}
-                    aria-label={`${chapterName(s.chapter)}: ${s.title}`}
-                    onClick={() => openFolder(s.chapter)}
-                    onKeyDown={e => {
-                      let next = i;
-                      if (e.key === "ArrowDown" || e.key === "ArrowRight")
-                        next = Math.min(scenes.length - 1, i + 1);
-                      else if (e.key === "ArrowUp" || e.key === "ArrowLeft")
-                        next = Math.max(0, i - 1);
-                      else if (e.key === "Home") next = 0;
-                      else if (e.key === "End") next = scenes.length - 1;
-                      else return;
-                      e.preventDefault();
-                      document
-                        .getElementById(`reader-folder-${scenes[next].chapter}`)
-                        ?.focus();
-                    }}
-                  >
-                    <span className="reader-folder__tab">
-                      CHAPTER {number(s.chapter)}
-                    </span>
-                    <span className="reader-folder__face">
-                      <span className="reader-folder__number">
-                        {number(s.chapter)}
-                      </span>
-                      <span className="reader-folder__title">{s.title}</span>
-                      <span className="reader-folder__open" aria-hidden="true">
-                        Open folder <ArrowUpRight size={18} />
-                      </span>
-                    </span>
-                    <span className="reader-folder__edge" aria-hidden="true" />
-                  </button>
-                </li>
-              ))}
-            </ol>
-            <div className="reader-rack-foot">
-              <span>CHINUA ACHEBE / 1966</span>
-              <span>Choose with touch, click or keyboard</span>
-            </div>
-          </div>
+          <ChapterCabinet openingChapter={openingChapter} onOpen={openFolder} />
         </>
       ) : (
         <>

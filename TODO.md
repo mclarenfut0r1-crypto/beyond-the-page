@@ -27,3 +27,5 @@
 
 - [x] Replace the old chapter quota with individually sourced, exam-usable primary, scene and critical evidence across all 13 chapters, including traceable decisions and worked analysis.
 - [x] Reveal chapters as physical folders, then sliding evidence controls, then one annotation, without losing existing notebooks or accessible navigation.
+
+- [x] Stand the thirteen chapter folders upright, filed from back to front inside a single dimensional drawer; lift and pull out the chosen file without changing the evidence-reader flow.
