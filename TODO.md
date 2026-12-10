@@ -16,7 +16,8 @@
 
 - [x] Daily, short and understanding practice, editable drafts, and clearly labeled AI guidance vs authored study points.
 - [x] A managed database with signed-in classes and teacher-only review of explicitly submitted practice, including daily responses.
-- [x] First click opens the 3D-style cover; the second opens a real chapter chooser. Liquid-glass effects support reduced motion.
+- [x] Hovering the homepage cover expands it into an approximately 80%-viewport interactive spread, flips the leaves automatically to the chapter index, and smoothly reverses on exit, with keyboard/touch alternatives and reduced motion.
+- [x] Use the supplied orange portrait as the browser favicon at tab and touch-icon sizes.
 - [x] Orange bubbles rise on saving a note and reveal its content and precise known locator when popped.
 - [x] In-site source PDF reader with a private authorized import, page-linked editing and annotated PDF export.
 - [x] Personal cloud notebooks, private by default, opt-in class/public notes, and clickable peer notebooks without sharing the source PDF.
