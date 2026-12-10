@@ -46,7 +46,7 @@ export function Reader({
   setFilter: (filter: Theme | null) => void;
   onChapter: (n: number) => void;
   onTutor: (d: Discussion) => void;
-  onNote: (quote: string, themes: Theme[]) => void;
+  onNote: (quote: string, themes: Theme[], at: number) => void;
   onEdit: (note: Note) => void;
   notes: Note[];
   initialBlock?: number;
@@ -201,7 +201,7 @@ export function Reader({
         </button>
         <button
           className="button outline"
-          onClick={() => onNote(chosen.evidence, chosen.themes)}
+          onClick={() => onNote(chosen.evidence, chosen.themes, sel.i)}
         >
           <NotebookPen size={16} /> Add my note
         </button>

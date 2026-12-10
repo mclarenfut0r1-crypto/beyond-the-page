@@ -73,6 +73,10 @@ export type Note = {
   text: string;
   themes: Theme[];
   at?: number;
+  visibility?: "private" | "class" | "public";
+  classId?: number | null;
+  location?: string;
+  reference?: string;
 };
 export type PrivatePassage = {
   id: string;
@@ -123,7 +127,11 @@ export function chapterDiscussion(scene: Scene, index: number): Discussion {
     kind: block.original ? "achebe-quotation" : "study-paraphrase",
     passage: nearby.map(b => b.passage).join("\n"),
     evidence: block.evidence,
-    notebook: { key: `chapter:${scene.chapter}`, tags: block.themes },
+    notebook: {
+      key: `chapter:${scene.chapter}`,
+      at: scene.blocks.indexOf(block),
+      tags: block.themes,
+    },
     context: `Scene: ${block.group}\nBefore: ${scene.before}\nAfter: ${scene.after}\nReading note: ${block.link}`,
   };
 }

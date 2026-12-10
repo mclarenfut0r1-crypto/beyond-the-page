@@ -28,6 +28,14 @@ import {
   specimenMark,
 } from "./exam";
 import { ExtLink, useLocal } from "./ui";
+import { SubmitPractice } from "./classroom/Classroom";
+import { PracticeActivities } from "./PracticeActivities";
+import {
+  examClassSubmission,
+  localPracticeDate,
+  type PracticeMode,
+} from "./practiceTasks";
+import "./practice.css";
 
 type Pick = {
   kind: "scene" | "private" | "essay" | "specimen";
@@ -38,7 +46,76 @@ const seconds = 45 * 60;
 function random<T>(values: T[]) {
   return values[Math.floor(Math.random() * values.length)];
 }
-export function Practice({
+type PracticeProps = {
+  passages: PrivatePassage[];
+  onStudy: (n: number) => void;
+  onTutor: (d: Discussion) => void;
+  onSyllabus: () => void;
+};
+export function Practice(props: PracticeProps) {
+  const [mode, setMode] = useState<PracticeMode>("daily");
+  const [date, setDate] = useState(() => localPracticeDate());
+  useEffect(() => {
+    const refresh = () => setDate(localPracticeDate());
+    const interval = window.setInterval(refresh, 30000);
+    window.addEventListener("focus", refresh);
+    document.addEventListener("visibilitychange", refresh);
+    return () => {
+      window.clearInterval(interval);
+      window.removeEventListener("focus", refresh);
+      document.removeEventListener("visibilitychange", refresh);
+    };
+  }, []);
+  return (
+    <div className="practice practice-studio page-card">
+      <div className="reader-top">
+        <div>
+          <div className="eyebrow">
+            <GraduationCap size={17} /> YOUR READING WORKSPACE
+          </div>
+          <h1>Practice</h1>
+          <p>
+            Small steps in close reading. A full exam response when you're
+            ready.
+          </p>
+        </div>
+        <button className="button outline" onClick={props.onSyllabus}>
+          AO1–AO4 guide <ArrowRight size={15} />
+        </button>
+      </div>
+      <nav className="practice-mode-nav" aria-label="Practice mode">
+        {(
+          [
+            { id: "daily", label: "Daily task", note: "8–10 min" },
+            { id: "short", label: "Short drills", note: "3–5 min" },
+            { id: "understanding", label: "Understanding", note: "2–4 min" },
+            { id: "exam", label: "Exam practice", note: "45 min" },
+          ] as const
+        ).map(item => (
+          <button
+            key={item.id}
+            aria-pressed={mode === item.id}
+            onClick={() => setMode(item.id)}
+          >
+            <strong>{item.label}</strong>
+            <span>{item.note}</span>
+          </button>
+        ))}
+      </nav>
+      {mode === "exam" ? (
+        <ExamPractice {...props} />
+      ) : (
+        <PracticeActivities
+          mode={mode}
+          date={date}
+          onStudy={props.onStudy}
+          onTutor={props.onTutor}
+        />
+      )}
+    </div>
+  );
+}
+function ExamPractice({
   passages,
   onStudy,
   onTutor,
@@ -152,7 +229,7 @@ export function Practice({
               .join("\n")
           : privatePassage?.text || "",
       context,
-      prompt: `Give AO1–AO4 feedback on my draft. Point out its strongest observation and one gap in the reasoning, then revise one or two sentences. Do not give an official mark.\n\n${draft}`,
+      prompt: `Give AO1–AO4 AI draft analysis. Point out its strongest observation and one gap in the reasoning, then revise one or two sentences. Do not give an official mark, teacher assessment or automated plagiarism detection. Distinguish study paraphrases from quotations.\n\nFull question: ${question}\n\nMy draft:\n${draft}`,
     });
   }
   const practiceBlocks = scene?.blocks.filter(
@@ -160,7 +237,7 @@ export function Practice({
   );
   const practiceGroups = [...new Set(practiceBlocks?.map(b => b.group))];
   return (
-    <div className="practice page-card">
+    <div className="practice-exam-workspace">
       <div className="reader-top">
         <div>
           <div className="eyebrow">
@@ -364,7 +441,7 @@ export function Practice({
           disabled={!draft.trim()}
           onClick={feedback}
         >
-          <Sparkles size={16} /> Get feedback on my draft
+          <Sparkles size={16} /> Prepare AI draft analysis
         </button>
         {scene && (
           <button
@@ -375,6 +452,20 @@ export function Practice({
           </button>
         )}
       </div>
+      <p className="practice-feedback-note">
+        Study points and model paragraphs are site-authored, including the
+        specimen study response. Self-check is your own review. Optional AI
+        analysis uses AO1–AO4; it is not an official mark, teacher assessment or
+        automated plagiarism detection. Opening the tutor prepares an editable
+        message. Only Send shares it with the AI service.
+      </p>
+      <SubmitPractice
+        {...examClassSubmission(key, essay ? "B" : "A", question, draft)}
+      />
+      <p className="fine-print">
+        Your full question and response are submitted only when you choose to
+        submit to a class. Using the tutor does not share work with a class.
+      </p>
       {show && (
         <div className="answer-panel">
           <div className="eyebrow">

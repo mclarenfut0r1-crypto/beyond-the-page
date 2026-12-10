@@ -6,6 +6,7 @@ import { registerOAuthRoutes } from "./oauth";
 import { publicPlatformScript } from "./publicConfig";
 import { appRouter } from "../routers";
 import { registerTutor } from "../tutor";
+import { registerClassroom } from "../classroom";
 import { createContext } from "./context";
 import { serveStatic, setupVite } from "./vite";
 
@@ -13,6 +14,7 @@ async function startServer() {
   const app = express();
   const server = createServer(app);
   registerTutor(app);
+  registerClassroom(app);
   // Configure body parser with larger size limit for file uploads
   app.use(express.json({ limit: "50mb" }));
   app.use(express.urlencoded({ limit: "50mb", extended: true }));

@@ -1,3 +1,4 @@
+import { useClassroom } from "./classroom/session";
 import {
   BookOpen,
   Check,
@@ -206,10 +207,10 @@ export function Workspace({
           <div className="eyebrow">
             <NotebookPen size={15} /> READING NOTEBOOK
           </div>
-          <h1>My Notebook</h1>
+          <h2>Extracts &amp; chapter notes</h2>
           <p>
-            Practise AO1–AO4 on your own extracts. Notes are saved in this
-            browser.
+            Study short passages alongside your chapter notes. Imported extracts
+            stay in this browser.
           </p>
         </div>
         <div className="button-set">
@@ -535,7 +536,7 @@ export function Workspace({
       {confirm && (
         <Sheet
           title="Remove this extract?"
-          description="This also removes the notes on this extract from this browser."
+          description="This also deletes your notes on this extract, including any insights you have shared."
           onClose={() => setConfirm(null)}
         >
           <div className="form-foot">
@@ -583,34 +584,77 @@ export function Workspace({
 
 export function NoteEditor({
   note,
+  sourceKey,
+  location,
   onClose,
   onSave,
 }: {
   note: Note;
+  sourceKey: string;
+  location: string;
   onClose: () => void;
-  onSave: (n: Note) => void;
+  onSave: (n: Note) => Promise<void>;
 }) {
   const [draft, setDraft] = useState(note.text);
   const [tags, setTags] = useState(note.themes);
+  const { user, classes } = useClassroom();
+  const [visibility, setVisibility] = useState<NonNullable<Note["visibility"]>>(
+    note.visibility ?? "private"
+  );
+  const [classId, setClassId] = useState(String(note.classId ?? ""));
+  const [reference, setReference] = useState(note.reference ?? "");
+  const [pending, setPending] = useState(false);
+  const [problem, setProblem] = useState("");
+  const [id] = useState(() => note.id || crypto.randomUUID());
   return (
     <Sheet
       title={note.id ? "Edit your note" : "Write a note"}
       description="Explain how the evidence supports your reading. What could someone read differently?"
-      onClose={onClose}
+      onClose={() => {
+        if (!pending) onClose();
+      }}
     >
       <form
         className="field-form"
-        onSubmit={e => {
+        onSubmit={async e => {
           e.preventDefault();
-          if (draft.trim())
-            onSave({
+          if (!draft.trim() || pending || (visibility === "class" && !classId))
+            return;
+          setPending(true);
+          setProblem("");
+          try {
+            await onSave({
               ...note,
-              id: note.id || crypto.randomUUID(),
+              id,
               text: draft.trim(),
               themes: tags,
+              visibility,
+              classId: visibility === "class" ? Number(classId) : null,
+              reference: reference.trim(),
             });
+          } catch (err) {
+            setProblem(
+              err instanceof Error
+                ? err.message
+                : "Your note was not saved. Keep your text and try again."
+            );
+          } finally {
+            setPending(false);
+          }
         }}
       >
+        <p className="eyebrow">{location}</p>
+        {sourceKey.startsWith("pdf:") && (
+          <label>
+            Chapter or line in your edition (optional)
+            <input
+              maxLength={72}
+              value={reference}
+              placeholder="e.g. Chapter 2, lines 8–10"
+              onChange={e => setReference(e.target.value)}
+            />
+          </label>
+        )}
         <blockquote className="note-quote" lang="en">
           {note.quote}
         </blockquote>
@@ -643,9 +687,79 @@ export function NoteEditor({
             placeholder="AO1: Which detail supports your idea? AO2 / AO3: How does it change the reader’s judgement?"
           />
         </label>
+        <fieldset className="note-audience">
+          <legend>Who can read this insight?</legend>
+          {user ? (
+            <>
+              <label>
+                Visibility
+                <select
+                  value={visibility}
+                  onChange={e =>
+                    setVisibility(e.target.value as typeof visibility)
+                  }
+                >
+                  <option value="private">Private — only me</option>
+                  <option value="class" disabled={!classes.length}>
+                    My class — members only
+                  </option>
+                  <option value="public">
+                    Public — anyone with site access
+                  </option>
+                </select>
+              </label>
+              {visibility === "class" && (
+                <label>
+                  Share with class
+                  <select
+                    value={classId}
+                    required
+                    onChange={e => setClassId(e.target.value)}
+                  >
+                    <option value="">Choose a class</option>
+                    {classes.map(c => (
+                      <option key={c.id} value={c.id}>
+                        {c.name}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              )}
+              <p>
+                {visibility === "private"
+                  ? "Your teacher and classmates cannot see this note."
+                  : visibility === "public"
+                    ? "Publishing shows your display name, note and location in the public notebook gallery. Your source PDF and selected extract are not included."
+                    : "Only members of the selected class see your name, note and location. Your source PDF and selected extract are not included."}
+              </p>
+            </>
+          ) : (
+            <p>
+              Private on this browser. Sign in through Classroom to keep new
+              notes in your account or share an insight.
+            </p>
+          )}
+        </fieldset>
+        {problem && (
+          <p role="alert" className="error">
+            {problem}
+          </p>
+        )}
         <div className="form-foot">
-          <button className="button primary" disabled={!draft.trim()}>
-            <Check size={16} /> Save note
+          <button
+            className="button primary"
+            disabled={
+              pending || !draft.trim() || (visibility === "class" && !classId)
+            }
+          >
+            <Check size={16} />
+            {pending
+              ? "Saving…"
+              : visibility === "public"
+                ? "Publish note"
+                : visibility === "class"
+                  ? "Save & share with class"
+                  : "Save private note"}
           </button>
         </div>
       </form>

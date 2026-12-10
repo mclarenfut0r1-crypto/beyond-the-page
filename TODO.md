@@ -11,3 +11,12 @@
 
 - [x] Apply #171717, #F25623, #4D4D4D and #DEDEDE to the site, including its brand, reading tools and secondary views.
 - [x] Use the reference’s rounded, softly raised surfaces and inset controls while preserving distinct focus and selection states.
+
+## Classroom study update
+
+- [x] Daily, short and understanding practice, editable drafts, and clearly labeled AI guidance vs authored study points.
+- [x] A managed database with signed-in classes and teacher-only review of explicitly submitted practice, including daily responses.
+- [x] First click opens the 3D-style cover; the second opens a real chapter chooser. Liquid-glass effects support reduced motion.
+- [x] Orange bubbles rise on saving a note and reveal its content and precise known locator when popped.
+- [x] In-site source PDF reader with a private authorized import, page-linked editing and annotated PDF export.
+- [x] Personal cloud notebooks, private by default, opt-in class/public notes, and clickable peer notebooks without sharing the source PDF.

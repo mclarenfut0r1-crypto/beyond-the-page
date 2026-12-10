@@ -1,4 +1,4 @@
-import { useState, type CSSProperties } from "react";
+import { lazy, Suspense, useState, type CSSProperties } from "react";
 import { useLocation, Link } from "wouter";
 import {
   ArrowRight,
@@ -14,6 +14,10 @@ import {
   LibraryBig,
   NotebookPen,
   Sparkles,
+  UsersRound,
+  LockKeyhole,
+  FileText,
+  PencilLine,
 } from "lucide-react";
 import {
   annotationCount,
@@ -47,11 +51,23 @@ import { Tutor } from "../study/Tutor";
 import { useLocal, ExtLink, Sheet } from "../study/ui";
 import { StudyHero } from "../components/StudyHero";
 
+import { useClassroom } from "../study/classroom/session";
+import { useNotebook } from "../study/useNotebook";
+import { noteLocation, reanchorNote } from "../study/notebookLocation";
+import { MyInsights } from "../study/MyInsights";
+import { Classroom } from "../study/classroom/Classroom";
+import { NoteBubbles } from "../components/NoteBubbles";
+import "../study/notebook.css";
+const PdfDesk = lazy(() =>
+  import("../study/pdf/PdfDesk").then(m => ({ default: m.PdfDesk }))
+);
+
 const nav = [
   { path: "/", name: "Close Reading", Icon: BookOpen },
   { path: "/themes", name: "Themes", Icon: Layers3 },
   { path: "/practice", name: "Exam Practice", Icon: GraduationCap },
   { path: "/workspace", name: "My Notebook", Icon: NotebookPen },
+  { path: "/classroom", name: "Classroom", Icon: UsersRound },
 ];
 function scrollToReader() {
   setTimeout(
@@ -77,10 +93,11 @@ export default function Home() {
     key: string;
     note: Note;
   } | null>(null);
-  const [notes, setNotes, noteError] = useLocal<Record<string, Note[]>>(
-    "notes",
-    {}
-  );
+  const { user, accountKey, error: sessionError, refresh } = useClassroom();
+  const notebook = useNotebook();
+  const { notes } = notebook;
+  const [noteMessage, setNoteMessage] = useState("");
+  const [desk, setDesk] = useState<"pdf" | "insights" | "extracts">("pdf");
   const [passages, setPassages, passageError] = useLocal<PrivatePassage[]>(
     "passages",
     []
@@ -108,65 +125,83 @@ export default function Home() {
     note?: Note
   ) {
     const existing =
-      note || notes[key]?.find(n => n.quote === quote && n.at === at);
+      note ||
+      notes[key]?.find(
+        n =>
+          n.quote === quote &&
+          (n.at === at || (key.startsWith("chapter:") && n.at == null))
+      );
     setNoteEditor({
       key,
       note: existing ?? { id: "", quote, text: "", themes: tags, at },
     });
   }
-  function saveNote(n: Note) {
+  async function saveNote(n: Note) {
     if (!noteEditor) return;
     const key = noteEditor.key;
-    setNotes(all => ({
-      ...all,
-      [key]: [...(all[key] ?? []).filter(old => old.id !== n.id), n],
-    }));
+    const location = noteLocation(key, n, passages);
+    await notebook.put(key, { ...n, location });
     setNoteEditor(null);
-  }
-  function removeNote(key: string, id: string) {
-    setNotes(all => ({
-      ...all,
-      [key]: (all[key] ?? []).filter(n => n.id !== id),
-    }));
-  }
-  function savePassage(p: PrivatePassage) {
-    const previous = passages.find(x => x.id === p.id);
-    setPassages(list =>
-      list.some(x => x.id === p.id)
-        ? list.map(x => (x.id === p.id ? p : x))
-        : [...list, p]
+    window.dispatchEvent(
+      new CustomEvent("study-note-saved", {
+        detail: { id: n.id, text: n.text, quote: n.quote, location },
+      })
     );
-    setSelected(p.id);
-    if (previous && previous.text !== p.text)
-      setNotes(all => {
-        const key = `passage:${p.id}`;
-        return {
-          ...all,
-          [key]: (all[key] ?? []).map(n => {
-            if (
-              typeof n.at === "number" &&
-              p.text.slice(n.at, n.at + n.quote.length) === n.quote
-            )
-              return n;
-            const pos = p.text.indexOf(n.quote);
-            return {
-              ...n,
-              at:
-                pos >= 0 && p.text.indexOf(n.quote, pos + 1) === -1
-                  ? pos
-                  : undefined,
-            };
-          }),
-        };
-      });
   }
-  function deletePassage(p: PrivatePassage) {
+  async function removeNote(key: string, id: string) {
+    try {
+      await notebook.drop(key, id);
+      window.dispatchEvent(
+        new CustomEvent("study-note-removed", { detail: { id } })
+      );
+      setNoteMessage("");
+      return true;
+    } catch (e) {
+      setNoteMessage(
+        e instanceof Error ? e.message : "Could not remove this note."
+      );
+      return false;
+    }
+  }
+  async function savePassage(p: PrivatePassage) {
+    const prev = passages.find(x => x.id === p.id);
+    const key = `passage:${p.id}`;
+    try {
+      if (prev && (prev.text !== p.text || prev.title !== p.title)) {
+        if (notebook.busy || notebook.loadError)
+          throw new Error(
+            "Wait for the notebook to load before updating an extract."
+          );
+        for (const note of notes[key] ?? []) {
+          const next = reanchorNote(note, p);
+          if (next.at !== note.at || next.location !== note.location)
+            await notebook.put(key, next);
+        }
+      }
+      setPassages(list =>
+        list.some(x => x.id === p.id)
+          ? list.map(x => (x.id === p.id ? p : x))
+          : [...list, p]
+      );
+      setSelected(p.id);
+      setNoteMessage("");
+    } catch (e) {
+      setNoteMessage(
+        e instanceof Error ? e.message : "The extract could not be updated."
+      );
+    }
+  }
+  async function deletePassage(p: PrivatePassage) {
+    const key = `passage:${p.id}`;
+    if (notebook.busy || notebook.loadError) {
+      setNoteMessage(
+        "Wait for your notebook to load before removing an extract."
+      );
+      return;
+    }
+    for (const n of notes[key] ?? [])
+      if (!(await removeNote(key, n.id))) return;
     setPassages(list => list.filter(x => x.id !== p.id));
-    setNotes(all => {
-      const next = { ...all };
-      delete next[`passage:${p.id}`];
-      return next;
-    });
     if (selected === p.id) setSelected("");
   }
   function openTutor() {
@@ -211,9 +246,27 @@ export default function Home() {
         </div>
       </header>
       <main className="frame" id="main">
+        {(noteMessage || notebook.loadError || sessionError) && (
+          <div className="notebook-alert" role="alert">
+            {noteMessage || notebook.loadError || sessionError}{" "}
+            <button
+              className="text-button"
+              onClick={() => {
+                setNoteMessage("");
+                if (sessionError) void refresh();
+                else if (notebook.loadError) void notebook.reload();
+              }}
+            >
+              {sessionError || notebook.loadError ? "Retry" : "Dismiss"}
+            </button>
+          </div>
+        )}
         {path === "/" && (
           <>
-            <StudyHero onStartReading={scrollToReader} />
+            <StudyHero
+              onStartReading={scrollToReader}
+              onChooseChapter={openChapter}
+            />
             <section
               className="edition-bar"
               aria-label="Study guide at a glance"
@@ -304,7 +357,7 @@ export default function Home() {
                 onChapter={openChapter}
                 onTutor={setTutor}
                 notes={notes[chapterKey] ?? []}
-                onNote={(q, t) => editNote(chapterKey, q, t)}
+                onNote={(q, t, i) => editNote(chapterKey, q, t, i)}
                 onEdit={n => editNote(chapterKey, n.quote, n.themes, n.at, n)}
               />
             </section>
@@ -333,6 +386,17 @@ export default function Home() {
                   site reproduces only a few short quotations.
                 </p>
                 <div className="button-set">
+                  <Link
+                    className="button outline"
+                    href="/workspace"
+                    onClick={() => {
+                      setDesk("pdf");
+                      window.scrollTo(0, 0);
+                    }}
+                  >
+                    <FileText size={16} />
+                    Open PDF notebook
+                  </Link>
                   <ExtLink href={bookURL}>Penguin editions</ExtLink>
                   <ExtLink href={encyclopediaURL}>Britannica biography</ExtLink>
                   <ExtLink href={criticismURL}>
@@ -410,20 +474,84 @@ export default function Home() {
             onSyllabus={() => setSyllabus(true)}
           />
         )}
+        {path === "/classroom" && <Classroom />}
         {path === "/workspace" && (
-          <Workspace
-            passages={passages}
-            notes={notes}
-            onSave={savePassage}
-            onDelete={deletePassage}
-            onNote={editNote}
-            onRemoveNote={removeNote}
-            onTutor={setTutor}
-            onChapter={openChapter}
-            storageError={noteError || passageError}
-            selected={selected}
-            setSelected={setSelected}
-          />
+          <>
+            <section className="notebook-intro">
+              <div>
+                <div className="eyebrow">
+                  <NotebookPen size={16} /> PERSONAL READING DESK
+                </div>
+                <h1>My Notebook</h1>
+                <p>
+                  Read page by page, pin an observation, and decide who gets to
+                  see it.
+                </p>
+              </div>
+              <div className="notebook-privacy">
+                <LockKeyhole size={15} />
+                {user
+                  ? "Account notebook · private by default"
+                  : "Guest notebook · on this browser"}
+              </div>
+            </section>
+            <nav className="desk-tabs" aria-label="Notebook views">
+              {(
+                [
+                  ["pdf", "PDF notebook", FileText],
+                  ["insights", "My insights", PencilLine],
+                  ["extracts", "Extracts & chapter notes", BookOpen],
+                ] as const
+              ).map(([id, label, Icon]) => (
+                <button
+                  key={id}
+                  aria-pressed={desk === id}
+                  onClick={() => setDesk(id)}
+                >
+                  <Icon size={16} />
+                  {label}
+                </button>
+              ))}
+              <Link href="/classroom">
+                <UsersRound size={16} />
+                Class notebooks
+              </Link>
+            </nav>
+            {desk === "pdf" && (
+              <Suspense
+                fallback={<p className="muted">Opening the PDF desk…</p>}
+              >
+                <PdfDesk
+                  notes={notes}
+                  onNote={editNote}
+                  onRemoveNote={removeNote}
+                  accountKey={accountKey}
+                />
+              </Suspense>
+            )}
+            {desk === "insights" && (
+              <MyInsights
+                notes={notes}
+                passages={passages}
+                onEdit={(k, n) => editNote(k, n.quote, n.themes, n.at, n)}
+              />
+            )}
+            {desk === "extracts" && (
+              <Workspace
+                passages={passages}
+                notes={notes}
+                onSave={savePassage}
+                onDelete={deletePassage}
+                onNote={editNote}
+                onRemoveNote={removeNote}
+                onTutor={setTutor}
+                onChapter={openChapter}
+                storageError={notebook.localError || passageError}
+                selected={selected}
+                setSelected={setSelected}
+              />
+            )}
+          </>
         )}
       </main>
       <footer className="site-footer">
@@ -504,6 +632,7 @@ export default function Home() {
             setNoteEditor({
               key,
               note: {
+                ...existing,
                 id: existing?.id || "",
                 quote: tutor.evidence,
                 themes: existing?.themes ?? tags ?? [],
@@ -519,9 +648,12 @@ export default function Home() {
         />
       )}
 
+      <NoteBubbles />
       {noteEditor && (
         <NoteEditor
           note={noteEditor.note}
+          sourceKey={noteEditor.key}
+          location={noteLocation(noteEditor.key, noteEditor.note, passages)}
           onClose={() => setNoteEditor(null)}
           onSave={saveNote}
         />

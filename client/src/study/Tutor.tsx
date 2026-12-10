@@ -50,6 +50,16 @@ export function Tutor({
   const [error, setError] = useState("");
   const [submitted, setSubmitted] = useState("");
   const bottom = useRef<HTMLDivElement>(null);
+  const request = useRef<AbortController | null>(null);
+  useEffect(() => {
+    request.current?.abort();
+    setHistory([]);
+    setDraft(session.prompt ?? "");
+    setPending(false);
+    setError("");
+    setSubmitted("");
+    return () => request.current?.abort();
+  }, [session]);
   useEffect(() => {
     if (history.length || pending)
       bottom.current?.scrollIntoView({ block: "nearest", behavior: "smooth" });
@@ -62,6 +72,8 @@ export function Tutor({
     setSubmitted(value);
     setError("");
     const user = { role: "user" as const, content: value };
+    const controller = new AbortController();
+    request.current = controller;
     try {
       const res = await fetch("/api/tutor", {
         method: "POST",
@@ -73,9 +85,13 @@ export function Tutor({
           context: session.context.slice(0, 1400),
           messages: [...history.slice(-8), user],
         }),
-        signal: AbortSignal.timeout(45000),
+        signal: AbortSignal.any([
+          controller.signal,
+          AbortSignal.timeout(45000),
+        ]),
       });
       const out = await res.json();
+      if (controller.signal.aborted) return;
       if (!res.ok || typeof out.reply !== "string")
         throw new Error(
           out.error || "The tutor is unavailable. Please try again later."
@@ -87,6 +103,7 @@ export function Tutor({
       ]);
       setDraft("");
     } catch (e) {
+      if (controller.signal.aborted) return;
       setError(
         e instanceof Error &&
           e.name !== "TimeoutError" &&
@@ -96,8 +113,11 @@ export function Tutor({
           : "The tutor did not respond. Your question is still here; you can try again."
       );
     } finally {
-      setPending(false);
-      setSubmitted("");
+      if (!controller.signal.aborted) {
+        setPending(false);
+        setSubmitted("");
+        request.current = null;
+      }
     }
   }
   return (
@@ -121,8 +141,9 @@ export function Tutor({
         <div className="chat-intro">
           <Sparkles size={20} />
           <p>
-            Tell me what you notice. We can find a detail that supports your
-            reading, then test a different one.
+            {session.prompt
+              ? "Your draft analysis request is ready to edit below. Nothing is sent until you select Send."
+              : "Tell me what you notice. We can find a detail that supports your reading, then test a different one."}
           </p>
         </div>
         {history.map((m, i) => (
@@ -156,7 +177,7 @@ export function Tutor({
         )}
         <div ref={bottom} />
       </div>
-      {!history.length && !pending && (
+      {!session.prompt && !history.length && !pending && (
         <div className="quick-prompts">
           {prompts.map(p => (
             <button type="button" key={p} onClick={() => setDraft(p)}>
@@ -186,7 +207,7 @@ export function Tutor({
           disabled={pending || !draft.trim()}
           aria-label="Send to tutor"
         >
-          <ArrowUp size={19} />
+          <ArrowUp size={19} /> Send
         </button>
       </form>
       {error && (
@@ -195,10 +216,13 @@ export function Tutor({
         </p>
       )}
       <p className="fine-print">
-        Sending a message shares the current extract and chat with the AI
-        service. Check quotations against your copy and leave out personal
-        information. Closing the dialogue clears the chat. You can save a reply
-        as a note.
+        AI draft analysis offers AO1–AO4 guidance, not an official mark, teacher
+        assessment or automated plagiarism detection. Send shares the current
+        extract, your message and recent chat with the AI service. Check
+        quotations against your copy and leave out personal information. Closing
+        the dialogue clears the chat. You can save a reply as a note when the
+        session is linked to your notebook. This does not submit work to a
+        class.
       </p>
     </Sheet>
   );

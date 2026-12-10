@@ -1,12 +1,18 @@
+import { useClassroom } from "./classroom/session";
 import * as Dialog from "@radix-ui/react-dialog";
 import { X, ArrowUpRight } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 import { themes, type Theme } from "./catalog";
 
 export function useLocal<T>(key: string, initial: T) {
+  const { accountKey } = useClassroom();
+  const storageKey =
+    accountKey === "guest"
+      ? `margin-v1:${key}`
+      : `margin-v2:${accountKey}:${key}`;
   const [val, setVal] = useState<T>(() => {
     try {
-      const s = localStorage.getItem(`margin-v1:${key}`);
+      const s = localStorage.getItem(storageKey);
       return s ? (JSON.parse(s) as T) : initial;
     } catch {
       return initial;
@@ -15,12 +21,12 @@ export function useLocal<T>(key: string, initial: T) {
   const [error, setError] = useState(false);
   useEffect(() => {
     try {
-      localStorage.setItem(`margin-v1:${key}`, JSON.stringify(val));
+      localStorage.setItem(storageKey, JSON.stringify(val));
       setError(false);
     } catch {
       setError(true);
     }
-  }, [key, val]);
+  }, [storageKey, val]);
   return [val, setVal, error] as const;
 }
 
