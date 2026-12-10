@@ -34,6 +34,8 @@ jobs:
       - run: pnpm check
 
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Build the static edition
         run: |
