@@ -48,6 +48,7 @@ import { Practice } from "../study/Practice";
 import { Tutor } from "../study/Tutor";
 import { useLocal, ExtLink, Sheet } from "../study/ui";
 import { StudyHero } from "../components/StudyHero";
+import { assetUrl } from "../lib/assetUrl";
 
 import { useClassroom } from "../study/classroom/session";
 import { useNotebook } from "../study/useNotebook";
@@ -67,6 +68,7 @@ const nav = [
   { path: "/workspace", name: "My Notebook", Icon: NotebookPen },
   { path: "/classroom", name: "Classroom", Icon: UsersRound },
 ];
+const STATIC_SITE = import.meta.env.VITE_STATIC_SITE === "true";
 function scrollToReader() {
   setTimeout(
     () =>
@@ -253,30 +255,39 @@ export default function Home() {
             className="brand"
             onClick={() => window.scrollTo(0, 0)}
           >
-            <img src="/icons/portrait-180.png" width={39} height={39} alt="" />
+            <img
+              src={assetUrl("icons/portrait-180.png")}
+              width={39}
+              height={39}
+              alt=""
+            />
             <span>
               <strong>Beyond the Page</strong>
               <small>WORLD LITERATURE</small>
             </span>
           </Link>
           <nav className="top-nav" aria-label="Main navigation">
-            {nav.map(({ path: p, name, Icon }) => (
-              <Link
-                key={p}
-                href={p}
-                aria-current={path === p ? "page" : undefined}
-                className={path === p ? "active" : ""}
-                onClick={() => window.scrollTo(0, 0)}
-              >
-                <Icon size={16} />
-                {name}
-              </Link>
-            ))}
+            {nav
+              .filter(item => !STATIC_SITE || item.path !== "/classroom")
+              .map(({ path: p, name, Icon }) => (
+                <Link
+                  key={p}
+                  href={p}
+                  aria-current={path === p ? "page" : undefined}
+                  className={path === p ? "active" : ""}
+                  onClick={() => window.scrollTo(0, 0)}
+                >
+                  <Icon size={16} />
+                  {name}
+                </Link>
+              ))}
           </nav>
-          <button className="button header-tutor outline" onClick={openTutor}>
-            <Sparkles size={16} />
-            <span>AI Tutor</span>
-          </button>
+          {!STATIC_SITE && (
+            <button className="button header-tutor outline" onClick={openTutor}>
+              <Sparkles size={16} />
+              <span>AI Tutor</span>
+            </button>
+          )}
         </div>
       </header>
       <main className="frame" id="main">
@@ -338,6 +349,7 @@ export default function Home() {
                 onChapter={openChapter}
                 onOverview={openOverview}
                 onTutor={setTutor}
+                showTutor={!STATIC_SITE}
                 notes={chapter == null ? [] : (notes[chapterKey] ?? [])}
                 onNote={(q, t, i) => editNote(chapterKey, q, t, i)}
                 onEdit={n => editNote(chapterKey, n.quote, n.themes, n.at, n)}
@@ -346,7 +358,7 @@ export default function Home() {
             <section className="book-card" aria-label="About the novel">
               <div>
                 <img
-                  src="/penguin-cover.jpg"
+                  src={assetUrl("penguin-cover.jpg")}
                   alt="Cover of the Penguin edition of A Man of the People"
                   loading="lazy"
                 />
@@ -539,12 +551,17 @@ export default function Home() {
       <footer className="site-footer">
         <div className="frame">
           <div>
-            <img src="/margin.svg" width={26} height={26} alt="" />
+            <img src={assetUrl("margin.svg")} width={26} height={26} alt="" />
             <span>
               Beyond the Page{" "}
               <small>
                 · Independent study guide. Not affiliated with Cambridge.
               </small>
+              {STATIC_SITE && (
+                <small className="site-static-note">
+                  · GitHub static edition.
+                </small>
+              )}
             </span>
           </div>
           <p className="site-credit">

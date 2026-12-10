@@ -105,6 +105,7 @@ export function Reader({
   notes,
   initialBlock = null,
   onEvidenceChange,
+  showTutor = true,
 }: {
   scene: Scene | null;
   filter: Theme | null;
@@ -117,6 +118,7 @@ export function Reader({
   notes: Note[];
   initialBlock?: number | null;
   onEvidenceChange: (index: number | null) => void;
+  showTutor?: boolean;
 }) {
   // An explicit deep link may open a card. Ordinary chapter selection never does.
   const [selected, setSelected] = useState<number | null>(() =>
@@ -380,13 +382,15 @@ export function Reader({
                 >
                   <NotebookPen size={16} /> Add my note
                 </button>
-                <button
-                  type="button"
-                  className="button outline"
-                  onClick={() => onTutor(chapterDiscussion(scene, selected!))}
-                >
-                  <Sparkles size={16} /> Discuss with the tutor
-                </button>
+                {showTutor && (
+                  <button
+                    type="button"
+                    className="button outline"
+                    onClick={() => onTutor(chapterDiscussion(scene, selected!))}
+                  >
+                    <Sparkles size={16} /> Discuss with the tutor
+                  </button>
+                )}
                 <button
                   type="button"
                   className="text-button"

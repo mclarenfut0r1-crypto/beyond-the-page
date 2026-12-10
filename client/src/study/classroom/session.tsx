@@ -25,6 +25,7 @@ type ClassroomContext = Session & {
   refresh: () => Promise<void>;
 };
 const Context = createContext<ClassroomContext | null>(null);
+const STATIC_SITE = import.meta.env.VITE_STATIC_SITE === "true";
 
 export async function api<T>(url: string, body?: unknown): Promise<T> {
   const res = await fetch(url, {
@@ -54,10 +55,16 @@ export async function api<T>(url: string, body?: unknown): Promise<T> {
 }
 export function ClassroomProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session>({ user: null, classes: [] });
-  const [ready, setReady] = useState(false);
+  const [ready, setReady] = useState(STATIC_SITE);
   const [error, setError] = useState("");
   const generation = useRef(0);
   const refresh = useCallback(async () => {
+    if (STATIC_SITE) {
+      setSession({ user: null, classes: [] });
+      setError("");
+      setReady(true);
+      return;
+    }
     const attempt = ++generation.current;
     try {
       const data = await api<Session>("/api/classroom/session");
