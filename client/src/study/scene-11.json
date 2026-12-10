@@ -1,45 +1,217 @@
 {
   "chapter": 11,
-  "title": "收买与拒绝",
-  "en": "The Price of Withdrawal",
-  "description": "南加来到奥迪利父亲家，把奖学金和现金变成退选的条件。奥迪利拒绝交易，却也在愤怒中显露自尊与阶层偏见。以下英文段落均为原创场景改写，分析针对小说事件和叙事安排。",
-  "before": "第十章，奥迪利公开挑战南加，遭到骚扰并失去教职。第十一章开头，他承认自己对埃德娜的感情已超出报复，也接受了感情、政治抱负与复仇交织的动力。他组织保镖抵抗南加的青年先锋队，允许他们携带武器，却拒绝出钱烧毁南加的汽车；随后回乌鲁阿住在父亲家中。",
-  "after": "第十二章，父亲责怪奥迪利拒绝现金和奖学金。马克斯到来并正式宣布他的参选，随后承认收下科科的一千英镑，但并未打算退选。他用竞选资金悬殊为此辩护，奥迪利则认为退选承诺仍有道德约束。父亲随后也因支持反对党遭到撤职和税务追逼。",
-  "source": "https://www.supersummary.com/a-man-of-the-people/summary/",
+  "title": "Love, Armed Campaigning and Nanga's Offer",
+  "description": "Odili recognises genuine affection for Edna, negotiates the violence of campaigning and rejects Nanga's attempt to buy his withdrawal. These original study paraphrases explore the chapter's events, contrasts and first-person viewpoint; they are not quotations from the novel.",
+  "before": "In Chapter 10, Odili challenges Nanga, faces harassment and loses his teaching job. His farewell visit to Edna's family leaves him thinking about her concern for him.",
+  "after": "In Chapter 12, Odili's father criticises his refusal of Nanga's offer. Max launches Odili's candidacy and admits taking Koko's money without intending to withdraw, forcing a debate about political methods and moral commitments.",
+  "source": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
   "blocks": [
     {
+      "group": "Odili's changing feelings and Edna's letter",
+      "passage": "Leaving Edna's family home, Odili recognises that he wants her for her own sake. Revenge against Nanga has become a less immediate reason for pursuing her.",
+      "evidence": "wants her for her own sake",
+      "themes": ["gender", "morality", "voice"],
+      "readingA": "Achebe allows Odili to reconsider the purpose of his pursuit after a difficult farewell. Recognising Edna as someone he cares about shifts attention away from the competition between men and towards her individual value.",
+      "readingB": "The change is reported by Odili himself, who benefits from presenting his desire as more generous. His affection may be genuine while his account still makes his own emotional development more prominent than Edna's wishes.",
+      "verdict": "The admission marks a change, but Edna's subsequent letter provides a better test of whether he listens to her.",
+      "link": "Chapter 8's plan to use Edna for revenge makes this recognition significant without erasing the earlier motive."
+    },
+    {
+      "group": "Odili's changing feelings and Edna's letter",
+      "passage": "Odili questions whether his political ambition is independent of his private desires. He accepts that ambition, affection and revenge can strengthen his determination together.",
+      "evidence": "questions whether his political ambition is independent",
+      "themes": ["voice", "morality", "power"],
+      "readingA": "By giving Odili room to examine his motives, Achebe avoids making the opposition candidate a simple embodiment of virtue. The admission encourages readers to distinguish a worthwhile political challenge from the imperfect reasons for undertaking it.",
+      "readingB": "Odili's acceptance of mixed motives can also become permission to stop questioning them. Treating revenge as useful determination lets him turn an uncomfortable ethical problem into a source of confidence.",
+      "verdict": "His candour earns trust, but the decision to keep these motives together leaves their practical consequences unresolved.",
+      "link": "The later refusal to finance an attack on Nanga's car tests whether admitted revenge controls his campaign decisions."
+    },
+    {
+      "group": "Odili's changing feelings and Edna's letter",
+      "passage": "Driving his party's car, Odili remembers once expecting a comfortable professional life. University radicalism had led him to reject the privileges he now enjoys again.",
+      "evidence": "privileges he now enjoys again",
+      "themes": ["morality", "postcolonial", "voice"],
+      "readingA": "Achebe places reflection on privilege beside the pleasure of possessing it. The contrast makes Odili's reforming identity unstable: political opposition has restored an attraction that his earlier principles supposedly overcame.",
+      "readingB": "A campaign vehicle also serves a practical purpose, so enjoyment alone does not prove surrender to corruption. Odili's willingness to recall his earlier rejection of comfort may show continuing awareness rather than complete hypocrisy.",
+      "verdict": "The contrast exposes temptation more clearly than misconduct; his use of campaign resources matters more than pleasure by itself.",
+      "link": "His father's later admiration of the car makes the same object a public sign of advancement, widening this private unease."
+    },
+    {
+      "group": "Odili's changing feelings and Edna's letter",
+      "passage": "Peter gives Odili a letter from Edna. She praises his kindness and apologises for her father's treatment of him.",
+      "evidence": "apologises for her father's treatment",
+      "themes": ["voice", "gender", "morality"],
+      "readingA": "The letter gives Edna a way to respond beyond the threatening encounter at her home. Achebe introduces her perspective after Odili's self-examination, allowing her judgement to complicate his account of his courage and intentions.",
+      "readingB": "Her apology also places the work of repairing a man's behaviour on a young woman. Readers may hear concern for Odili while noticing that she must manage the consequences of authority she does not control.",
+      "verdict": "The personal response gives Edna agency in communication, though its apologetic purpose reveals the limits surrounding that agency.",
+      "link": "Her description of pressure to marry Nanga immediately makes the family conflict more serious than an awkward farewell."
+    },
+    {
+      "group": "Odili's changing feelings and Edna's letter",
+      "passage": "Edna explains that she does not want the marriage to Nanga. She fears her father's violence because he has accepted so much money from the minister.",
+      "evidence": "fears her father's violence",
+      "themes": ["gender", "power", "morality"],
+      "readingA": "Achebe connects Edna's restricted choice to a financial relationship between men. Her fear shows how Nanga's wealth operates inside a household, turning a marriage decision into an obligation backed by threatened violence.",
+      "readingB": "The explanation also qualifies Odili's hope that affection will settle their situation. Edna's difficulty is material and familial, so a romantic reading that concentrates on her feelings for him risks overlooking the danger she names.",
+      "verdict": "Her stated reluctance supports sympathy for her, while the financial pressure explains why reluctance cannot easily become refusal.",
+      "link": "Nanga later offers Odili money to withdraw politically, revealing another attempt to determine a person's choices through payment."
+    },
+    {
+      "group": "Friendship and the limits of self-defence",
+      "passage": "Edna ends her letter by hoping that she and Odili can remain friends. Odili searches her message for signs of deeper affection.",
+      "evidence": "hoping that she and Odili can remain friends",
+      "themes": ["voice", "gender"],
+      "readingA": "Achebe creates a gap between what Edna communicates and what Odili hopes to discover. Friendship offers genuine connection, but the narrator's romantic attention makes readers assess how much his interpretation depends on desire.",
+      "readingB": "Edna's constrained circumstances may make indirect communication necessary. Her cautious ending could protect a relationship she values without openly challenging her father's plans, rather than simply expressing a lack of romantic interest.",
+      "verdict": "The friendship is explicit; stronger affection remains an interpretation that later actions must support.",
+      "link": "Her rejection of Odili in Chapter 12 prevents readers from treating this hopeful exchange as a secure romantic promise."
+    },
+    {
+      "group": "Friendship and the limits of self-defence",
+      "passage": "Edna congratulates Odili on his new car. Her letter places a sign of his improved fortunes beside her account of being trapped by Nanga's money.",
+      "evidence": "congratulates Odili on his new car",
+      "themes": ["postcolonial", "gender", "power"],
+      "readingA": "The combination shows how material success enters even an intimate exchange. Achebe makes the vehicle socially visible: Odili's political resources help change how others see him, regardless of his opposition to corrupt enrichment.",
+      "readingB": "The congratulations may be ordinary kindness rather than admiration for wealth. Read beside Edna's financial predicament, it can also show that she recognises Odili's new mobility while lacking comparable freedom herself.",
+      "verdict": "The contrast in their circumstances carries more weight than assuming that her congratulations reveal materialism.",
+      "link": "Odili's father also notices the vehicle at Urua, showing that its meaning extends beyond the private relationship."
+    },
+    {
+      "group": "Friendship and the limits of self-defence",
+      "passage": "Odili assembles a team of bodyguards led by Boniface. His campaign now depends on men able to protect him physically.",
+      "evidence": "team of bodyguards led by Boniface",
+      "themes": ["power", "morality", "postcolonial"],
+      "readingA": "Achebe shifts from inward reflection to the practical conditions of political participation. A candidate needs physical protection before he can argue his case, exposing how intimidation limits the freedom that an election should offer.",
+      "readingB": "The guards also make Odili resemble the powerful men he opposes. Even when the purpose is defensive, dependence on force complicates the distinction between reforming politics and the methods already used by its rulers.",
+      "verdict": "The attacks explain the need for protection, but Boniface's later proposal shows that protection can acquire purposes of its own.",
+      "link": "The suggested burning of Nanga's car tests how firmly Odili controls the team hired to defend him."
+    },
+    {
+      "group": "Friendship and the limits of self-defence",
+      "passage": "Repeated attacks by Nanga's Youth Vanguard make campaign journeys dangerous. Odili allows his guards to carry weapons as the threat increases.",
+      "evidence": "allows his guards to carry weapons",
+      "themes": ["power", "morality"],
+      "readingA": "The ordering gives a reason for Odili's concession: violence comes before his permission to arm the guards. Achebe encourages readers to recognise a response to intimidation rather than equating both sides without considering their actions.",
+      "readingB": "The concession still increases the campaign's capacity for violence. A defensive justification may be sincere while making later restraint harder, especially when the guards judge political success differently from their employer.",
+      "verdict": "The sequence supports necessity, but it cannot guarantee how weapons will be used once authorised.",
+      "link": "Boniface's next request turns this growing capacity towards retaliation, forcing Odili to draw a more precise moral boundary."
+    },
+    {
+      "group": "Friendship and the limits of self-defence",
+      "passage": "Boniface asks Odili to pay men to burn Nanga's car. Odili refuses to finance this retaliatory attack despite the danger facing his own campaign.",
+      "evidence": "refuses to finance this retaliatory attack",
+      "themes": ["morality", "power"],
+      "readingA": "Achebe gives Odili a concrete ethical decision rather than a general declaration against corruption. Refusing payment separates protection from revenge and shows that his anger does not determine every choice he makes.",
+      "readingB": "Boniface's proposal exposes the practical disagreement within the opposition campaign. Restraint may preserve Odili's principles while appearing ineffective to men who experience elections as contests decided by intimidation and force.",
+      "verdict": "The refusal is a meaningful limit because it rejects a specific opportunity to retaliate, though it leaves the problem of safety intact.",
+      "link": "His later rejection of Nanga's money repeats the act of refusing a transaction, making conduct more persuasive than political claims."
+    },
+    {
+      "group": "The campaign enters Odili's father's house",
+      "passage": "Odili campaigns from Urua and stays with his father. The family home becomes the base of a challenge to Nanga's political authority.",
+      "evidence": "family home becomes the base",
+      "themes": ["power", "postcolonial", "morality"],
+      "readingA": "Achebe places opposition politics inside a household rather than keeping it in public meeting spaces. The arrangement makes the campaign dependent on family support and exposes relatives to consequences they have not chosen independently.",
+      "readingB": "Returning home also gives Odili a local foundation after losing his job in Anata. His political identity depends on belonging and practical shelter as well as the intellectual convictions associated with the new party.",
+      "verdict": "The setting supplies security for the moment while making political pressure capable of reaching the family directly.",
+      "link": "Chapter 12's punishment of his father turns this shared domestic space into evidence of opposition activity in the authorities' eyes."
+    },
+    {
+      "group": "The campaign enters Odili's father's house",
+      "passage": "Odili's father is impressed by his son's car. The possession gives him an immediately visible measure of what the new political venture has delivered.",
+      "evidence": "father is impressed by his son's car",
+      "themes": ["postcolonial", "power", "voice"],
+      "readingA": "Achebe lets material evidence shape the father's first response to the campaign. The car makes political activity look rewarding before any argument about reform is considered, suggesting why promises of principle may struggle against visible benefits.",
+      "readingB": "A father's pleasure in his son's improved circumstances need not amount to approval of corruption. The response may express family pride, although Odili's viewpoint encourages readers to connect it with a wider appetite for political rewards.",
+      "verdict": "His later doubts about funding make the material emphasis clear, but admiration alone does not establish his whole political outlook.",
+      "link": "Odili's earlier reflection on enjoying the car prevents him from standing entirely outside his father's response."
+    },
+    {
+      "group": "The campaign enters Odili's father's house",
+      "passage": "Odili's father doubts that the C.P.C. can finance a contest against Nanga. Money becomes his measure of the challenger's prospects.",
+      "evidence": "doubts that the C.P.C. can finance a contest",
+      "themes": ["power", "postcolonial"],
+      "readingA": "The doubt directs readers towards unequal resources rather than unequal arguments. Achebe shows that an electoral challenge may fail because one side controls money and influence, even when the challenger has reasons to oppose it.",
+      "readingB": "The father's assessment can be practical rather than merely cynical. He recognises a difficulty that Odili's determination cannot remove, making his scepticism a challenge to the assumption that moral conviction ensures political effectiveness.",
+      "verdict": "The funding problem is real, although treating it as decisive risks accepting the existing imbalance as permanent.",
+      "link": "Max's Chapter 12 defence of taking Koko's money returns to this disadvantage but proposes a method Odili finds morally damaging."
+    },
+    {
+      "group": "The campaign enters Odili's father's house",
+      "passage": "When Nanga arrives, Odili's father welcomes him although the minister identifies Odili as his enemy. Hospitality continues across the political division.",
+      "evidence": "welcomes him although the minister identifies Odili as his enemy",
+      "themes": ["power", "morality"],
+      "readingA": "Achebe contrasts the language of political hostility with the father's reception of the visitor. Domestic courtesy gives Nanga access to a place where Odili might expect protection from public conflict, increasing the pressure of the encounter.",
+      "readingB": "The welcome can also preserve the father's authority over his own household. Refusing to adopt his son's hostility immediately may reflect established obligations of hospitality rather than an intention to betray him.",
+      "verdict": "The welcome is ambiguous in motive, but its effect is concrete: Nanga gains an audience inside the campaign's base.",
+      "link": "The father's criticism in Chapter 12 makes his reception look more receptive to the proposed bargain than neutral courtesy alone."
+    },
+    {
+      "group": "The campaign enters Odili's father's house",
+      "passage": "Odili tries to ignore Nanga's presence. He is then summoned to join the minister and his father for their conversation.",
+      "evidence": "summoned to join the minister and his father",
+      "themes": ["power", "voice"],
+      "readingA": "The movement from avoidance to a required encounter limits Odili's control over the scene. Achebe lets the visitor and the older household authority determine the occasion, putting the challenger in the position of someone called to answer.",
+      "readingB": "Odili's avoidance is itself a choice, perhaps intended to deny Nanga the appearance of friendly relations. It also postpones the direct political confrontation he has publicly undertaken, exposing tension between private resentment and formal opposition.",
+      "verdict": "The summons creates pressure, but Odili's eventual response shows that control of the meeting does not ensure control of his decision.",
+      "link": "The written withdrawal condition that follows makes clear why Nanga needs more than Odili's reluctant attendance."
+    },
+    {
+      "group": "Nanga's bargain and Odili's refusal",
       "passage": "At Odili's father's house, Nanga offers a scholarship and two hundred and fifty pounds. Odili must sign a promise to withdraw from the election.",
       "evidence": "sign a promise to withdraw",
       "themes": ["power", "morality", "postcolonial"],
-      "readingA": "南加把奖学金与现金同时摆进父亲的家，让私人恩惠取代公开竞争。退选还须签字，说明他追求的不只是奥迪利暂时沉默，而是可控制的政治退出。读者看到教育机会也被执政者用来消除异议。",
-      "readingB": "这份条件也精准触及奥迪利早先想出国深造的愿望。南加以长辈和恩人的姿态出现，假定青年反对者最终仍想获得自己能提供的前途。场面的压力来自诱惑确实有价值，而不只来自一个明显恶人的威逼。",
-      "verdict": "读法 A 更完整解释签字条件如何操纵选举；读法 B 则解释为何奖学金比普通现金更有针对性。两读结合，能看清南加把真实愿望纳入权力交易的手段。",
-      "link": "这一条件呼应已核对的第二章：奥迪利曾向南加谈深造，南加邀他到首都讨论奖学金。第十一章将早先似乎友善的帮助改成明确的退选交换，促使读者回看恩惠背后的依附关系。父亲在场又使政治交易进入家庭空间，承接下一章父亲责怪他错失好处的反应。"
+      "readingA": "Achebe makes the condition of the offer explicit, exposing a private bargain designed to remove public competition. The required signature seeks an identifiable commitment, so apparent generosity operates as a means of controlling the election.",
+      "readingB": "The combination also gives Odili a plausible alternative future rather than presenting a meaningless temptation. Education and cash address real aspirations, making the pressure stronger because acceptance could look like sensible advancement to his father.",
+      "verdict": "The withdrawal condition governs the offer's meaning: its benefits are inseparable from surrendering political independence.",
+      "link": "Chapter 12's argument over the moral force of Max's signed promise complicates the significance of such commitments."
     },
     {
+      "group": "Nanga's bargain and Odili's refusal",
+      "passage": "Nanga brings the scholarship back into his dealings with Odili. An educational opportunity once discussed during their friendship now accompanies a demand for political retreat.",
+      "evidence": "educational opportunity once discussed during their friendship",
+      "themes": ["postcolonial", "power", "morality"],
+      "readingA": "Achebe revisits an earlier promise so that readers reassess patronage across the relationship. Access to further education appears dependent on a minister's intervention, allowing a public opportunity to become a personal instrument of political influence.",
+      "readingB": "The return of the scholarship also reminds readers why Odili initially found Nanga attractive as a patron. The offer exploits an established wish, so the encounter is psychologically more complicated than a stranger's attempt at bribery.",
+      "verdict": "The changed condition reveals the danger of dependence without making Odili's original educational ambition blameworthy.",
+      "link": "Chapter 2's invitation to discuss overseas training now looks less secure as disinterested kindness, altering judgement of Nanga's early welcome."
+    },
+    {
+      "group": "Nanga's bargain and Odili's refusal",
       "passage": "Nanga tells Odili that Max has already accepted money to abandon the contest. Odili believes his friend would not have surrendered and treats the claim as a lie.",
       "evidence": "Max has already accepted money",
-      "themes": ["power", "voice", "morality"],
-      "readingA": "南加搬出马克斯，把收买包装成对手已经接受的常规。他试图让奥迪利的坚持显得孤立而幼稚，借朋友的名字削弱抵抗。此时读者只能跟随奥迪利听到这一指控，消息的不确定性增加了谈判中的心理压力。",
-      "readingB": "奥迪利立刻相信朋友不会退让，表现出忠诚，也暴露他对反对阵营道德纯洁的期待。他把收钱与投降捆在一起，尚未想到马克斯可能收钱却继续参选。读者因此看见他的政治判断仍受个人信任支配。",
-      "verdict": "读法 A 解释南加当场使用消息的策略，读法 B 解释奥迪利为何拒绝相信。后续情节更支持区分收钱与退选：南加的话含有真事，却把马克斯的行动说成彻底屈服。",
-      "link": "第十二章马克斯承认收下一千英镑，却说签下的纸没有法律效力，自己仍要参选。这使第十一章的指控得到部分证实，又推翻南加声称的政治结果。读者既不能全信南加，也不能照单接受奥迪利的判断；此前简单的拒贿立场由此转成关于手段与承诺的争论。"
+      "themes": ["voice", "power", "morality"],
+      "readingA": "Nanga uses the absent friend's supposed example to make refusal look isolated and impractical. Achebe restricts the immediate information to a claim heard by Odili, creating uncertainty at the point when he must make his decision.",
+      "readingB": "Odili's confidence expresses loyalty but also relies on an idealised view of his ally. He assumes payment and surrender belong together, leaving no room for a strategy that accepts money while continuing the campaign.",
+      "verdict": "The claim pressures Odili effectively even though its account of political surrender will prove misleading.",
+      "link": "Max's Chapter 12 admission confirms the payment but denies withdrawal, correcting both Nanga's presentation and Odili's certainty."
     },
     {
+      "group": "Nanga's bargain and Odili's refusal",
       "passage": "Odili rejects Nanga's offer and insults him as an uncultivated man. His refusal preserves the campaign, but his anger makes the confrontation personal.",
       "evidence": "rejects Nanga's offer and insults him",
-      "themes": ["morality", "power", "voice"],
-      "readingA": "拒绝使奥迪利保住自主决定，也阻止南加用现金撤掉一个竞争者。此前他虽允许保镖持械，仍拒绝烧车；此处又划出一道界限。读者能看到他在危险中努力保留原则，而非只在安全的位置谴责腐败。",
-      "readingB": "奥迪利拒贿时又以缺乏教养贬低南加，让受教育者的优越感进入道德抗议。攻击因此带有被冒犯后的私人愤怒。读者可以认同他的决定，却也注意到他评价敌人的方式仍受阶层偏见与复仇欲影响。",
-      "verdict": "读法 A 对拒绝交易的实际行动把握更稳；读法 B 更能解释侮辱为何使场面复杂。原则与虚荣同时出现，保住参选资格并没有自动使奥迪利成为毫无瑕疵的英雄。",
-      "link": "第十一章开头，奥迪利坦承爱情、抱负和报复共同支持自己；结尾的拒绝与侮辱把这种混合动力落实为行动。它也呼应第七章他因南加与埃尔西的关系愤然离开南加家：再次离开权势人物的空间，抗议已从私人伤害扩展到选举，却仍保留旧日怒气，读者因而既支持又审视他。"
+      "themes": ["morality", "voice", "power"],
+      "readingA": "Achebe gives Odili an action that protects his independence under direct pressure. The rejection deserves respect because it prevents the minister from purchasing an opponent's disappearance and costs Odili a valuable opportunity.",
+      "readingB": "The insult introduces educated superiority into the assertion of principle. Odili attacks Nanga's cultural standing as well as his conduct, allowing readers to recognise personal resentment and class prejudice within a defensible decision.",
+      "verdict": "The refusal is stronger evidence of principle than the insult; combining them prevents an uncomplicated heroic reading.",
+      "link": "The opening acceptance of mixed motives prepares readers for this ending, where ethical resistance and wounded pride remain intertwined."
+    },
+    {
+      "group": "Nanga's bargain and Odili's refusal",
+      "passage": "After rejecting the bargain, Odili notices Nanga's men waiting in the Cadillac outside. The minister's visit ends with physical power still close at hand.",
+      "evidence": "Nanga's men waiting in the Cadillac outside",
+      "themes": ["power", "morality"],
+      "readingA": "Achebe places the waiting entourage beside the failed financial approach, making force part of the encounter's setting. Readers leave the chapter aware that rejecting money has not removed the resources available to Odili's opponent.",
+      "readingB": "The observation is filtered through a narrator already expecting violence. Its significance comes from that fear and the earlier attacks; the men's presence alone does not describe a new assault at the house.",
+      "verdict": "The detail sustains threat without resolving it, so Odili's moral success remains separate from his physical security.",
+      "link": "Chapter 12's warning about Dogo at Edna's home extends the same intimidation into the personal relationship, narrowing Odili's freedom further."
     }
   ],
   "question": "How does Achebe make Odili's rejection of Nanga's offer in Chapter 11 both an assertion of principle and a revealing moment of character?",
-  "answer": "Achebe places the offer in Odili's father's house, making political pressure intrude into family relations. The scholarship recalls Nanga's earlier patronage, while the cash and required withdrawal expose its coercive purpose. Odili's refusal protects his independence and gains the reader's respect. Yet his insulting response also reveals educated pride and personal resentment, complicating any image of a purely principled reformer. Nanga's claim about Max tests Odili's trust and creates uncertainty. The later disclosure that Max accepted money without withdrawing unsettles Odili's simple equation between payment and surrender. Readers therefore admire his resistance while questioning the certainty of his moral judgments.",
+  "answer": "Achebe places the offer in Odili's father's house, bringing political pressure into family relations. The father's welcome and Odili's summons give Nanga access to a setting the challenger uses as his campaign base. The scholarship recalls their earlier relationship, but the cash and required withdrawal expose the present offer's purpose: to remove an opponent through personal reward. Odili's refusal protects his independence and gains the reader's respect. His earlier refusal to finance the burning of Nanga's car provides another concrete limit on his methods. Yet his insult about Nanga's lack of cultivation reveals educated pride and personal resentment alongside principle. The chapter's opening self-examination prepares readers for this mixture rather than presenting him as a flawless reformer. Nanga's claim about Max also tests the first-person narrator's certainty. Max's later admission of payment without withdrawal forces readers to distinguish loyalty, political strategy and moral obligation. The waiting men outside keep danger present after the refusal, leaving ethical resistance more secure than political success.",
   "checkpoints": [
-    "说明奖学金如何从早先的帮助变成有退选条件的恩惠，并结合父亲家中的场景分析权力。",
-    "区分南加关于马克斯收钱的消息与他关于马克斯退选的说法，解释后续披露如何修正读者判断。",
-    "把拒贿行动与贬低南加的侮辱分开分析，说明原则、受教育者的优越感及私人愤怒如何共存。"
+    "Explain how the chapter's opening examination of mixed motives affects your judgement of Odili's final refusal.",
+    "Distinguish defensive protection, retaliatory violence and financial co-option, using a specific decision from the chapter for each.",
+    "Separate Edna's stated wishes and Nanga's claim about Max from Odili's interpretations, then explain how viewpoint creates uncertainty."
   ]
 }

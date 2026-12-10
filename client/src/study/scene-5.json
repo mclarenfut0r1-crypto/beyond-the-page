@@ -1,45 +1,217 @@
 {
   "chapter": 5,
-  "title": "晚宴里的解释权",
-  "en": "Authority at Dinner",
-  "description": "晚宴让奥迪利暂时成为解释本地文化的人；与琼的亲密及清晨争执，又暴露他的自尊、欲望与政治判断如何互相牵动。以下英文场景均为原创改写。",
-  "before": "第四章中，奥迪利得知南加夫人与孩子即将返回阿纳塔，便期待能在部长家招待埃尔西。他还听见南加谈及道路工程与欧洲专家，随后见到美国夫妇约翰和琼：琼向南加调情，约翰则与奥迪利谈美国和殖民问题。",
-  "after": "第六章里，奥迪利去医院找自己的旧日恋人埃尔西，安排她带另一位姑娘到南加家住两天。他向南加淡化两人的关系；后来另一位姑娘未能同行，南加与奥迪利带埃尔西去作家展览，为此后的私人冲突准备了条件。",
-  "source": "https://www.supersummary.com/a-man-of-the-people/summary/",
+  "title": "Jean's dinner and the drive through Bori",
+  "description": "Odili gains authority at Jean's dinner, becomes intimate with her, and resents her view of Bori. His account exposes the competing claims of cultural knowledge, social ambition and desire. All passages below are original study paraphrases, not quotations from the novel.",
+  "before": "In Chapter 4, Odili anticipates Mrs Nanga's departure and a visit from Elsie. He overhears Nanga discussing a road project, then meets Jean and John and questions John's account of American power.",
+  "after": "In Chapter 6, Odili visits Elsie at the hospital and arranges a stay at Nanga's house. He downplays their relationship to Nanga, and they collect her before attending an exhibition of African writers.",
+  "source": "https://www.supersummary.com/a-man-of-the-people/chapter-3-6/",
   "blocks": [
     {
-      "passage": "Nanga misses Jean's dinner to entertain Agnes Akilo, but arranges Odili's journey there and Jean's drive back. At the table, Odili enjoys the attention and suspects that his connection with the minister helps explain it.",
-      "evidence": "his connection with the minister",
-      "themes": ["power", "morality"],
-      "readingA": "南加虽未赴宴，却安排奥迪利的往返，并成为席间谈论的对象。他的关系网让缺席者仍能影响场面。奥迪利获得关注也察觉部长身份的作用，读者因此看见权力如何通过私人招待扩散，而不必依赖公开命令。",
-      "readingB": "奥迪利把宾客的关注部分归于南加，也可能是在预先保护自己的自尊：别人若并非真正欣赏他，他便已有解释。不过他并未拒绝这份关注。叙述中的自我审视与享受并存，使读者难以把他的清醒直接视为道德独立。",
-      "verdict": "第一读法较能解释南加缺席却持续影响晚宴的结构；第二读法更贴近奥迪利对受关注原因的揣测，揭示其心理防御，却无法确定宾客各自的真实动机。",
-      "link": "第四章里奥迪利对南加的工程谈话已有疑虑，本章却仍乐于享用部长关系带来的社交便利。这一承接让批判与受惠同时存在。随后他纠正手势误读，仿佛凭知识取得独立地位，读者却仍记得其发言受到怎样的身份背景支持。"
+      "group": "Changed plans at Nanga's house",
+      "passage": "John has to travel unexpectedly, but Jean keeps the dinner invitation open. Odili's evening with the American couple becomes an evening hosted by Jean without her husband.",
+      "evidence": "Jean keeps the dinner invitation open",
+      "themes": ["gender", "power"],
+      "readingA": "Jean's decision gives her practical authority over the gathering. Achebe establishes her as a host who can sustain a social event independently, preparing readers to see her later choices as active rather than merely responsive to Odili.",
+      "readingB": "John's absence also supplies an opportunity that Odili will exploit. The change of arrangements can therefore matter less as a statement about Jean's independence than as the beginning of a sequence shaped by convenient circumstances.",
+      "verdict": "Her continued hospitality supports the first reading; the later intimacy makes the second relevant without proving that she initially planned it.",
+      "link": "In Chapter 4, Jean flirts with Nanga while John talks to Odili. John's departure changes that earlier division of attention and makes Odili's new access to Jean more noticeable."
     },
     {
-      "passage": "A dinner guest takes an old woman's raised fist before a statue as a sign of anger. Odili explains that the gesture expresses admiration for its power, and welcomes the chance to instruct the company.",
+      "group": "Changed plans at Nanga's house",
+      "passage": "Agnes Akilo arrives at Nanga's house before the dinner. Nanga abandons his plan to join Jean's party and chooses to spend the evening with the visiting barrister.",
+      "evidence": "chooses to spend the evening with the visiting barrister",
+      "themes": ["power", "gender", "morality"],
+      "readingA": "Nanga treats an existing engagement as something he can rearrange around a more attractive visitor. Achebe brings his freedom to prioritise personal pleasure into an ordinary social scene, making the habits of privilege visible without a political speech.",
+      "readingB": "Receiving an unexpected visitor can also be a legitimate obligation of hospitality. Since Odili interprets Nanga's interest sexually, readers should distinguish the cancelled dinner from the narrator's explanation of its motive.",
+      "verdict": "The cancellation establishes Nanga's freedom of choice more securely than it establishes what happens later with Agnes.",
+      "link": "Jean subsequently describes Nanga's unreliable dinner commitments. Her independent account makes this cancellation look like a recurring social habit rather than an isolated emergency."
+    },
+    {
+      "group": "Changed plans at Nanga's house",
+      "passage": "Agnes's polished English makes Odili feel socially uncertain. He notices Nanga trying to match her refined manner of speaking.",
+      "evidence": "trying to match her refined manner of speaking",
+      "themes": ["postcolonial", "voice", "power"],
+      "readingA": "Nanga's adjustment suggests that educated, British-associated speech carries prestige even for a politician whose popularity rests on other forms of communication. Achebe exposes a private attraction to the cultural authority that public anti-intellectualism can dismiss.",
+      "readingB": "The detail may chiefly reveal Odili's sensitivity to social ranking. He watches another man's performance closely because Agnes has unsettled his own confidence; his account can turn linguistic discomfort into a judgement against Nanga.",
+      "verdict": "Nanga's imitation supports a hierarchy of prestige, but Odili's insecurity also shapes how sharply readers are invited to notice it.",
+      "link": "At Jean's dinner, Odili recovers confidence by explaining a local gesture. That reversal separates the authority of polished English from the authority of cultural knowledge."
+    },
+    {
+      "group": "Changed plans at Nanga's house",
+      "passage": "Odili assumes that Nanga will sleep with Agnes that night. His account moves from the visitor's arrival to a confident prediction about their private relationship.",
+      "evidence": "assumes that Nanga will sleep with Agnes",
+      "themes": ["voice", "gender", "morality"],
+      "readingA": "The prediction reduces Agnes's professional identity to her possible sexual availability. Achebe lets Odili's judgement reveal his habits of looking at women, even while he directs the apparent criticism towards Nanga.",
+      "readingB": "Odili may recognise a pattern in Nanga's behaviour rather than inventing a motive from nothing. His familiarity with the minister can give the suspicion plausibility, though familiarity still does not turn an inference into an observed event.",
+      "verdict": "The certainty of Odili's judgement tells readers more securely about his outlook than about Agnes's eventual actions.",
+      "link": "Odili later sleeps with Jean during John's absence. That development makes his earlier sexual judgement less comfortable as evidence of moral distance from Nanga."
+    },
+    {
+      "group": "Changed plans at Nanga's house",
+      "passage": "Nanga promises to take Odili to Jean's dinner and arranges for her to drive him home. The minister withdraws from the party while still organising Odili's movements.",
+      "evidence": "still organising Odili's movements",
+      "themes": ["power", "morality"],
+      "readingA": "The transport arrangements show how patronage operates through helpful personal services. Achebe makes Nanga's influence persist beyond his physical presence: Odili's access to the evening remains supported by the man he judges critically.",
+      "readingB": "Nanga also behaves like a considerate host who does not leave his guest stranded when plans change. Reading every practical kindness as manipulation would flatten the charm that makes Odili's dependence convincing.",
+      "verdict": "The arrangement combines genuine convenience with dependence; its importance lies in how easily Odili benefits from both.",
+      "link": "In Chapter 6, Nanga's car helps Odili gain access to Elsie at the hospital. The repeated transport privilege encourages readers to track benefits rather than accept criticism as proof of independence."
+    },
+    {
+      "group": "Authority around the dinner table",
+      "passage": "At dinner, Jean praises Nanga's appearance while describing his unpredictable attendance. She explains that his tentative acceptance may lead either to cancellation or to extra guests.",
+      "evidence": "praises Nanga's appearance while describing his unpredictable attendance",
+      "themes": ["power", "voice"],
+      "readingA": "Jean's mixture of attraction and complaint shows how charm softens the social cost of Nanga's unreliability. Achebe gives another character a response that helps explain why people continue to welcome conduct they can clearly recognise as inconvenient.",
+      "readingB": "Her description can also register a host's practical knowledge rather than indulgence. By explaining Nanga's habits to the company, Jean claims the ability to interpret him and manage expectations when he is absent.",
+      "verdict": "The accompanying praise makes tolerance persuasive, while her specific account of possible outcomes gives her judgement independent weight.",
+      "link": "Nanga has just cancelled for Agnes. Jean's description confirms the observable habit and strengthens readers' judgement without requiring them to adopt Odili's sexual speculation."
+    },
+    {
+      "group": "Authority around the dinner table",
+      "passage": "Odili is initially intimidated by the sophisticated dinner guests. He finds the conversation more enjoyable than the food.",
+      "evidence": "initially intimidated by the sophisticated dinner guests",
+      "themes": ["voice", "power", "postcolonial"],
+      "readingA": "The admission of intimidation makes Odili's later success a change in position rather than an effortless display of superiority. Achebe allows readers to feel the pressure of this social setting before watching local knowledge alter its balance.",
+      "readingB": "His unfavourable judgement of the food may offer a small way of preserving critical distance from a company he otherwise finds impressive. The narrator can enjoy admission to an elite gathering while still presenting himself as discriminating.",
+      "verdict": "The movement from insecurity to participation is clear; the food judgement suggests self-protection but cannot establish a deliberate strategy.",
+      "link": "Agnes's polished speech has already unsettled him. The dinner repeats that vulnerability before the statue discussion gives him a firmer basis for confidence."
+    },
+    {
+      "group": "Authority around the dinner table",
+      "passage": "A guest interprets an elderly woman's raised fist before a statue as anger. Odili explains that the gesture expresses admiration for its power.",
       "evidence": "the gesture expresses admiration for its power",
       "themes": ["postcolonial", "voice", "power"],
-      "readingA": "宾客从握拳推断愤怒，又把老妇对雕像的态度纳入自己的宗教理解。奥迪利以本地手势知识改正这种解释。场景让读者先遇见误读，再经历意义翻转，说明熟悉的身体动作进入另一文化后，也可能指向相反的情感。",
-      "readingB": "奥迪利的纠正也给他一次居于中心的机会。他享受向宾客讲解，并在这场社交中获得文化权威。解说的内容可以准确，解说者仍可能追求赞赏；读者因此既认可他的知识，又注意到他希望被视为重要人物的愿望。",
-      "verdict": "第一读法对事件的直接意义把握更稳，解释了误读怎样被纠正；第二读法补充发言者的自我利益。两者共同说明，文化知识的价值与使用知识时的虚荣可以并存。",
-      "link": "手势解释承接前一段对关注来源的疑问：奥迪利现在确有知识可供展示，却仍喜欢成为焦点。它也呼应第四章约翰关于美国的自信论断，让外来者的解释受到本地声音挑战。到清晨琼嘲笑街名时，奥迪利对外来评价的反应又从从容纠正转为恼怒。"
+      "readingA": "Achebe orders the exchange so that a confident interpretation is followed by its reversal. Readers discover how an apparently familiar bodily action can mislead an observer who lacks the cultural knowledge needed to understand it.",
+      "readingB": "The correction also provides Odili with a successful public performance. His explanation is valuable, but its placement within an intimidating dinner makes personal recognition part of its appeal; intellectual authority becomes a source of social pleasure.",
+      "verdict": "The reversal directly challenges the guest's certainty, while Odili's enjoyment complicates the motive without weakening the explanation itself.",
+      "link": "Chapter 4's conversation with John also tests an American's confident generalisations. Here Odili can correct a particular example, giving his challenge a more concrete basis."
     },
     {
-      "passage": "After the guests leave, Odili and Jean dance and become intimate. On their early-morning drive through Bori, her laughter at streets named after Nanga annoys him, yet he asks to see her again.",
+      "group": "Authority around the dinner table",
+      "passage": "The guest uses the woman's supposed anger to support a judgement against the statue. Odili's explanation removes the local reaction on which that judgement depends.",
+      "evidence": "removes the local reaction on which that judgement depends",
+      "themes": ["postcolonial", "voice"],
+      "readingA": "The guest borrows an African woman's apparent response as support for an outsider's assessment of African art. Achebe exposes the weakness of authority that claims local confirmation while misunderstanding the very person offered as evidence.",
+      "readingB": "Odili repairs the interpretation, yet the woman still enters the dinner as someone discussed by others. The scene can therefore shift interpretive power between speakers without giving the original observer a speaking role of her own.",
+      "verdict": "The correction defeats the guest's stated support; the woman's absence keeps readers aware that both accounts reach her through intermediaries.",
+      "link": "During the later drive, Jean again interprets African public space. The earlier failed interpretation encourages readers to distinguish seeing a place from possessing final authority over its meaning."
+    },
+    {
+      "group": "Authority around the dinner table",
+      "passage": "The guests become interested in Odili and ask about him. He suspects that his connection with the minister helps explain their attention, but enjoys it anyway.",
+      "evidence": "his connection with the minister",
+      "themes": ["power", "voice", "morality"],
+      "readingA": "Odili's suspicion brings political status back into an exchange that seems to reward knowledge alone. Achebe makes readers reconsider whether the dinner's new centre of attention has earned recognition independently or benefited from proximity to Nanga.",
+      "readingB": "His suspicion may underestimate the guests' genuine interest after an illuminating correction. It can also protect his pride by giving him an explanation for attention that might otherwise feel flattering and difficult to trust.",
+      "verdict": "The guests' motives remain filtered through Odili, but his willingness to enjoy the attention establishes the coexistence of awareness and benefit.",
+      "link": "Nanga's earlier transport arrangements make the suspected connection tangible. Odili's intellectual success does not erase the practical patronage that brought him into this company."
+    },
+    {
+      "group": "Privacy after the guests leave",
+      "passage": "When the dinner guests leave, Jean keeps Odili with her rather than sending him home with another guest. The public gathering gives way to time alone together.",
+      "evidence": "Jean keeps Odili with her",
+      "themes": ["gender", "power"],
+      "readingA": "Jean's choice extends the agency already visible in her decision to hold the dinner without John. Achebe makes the move into privacy depend partly on her initiative, preventing readers from treating the encounter solely as Odili's conquest.",
+      "readingB": "The account still centres what this arrangement offers Odili. A woman may act decisively within a scene while the narrator's selection of details keeps the reader closest to the man's opportunity and satisfaction.",
+      "verdict": "Her decision is concrete evidence of agency; the limits arise from whose experience organises the narration.",
+      "link": "Nanga had arranged a return journey, but Jean now controls its timing. This change shifts immediate practical power away from the absent minister towards the hostess."
+    },
+    {
+      "group": "Privacy after the guests leave",
+      "passage": "Jean and Odili dance to a highlife record after dinner. Odili thinks she exaggerates the movement of her waist.",
+      "evidence": "thinks she exaggerates the movement of her waist",
+      "themes": ["postcolonial", "gender", "voice"],
+      "readingA": "Odili's assessment extends his role as cultural interpreter from the dinner conversation into the intimate scene. Achebe shows him judging how a foreigner participates in local culture even when the participation offers him personal enjoyment.",
+      "readingB": "The judgement may reveal possessiveness about cultural competence rather than Jean's actual failure. Readers receive her dancing through a man who wants her company but remains ready to identify an outsider's excess.",
+      "verdict": "The detail establishes Odili's evaluative stance more firmly than an objective standard for Jean's dancing.",
+      "link": "His successful explanation of the raised fist precedes this judgement. The sequence invites readers to ask whether earned authority at dinner has encouraged a broader confidence in judging Jean."
+    },
+    {
+      "group": "Privacy after the guests leave",
+      "passage": "Jean says she noticed Odili shaking his leg during dinner and understood it as sexual desire. The man who explained another person's gesture now has his own body interpreted.",
+      "evidence": "now has his own body interpreted",
+      "themes": ["voice", "gender", "power"],
+      "readingA": "The reversal redistributes interpretive authority. Achebe first places Odili above a mistaken reader of bodily behaviour, then lets Jean claim insight into him; readers see that he is also visible to others and cannot control every account of himself.",
+      "readingB": "Jean's interpretation may be flirtation rather than a reliable diagnosis. Its importance can lie in how confidently she advances intimacy, using a claimed reading of his body to make desire discussable.",
+      "verdict": "The reversal of roles is secure even if the precise meaning of his earlier movement remains open.",
+      "link": "The elderly woman's fist was misunderstood at dinner. That callback makes Jean's confidence worth examining rather than accepting every interpretation of a gesture simply because it is persuasive."
+    },
+    {
+      "group": "Privacy after the guests leave",
+      "passage": "Jean and Odili sleep together, but she wants to discuss the experience afterwards. Odili dislikes that discussion and would prefer silence.",
+      "evidence": "would prefer silence",
+      "themes": ["gender", "morality", "voice"],
+      "readingA": "The mismatch exposes a limit to Odili's interest in Jean as a speaking person. Achebe follows physical intimacy with disagreement over conversation, making readers question whether his pleasure includes a willingness to hear her experience.",
+      "readingB": "His preference can also suggest discomfort with analysing an intimate event rather than simple contempt for Jean. Different expectations of privacy may explain the awkwardness without making either preference inherently superior.",
+      "verdict": "His resistance alone permits both readings; its connection with later irritation and renewed pursuit strengthens concern about his selective interest in her.",
+      "link": "At dinner, Odili enjoys being listened to. His wish for silence afterwards offers a pointed contrast: conversation is welcome when it supports his authority, less welcome when Jean sets its subject."
+    },
+    {
+      "group": "Privacy after the guests leave",
+      "passage": "An American dinner guest named Elsie telephones to ask whether Odili has been driven home. Jean says that he has, concealing his continued presence.",
+      "evidence": "concealing his continued presence",
+      "themes": ["morality", "voice", "gender"],
+      "readingA": "Jean's false account separates the evening's public appearance from its private reality. Achebe introduces a small act of deception into the aftermath of pleasure, preventing the encounter from remaining an uncomplicated story of mutual attraction.",
+      "readingB": "The lie may serve immediate privacy rather than an elaborate attempt to manipulate anyone. The caller asks a practical question, and Jean controls how much of the private evening the wider social circle can know.",
+      "verdict": "The false statement is definite, but its scale should remain proportionate: it conceals this encounter, not a demonstrated larger scheme.",
+      "link": "Chapter 6 distinguishes this American Elsie from Odili's hospital acquaintance. Keeping them separate helps readers see that Odili moves between different relationships rather than following one romantic attachment."
+    },
+    {
+      "group": "The morning drive and renewed invitation",
+      "passage": "Before taking Odili back, Jean drives him through Bori. Her familiarity with the city places her in charge of what he sees during the journey.",
+      "evidence": "places her in charge of what he sees",
+      "themes": ["power", "postcolonial", "voice"],
+      "readingA": "The drive changes the balance established at dinner: Jean now directs the encounter with African public space. Achebe makes practical control of the route matter to interpretation, since the person selecting the sights also influences the conversation.",
+      "readingB": "Her local familiarity can challenge a simple opposition between knowledgeable African and ignorant foreigner. Odili knows cultural meanings that the dinner guest missed, but Jean possesses a different kind of knowledge acquired through moving around Bori.",
+      "verdict": "Her control of the route supports both readings; Odili's reaction determines whether readers experience that knowledge as useful or intrusive.",
+      "link": "Nanga originally organised Odili's transport. The morning journey completes a transfer of control that leaves Odili dependent on Jean even as he becomes resentful of her perspective."
+    },
+    {
+      "group": "The morning drive and renewed invitation",
+      "passage": "Jean takes Odili through poor districts, and he resents the exposure of the city's squalor. He suspects that she enjoys showing him what is shameful about his country.",
+      "evidence": "suspects that she enjoys showing him what is shameful",
+      "themes": ["postcolonial", "voice", "morality"],
+      "readingA": "Odili's suspicion expresses the vulnerability of being judged by an outsider with unequal international standing. Achebe makes criticism emotionally harder when it seems to turn national suffering into someone else's display of superior understanding.",
+      "readingB": "His resentment also redirects attention from the poverty itself to Jean's presumed motive. A narrator who can recognise inequality may resist confronting it when someone else chooses the occasion, exposing pride as an obstacle to sustained criticism.",
+      "verdict": "The poor districts are part of the journey; her pleasure in exposing them is Odili's interpretation, which readers must weigh against his defensiveness.",
+      "link": "Chapter 4's newspaper notice already made Odili reflect on sanitation and unequal comfort. His changed response here shows how the identity of the observer alters his willingness to criticise."
+    },
+    {
+      "group": "The morning drive and renewed invitation",
+      "passage": "The drive contrasts poor districts with luxurious properties associated with politicians and foreign embassies. Odili encounters public deprivation beside profitable elite accommodation.",
+      "evidence": "public deprivation beside profitable elite accommodation",
+      "themes": ["power", "postcolonial", "morality"],
+      "readingA": "Achebe uses the ordered journey to give inequality a visible relationship: the comfort of political elites appears close to the hardship from which they are insulated. Foreign embassy accommodation also places international presence within that profitable urban economy.",
+      "readingB": "Because Jean selects the route, the contrast can feel arranged to make a case against the country. Readers may recognise the inequality while also understanding why Odili experiences the tour as an argument imposed on him.",
+      "verdict": "The spatial contrast gives criticism substance; the chosen route affects its reception rather than cancelling the conditions it displays.",
+      "link": "Nanga's luxurious house provided Odili's earlier shelter. Seeing elite property beside deprivation makes his personal comfort harder to separate from the political system he condemns."
+    },
+    {
+      "group": "The morning drive and renewed invitation",
+      "passage": "Jean laughs at streets named after Nanga, and Odili becomes annoyed. A public sign of the minister's status becomes the occasion for disagreement between them.",
+      "evidence": "laughs at streets named after Nanga",
+      "themes": ["postcolonial", "power", "voice"],
+      "readingA": "The street names extend Nanga's public importance into everyday geography. Achebe makes a routine urban detail expose the cultivation of political prestige, while Jean's laughter deprives that prestige of the seriousness its public display invites.",
+      "readingB": "Odili's irritation may defend national dignity rather than Nanga personally. An outsider's ridicule can feel like a judgement on the whole society, even to someone already suspicious of the individual being celebrated.",
+      "verdict": "The naming supports criticism of personalised power, but the shift in Odili's mood suggests that the source and tone of criticism matter to him.",
+      "link": "At dinner, Jean's flattering account of Nanga was socially comfortable. Her morning laughter changes the tone, helping readers distinguish Odili's tolerance of admiration from his response to ridicule."
+    },
+    {
+      "group": "The morning drive and renewed invitation",
+      "passage": "Odili is irritated by Jean during the drive, yet he asks to see her again. His final request preserves the relationship despite his unfavourable private judgement.",
       "evidence": "yet he asks to see her again",
       "themes": ["morality", "gender", "postcolonial"],
-      "readingA": "琼嘲笑以南加命名的街道，使奥迪利觉得本地社会再次遭到外来者轻率评判。他在晚宴能耐心纠正误读，到车中却感到冒犯。读者由此看见文化自尊的敏感处：对权势人物的私人怀疑，未必会转化为欢迎外国人的讥笑。",
-      "readingB": "奥迪利虽然厌烦琼，仍要求再见，显示亲密欲望可以压过他对她的评价。叙事将夜间欢愉与清晨不快紧接起来，削弱浪漫解释。读者更容易察觉他在利用关系满足自己，也开始怀疑他的道德批评是否总能约束行动。",
-      "verdict": "第一读法解释恼怒为何在街名话题上发生，保留其文化处境；第二读法更能解释恼怒后的邀约，揭示行动与评价的落差。把两者合看，比将他单纯归为爱国者或享乐者更贴近本章。",
-      "link": "这一段反转晚宴中的解释权：奥迪利可以纠正宾客对手势的误解，却无法控制琼如何评价街道。它又承接南加为陪伴阿格尼斯而缺席的安排，两名男性都把亲密关系放进社交生活。第六章奥迪利为南加安排女伴的做法延续这种态度，令读者留意他与自己所批评者的相似。"
+      "readingA": "The renewed request exposes a gap between Odili's judgement and his conduct. Achebe ends the evening's sequence by showing desire survive irritation, making readers question whether his claims to cultural and moral independence govern his choices.",
+      "readingB": "Continuing contact need not mean total approval of Jean's views. The request can suggest that attraction tolerates disagreement, leaving room for a relationship more complicated than either romantic harmony or complete rejection.",
+      "verdict": "The preceding resistance to her conversation makes selective desire more persuasive than generous tolerance, though the request alone cannot settle his future intentions.",
+      "link": "Chapter 6 immediately returns to Odili's pursuit of the hospital Elsie. That adjacent development weakens an exclusive romantic reading of his wish to meet Jean again."
     }
   ],
-  "question": "How does Achebe make Odili’s account of the evening with Jean so revealing?",
-  "answer": "Chapter 5 makes Odili both a persuasive cultural interpreter and a compromised beneficiary of power. His correction of the guest's interpretation of the woman's fist challenges outsider certainty, giving readers reason to respect his knowledge. Yet his pleasure in the attention, together with his suspicion that Nanga's status attracts it, complicates that authority. The movement from public conversation to intimacy and then irritation further unsettles his self-image. Jean's laughter at Nanga's street names provokes him, but he still seeks another meeting. Readers therefore encounter a narrator whose cultural pride and critical intelligence coexist with vanity, political dependence, and sexual self-interest.",
+  "question": "How does Achebe make Odili's account of the evening with Jean so revealing?",
+  "answer": "Achebe allows Odili to win readers' respect before making that respect harder to sustain. At dinner, the correction of the guest's interpretation of the elderly woman's fist gives his cultural knowledge a clear purpose. The order of the exchange exposes outsider certainty as mistaken. Yet Odili's pleasure in the attention, together with his suspicion that Nanga's status attracts it, complicates his apparent independence. The movement from public conversation to private intimacy changes who controls interpretation: Jean reads his bodily behaviour, wants to discuss their experience, and later chooses their route through Bori. Odili's resistance to her conversation and resentment of the tour reveal limits to his willingness to listen. The contrast between poor districts and elite accommodation gives the journey political substance, but his viewpoint directs attention towards Jean's presumed motives. Finally, he asks to meet her again despite his irritation. This gap between inward judgement and outward action invites readers to distinguish critical intelligence from consistent moral conduct. These effects arise from event order, contrast and first-person viewpoint, rather than from the wording of the study paraphrases.",
   "checkpoints": [
-    "南加的缺席并未消除其影响：交通安排与奥迪利获得的关注显示私人关系如何传递权力。",
-    "手势误读被纠正，让本地知识取得解释权；奥迪利享受关注的心理又使这份权威带有个人欲望。",
-    "晚宴、亲密、清晨争执的顺序逐步改变读者判断：奥迪利的文化自尊真实存在，却与受惠及欲望相互纠缠。"
+    "Can I explain how the mistaken reading of the woman's fist is overturned, while distinguishing cultural knowledge from Odili's enjoyment of attention?",
+    "Can I separate observed actions from Odili's assumptions about Agnes and Jean, and explain how that distinction affects trust in his narration?",
+    "Can I trace the movement from dinner to intimacy to the drive, showing how Jean's changing authority and Odili's renewed invitation alter my judgement of him?"
   ]
 }

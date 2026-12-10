@@ -17,9 +17,9 @@ export default function NotFound() {
       <div className="page-card empty">
         <BookOpen size={32} />
         <p className="eyebrow">404</p>
-        <h2>这页没有找到</h2>
+        <h1>Page not found</h1>
         <Link href="/" className="button primary">
-          <ArrowLeft size={16} /> 返回章节精读
+          <ArrowLeft size={16} /> Back to close reading
         </Link>
       </div>
     </main>

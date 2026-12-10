@@ -1,45 +1,217 @@
 {
   "chapter": 2,
-  "title": "独立与邀请",
-  "en": "Independence and Invitation",
-  "description": "奥迪利把教职视为保持自主的选择，却接受南加提供的留学门路与首都住宿。本章将教育理想、身份欲望和私人享乐放在一起，让读者观察批评权力的人如何开始靠近权力。以下英文场景均为原创改写。",
-  "before": "第1章中，南加来到阿纳塔文法学校演讲。奥迪利原本厌恶他的政治行为，却被这位旧日老师认出并受到亲切招呼，敌意开始松动；他也注意到随南加出现的一名年轻女子。",
-  "after": "第3章中，奥迪利来到首都博里，住进南加为他准备的房间。两人拜访负责海外培训的科科部长，却因科科误以为咖啡有毒而未能谈成奖学金；奥迪利随后欣赏南加家中的舒适，想象自己若当上部长也会不愿离任。",
-  "source": "https://www.supersummary.com/a-man-of-the-people/summary/",
+  "title": "Independence, Invitation and Private Ambition",
+  "description": "Odili explains his preference for independent teaching, then welcomes Nanga's hospitality and help with overseas study. Public honours, household conversation and plans involving women expose the mixed motives of both men. All highlighted passages are original study paraphrases, not quotations from the novel.",
+  "before": "In Chapter 1, Nanga visits Anata Grammar School. Odili's hostility weakens when his former teacher recognises him warmly, and he notices an unidentified young woman in the minister's company.",
+  "after": "In Chapter 3, Odili visits his father before travelling to Bori. Nanga welcomes him, but their visit to the Minister of Overseas Training is disrupted by a false poisoning alarm. Enjoying his luxurious room, Odili imagines how difficult it would be to surrender ministerial comfort.",
+  "source": "https://www.supersummary.com/a-man-of-the-people/chapter-1-2/",
   "blocks": [
     {
-      "passage": "Odili values teaching because it gives him independence. Yet Nanga offers him rooms in Bori and access to the minister who handles overseas training.",
+      "group": "Teaching independence and the attraction of London",
+      "passage": "Odili explains that teaching gives him more independence than a civil-service career. He has chosen work away from the demands of powerful patrons.",
+      "evidence": "teaching gives him more independence",
+      "themes": ["power", "morality"],
+      "readingA": "Achebe gives Odili a reasoned account of his employment, establishing independence as a standard against which his later decisions can be tested. His objection concerns the personal dependence built into public careers, rather than simply their duties.",
+      "readingB": "The explanation also lets Odili present himself favourably. As narrator, he controls the account of why he chose teaching and may make a modest position sound like proof of superior principles.",
+      "verdict": "His career choice supports his claim, but the approaching invitation will test whether independence remains important when dependence offers pleasure.",
+      "link": "Nanga's Chapter 1 encouragement to enter the civil service makes this explanation a response to a concrete alternative, sharpening the reader's attention to Odili's next choice."
+    },
+    {
+      "group": "Teaching independence and the attraction of London",
+      "passage": "Odili has applied for postgraduate study in London. He says that asking Nanga to help with the scholarship had not occurred to him.",
+      "evidence": "asking Nanga to help with the scholarship",
+      "themes": ["voice", "morality", "power"],
+      "readingA": "The denial protects Odili's account of himself as someone who succeeds through merit. Achebe makes intention important here: Odili wants readers to distinguish applying for education from deliberately seeking political favours.",
+      "readingB": "His emphasis on what had not occurred to him leaves his subsequent response less closely examined. An unsolicited advantage can still create dependence, so innocence at the application stage does not settle the ethics of accepting assistance.",
+      "verdict": "The distinction between requesting help and receiving it is credible, but incomplete; the reader must judge the decision that follows the offer.",
+      "link": "Nanga's invitation immediately converts the abstract problem of patronage into an available benefit, making Odili's account of earlier intentions less decisive."
+    },
+    {
+      "group": "Teaching independence and the attraction of London",
+      "passage": "The London course would give Odili a postgraduate Certificate of Education. The chance to visit Europe attracts him more than the qualification itself.",
+      "evidence": "visit Europe attracts him more",
+      "themes": ["postcolonial", "voice"],
+      "readingA": "By separating the qualification from the journey, Achebe complicates the apparently professional ambition. Odili's desire includes the experience and standing associated with Europe, exposing foreign travel as an attraction beyond educational improvement.",
+      "readingB": "Odili's admission can make him more trustworthy rather than merely vain. He reveals an ordinary appetite for travel instead of sustaining an entirely noble account of professional development.",
+      "verdict": "The candour strengthens his narrative credibility while weakening his claim to purely educational motives; reliability and moral purity emerge as different questions.",
+      "link": "Andrew's remembered taxi journey supplies a concrete example of what overseas experience can mean, prompting readers to reconsider the emotional rewards behind Odili's application."
+    },
+    {
+      "group": "Teaching independence and the attraction of London",
+      "passage": "Andrew remembers a white London taxi driver carrying his luggage and addressing him respectfully. This ordinary encounter became a source of delight after his overseas course.",
+      "evidence": "white London taxi driver carrying his luggage",
+      "themes": ["postcolonial", "power"],
+      "readingA": "Achebe shifts attention from formal learning to a reversal of familiar racial hierarchies. Andrew's pleasure suggests that colonial assumptions about service and authority still shape how an educated African man experiences recognition.",
+      "readingB": "The encounter can also register an unmet need for everyday dignity. His excitement need not mean that he values white approval above everything; it may expose how unusual unforced respect has felt.",
+      "verdict": "The driver's race makes the colonial reading persuasive, while the modest nature of the courtesy keeps the human need for respect visible.",
+      "link": "Nanga's forthcoming American degree offers another form of foreign recognition, inviting comparison between Andrew's personal dignity and a politician's public prestige."
+    },
+    {
+      "group": "Teaching independence and the attraction of London",
+      "passage": "Andrew was so pleased with the taxi driver's courtesy that he gave him a ten-shilling tip. The reward shows the strength of his reaction.",
+      "evidence": "a ten-shilling tip",
+      "themes": ["postcolonial", "morality"],
+      "readingA": "The payment gives Andrew's emotional response a material consequence. Achebe makes a small social encounter carry more weight than a general statement about colonial influence could: respectful treatment changes what Andrew chooses to spend.",
+      "readingB": "The tip may be generous gratitude rather than evidence of humiliation. Andrew becomes the customer who rewards service, so the episode also allows him to exercise agency within the encounter.",
+      "verdict": "The strength of his delight matters more than judging the amount alone; gratitude and an inherited sensitivity to racial status can coexist.",
+      "link": "Odili's own desire to visit Europe follows the same attraction towards recognition, making Andrew's anecdote relevant to the narrator rather than a joke at someone else's expense."
+    },
+    {
+      "group": "The invitation and public displays of status",
+      "passage": "Nanga offers Odili rooms in Bori and access to the minister responsible for overseas training. Private hospitality and a public educational opportunity arrive together.",
       "evidence": "rooms in Bori and access to the minister",
       "themes": ["power", "morality"],
-      "readingA": "邀请把公共教育机会变成私人关系能够打开的门。奥迪利才说明教职使他自主，便愿意借南加接近负责海外培训的部长。两件事紧接着出现，使读者看见他的独立原则如何在具体利益面前变得有弹性。",
-      "readingB": "奥迪利想继续受教育，接受旧师的住宿与介绍也可以理解为务实求学。他此时并未答应替南加做事，邀请本身还保留着师生情谊的温度。读者因此既能感到人情的吸引，也会疑惑他是否已经欠下难以拒绝的情分。",
-      "verdict": "第一种读法更能解释自主宣言与接受邀请之间的叙事反差；第二种保留人物当时尚未公开交易的处境。两者共同显示依附可以从体面的帮助开始，而非一开始就以贿赂出现。",
-      "link": "第1章里，南加准确认出旧学生，先使奥迪利感到自己受到重视；本章的邀请将这种情感认可延伸成实际便利。第3章再让他亲身享受住宅的舒适，并幻想长期占据部长职位。读者看到诱惑逐步加深，而不是突然发生的道德转变。"
+      "readingA": "Achebe joins accommodation to official access, showing how patronage can begin through apparently generous assistance. Odili's educational hopes now depend partly on a personal relationship with the politician whose conduct he has condemned.",
+      "readingB": "Nanga is also a former teacher offering practical help to a former pupil. No explicit exchange is demanded here, and the invitation retains the warmth of a relationship that predates his ministerial career.",
+      "verdict": "The combination of private comfort and official influence makes dependence the stronger concern, although the absence of an immediate bargain prevents a simple bribery verdict.",
+      "link": "Chapter 3 turns the offered rooms into experienced luxury, allowing readers to measure the invitation's appeal against Odili's earlier defence of autonomy."
     },
     {
-      "passage": "Andrew remembers London with delight because a taxi driver carried his luggage and addressed him respectfully. Nanga announces that an American university will give him an honorary law degree.",
+      "group": "The invitation and public displays of status",
+      "passage": "Nanga wants Odili to visit after the school term ends, before the minister leaves for America in two months. His availability shapes the timing of Odili's opportunity.",
+      "evidence": "before the minister leaves for America",
+      "themes": ["power", "postcolonial"],
+      "readingA": "The deadline makes Nanga's personal schedule govern access to help. Achebe gives patronage a practical form: Odili must fit educational plans around a powerful individual's movements rather than a clearly presented institutional procedure.",
+      "readingB": "The timing also makes Nanga's welcome seem specific and sincere. He explains when he can receive Odili instead of offering vague assistance that might never materialise.",
+      "verdict": "Both readings depend on the same precision; a workable invitation can be genuinely helpful while revealing who controls the conditions of help.",
+      "link": "The announcement of an American honour follows the proposed visit, placing Odili's uncertain scholarship beside Nanga's already arranged journey and enlarging their difference in status."
+    },
+    {
+      "group": "The invitation and public displays of status",
+      "passage": "Nanga announces that an American university will award him an honorary law degree. His expected academic honour becomes part of the conversation surrounding the visit.",
       "evidence": "an honorary law degree",
-      "themes": ["postcolonial", "power", "voice"],
-      "readingA": "安德鲁最兴奋的留学记忆是得到出租车司机的尊重，南加则炫示即将获得的美国荣誉学位。把两种海外认可放在同章，形成讽刺性的并置：知识分子和部长虽相互轻视，却都容易把外来的承认当作身份价值的证明。",
-      "readingB": "安德鲁的兴奋也能显示尊严的匮乏：普通礼遇竟成为值得反复讲述的经历。南加得到的荣誉学位则无须呈现求学劳动。读者可以由此区分日常尊重与权势加持的头衔，感到两人的满足背后存在不同的不平等。",
-      "verdict": "第一种抓住两类人物共同依赖海外认可的讽刺范围；第二种更注意礼遇与荣誉学位之间的差别，避免把留学者的尊严需求和部长的身份装饰完全混同。",
-      "link": "这段紧扣奥迪利希望赴伦敦进修的计划，使奖学金既关乎教育，也带着海外地位的吸引力。它还呼应第1章中奥迪利对政府排斥受教育者的反感：部长在政治上贬低知识分子，却能获取学术荣誉，读者因而察觉权力与知识的价值次序并不一致。"
+      "themes": ["postcolonial", "power", "morality"],
+      "readingA": "Achebe places the minister's academic distinction beside the young teacher's effort to obtain further training. The contrast raises questions about how political prominence attracts honours that do not require the educational labour expected of ordinary applicants.",
+      "readingB": "An honorary award recognises a different kind of achievement from an earned qualification. The announcement may express understandable pride, although Odili's hostile view encourages readers to suspect status-seeking.",
+      "verdict": "The distinction between earned and honorary qualifications should remain clear; the irony comes from Nanga's political treatment of educated people alongside his appetite for academic prestige.",
+      "link": "His later anger over a nickname recalling missed educational opportunity makes this pleasure look more personally charged than a routine announcement."
     },
     {
-      "passage": "Andrew explains that Nanga wants the young woman as a second wife who can host fashionable parties. Odili thinks his stay in Bori will also let him meet Elsie, his former lover.",
+      "group": "The invitation and public displays of status",
+      "passage": "Mrs John complains that women gain equality only when elections require their support. A woman's intervention interrupts the men’s conversation about opportunity and status.",
+      "evidence": "women gain equality only when elections require their support",
+      "themes": ["gender", "voice", "power"],
+      "readingA": "Achebe gives a woman space to identify a limit in national freedom. Her complaint suggests that political leaders recognise women's importance when votes are needed, while everyday authority remains unevenly distributed.",
+      "readingB": "Mrs John's ability to speak openly also shows that women are not uniformly silent or powerless. Her intervention challenges the men present, even though the complaint reveals how conditional wider recognition remains.",
+      "verdict": "The direct intervention gives her agency, but the electoral condition she identifies makes that agency an incomplete answer to structural inequality.",
+      "link": "The evening account of Nanga's intended second wife narrows a woman's future to hosting duties, giving readers a concrete domestic contrast to Mrs John's political complaint."
+    },
+    {
+      "group": "The invitation and public displays of status",
+      "passage": "After Nanga leaves, Nwege resents the attention given to Odili. Odili also connects the minister's neglect of Nwege with the principal's overlong introduction.",
+      "evidence": "Nwege resents the attention given to Odili",
+      "themes": ["power", "voice", "morality"],
+      "readingA": "The aftermath shows how a minister's distribution of attention rearranges relationships within the school. Nwege's resentment reveals a system in which proximity to power can matter more than professional standing or the work of organising a reception.",
+      "readingB": "Odili's interpretation may flatter him as the favoured former pupil while reducing Nwege to wounded vanity. His account of the minister's irritation is a judgement about motives, not access to Nanga's mind.",
+      "verdict": "Nwege's resentment supports the competition-for-favour reading; Odili's explanation of precisely why Nanga neglected him deserves more scrutiny.",
+      "link": "Chapter 1's public recognition of Odili now produces private friction, showing that Nanga's charm has consequences for people outside the apparently warm exchange."
+    },
+    {
+      "group": "Evening talk, household authority and the second wife",
+      "passage": "In Odili's rooms, Andrew joins him in joking with Peter, Odili's fifteen-year-old houseboy. Peter enjoys using impressive vocabulary.",
+      "evidence": "Peter enjoys using impressive vocabulary",
+      "themes": ["voice", "power", "postcolonial"],
+      "readingA": "Achebe brings verbal ambition into the household after discussing prestigious qualifications. Peter's interest in large words suggests that the social attraction of education extends beyond ministers and graduates to a young servant.",
+      "readingB": "The joking may chiefly establish an informal, affectionate atmosphere. Yet readers receive Peter through his employer's amused narration, which can make his efforts seem comic rather than allow him an equal voice.",
+      "verdict": "The shared humour softens the scene, while the unequal positions of narrator and servant keep its account of Peter from being neutral.",
+      "link": "Nanga's delight in an academic honour offers a larger-scale contrast: verbal and educational distinction attracts people at very different levels of power."
+    },
+    {
+      "group": "Evening talk, household authority and the second wife",
+      "passage": "Peter asks what he should cook, and Odili eventually chooses yams. Andrew recalls taking Odili to hospital after he ate too much roasted corn.",
+      "evidence": "taking Odili to hospital after he ate too much roasted corn",
+      "themes": ["voice", "morality"],
+      "readingA": "The comic memory reduces the distance between Odili's serious political opinions and his bodily weaknesses. Achebe allows the educated critic to appear foolish in an ordinary situation, preventing his intelligence from becoming automatic moral authority.",
+      "readingB": "Andrew's recollection also establishes practical friendship. He has cared for Odili when needed, so the laughter can make their relationship feel secure rather than simply expose the narrator to ridicule.",
+      "verdict": "The remembered assistance gives the joke warmth; its placement after public ambition still makes Odili's self-command look less complete.",
+      "link": "His later anticipation of Elsie continues this movement from principled explanation to appetite, encouraging readers to recognise several motives within the same narrator."
+    },
+    {
+      "group": "Evening talk, household authority and the second wife",
+      "passage": "Odili and Andrew initially agree not to discuss women. Their conversation nevertheless turns to the young woman who accompanied Nanga.",
+      "evidence": "initially agree not to discuss women",
+      "themes": ["gender", "voice", "morality"],
+      "readingA": "The change of subject gives the men's stated restraint a small, comic failure. Achebe uses conversational movement to expose the ease with which announced intentions yield to curiosity and desire.",
+      "readingB": "Their interest also advances a genuine uncertainty left by the reception. Learning the woman's identity helps Odili understand Nanga's household, so the discussion carries information as well as masculine gossip.",
+      "verdict": "The unresolved identity makes the enquiry purposeful, but the abandoned agreement directs attention to the gap between intention and behaviour.",
+      "link": "Odili's earlier insistence that he had not sought ministerial help is another claim about intention; this smaller reversal encourages readers to examine what he actually does next."
+    },
+    {
+      "group": "Evening talk, household authority and the second wife",
+      "passage": "Andrew identifies the young woman as Nanga's girlfriend and intended second wife. Odili receives the explanation through his friend rather than from the woman herself.",
+      "evidence": "girlfriend and intended second wife",
+      "themes": ["gender", "voice", "power"],
+      "readingA": "Achebe resolves the earlier uncertainty while preserving an imbalance of perspective. The woman enters the men's conversation through her relationship to Nanga, and her own reasons for the intended marriage remain outside this exchange.",
+      "readingB": "The indirect account also marks a limit in Odili's knowledge. Andrew's explanation supplies useful information, but its form invites readers to separate what the men report from what the woman might say about herself.",
+      "verdict": "The relationship is established, while the meaning she gives it awaits her own participation; the absence of her perspective is the important narrative feature.",
+      "link": "Chapter 3's conversation with Mrs Nanga confirms the marriage plan, strengthening the report while still leaving the intended bride's judgement to be heard later."
+    },
+    {
+      "group": "Evening talk, household authority and the second wife",
+      "passage": "Andrew explains that Nanga considers his first wife too provincial for fashionable entertaining. The intended second wife is expected to become a sophisticated hostess.",
+      "evidence": "a sophisticated hostess",
+      "themes": ["gender", "power", "postcolonial"],
+      "readingA": "The explanation makes marriage serve the minister's public image. Achebe connects domestic judgement to political advancement: the first wife's perceived limitations become a reason to acquire a partner suited to a more fashionable social world.",
+      "readingB": "The plan may also reflect the real demands of a changed household. Hosting has practical importance, but the explanation comes from men and gives little attention to either woman's preferences or existing contribution.",
+      "verdict": "The emphasis on presentation makes status management more persuasive than household convenience alone, especially because the first wife is judged by suitability for entertaining.",
+      "link": "Mrs John's complaint about conditional equality gains a domestic counterpart here: women receive recognition through their usefulness to male political success."
+    },
+    {
+      "group": "Elsie, private motives and educational insecurity",
+      "passage": "Odili remembers Elsie as both a college friend and a sexual partner. His recollection brings his own intimate life into the account of Nanga's marriage plans.",
+      "evidence": "both a college friend and a sexual partner",
+      "themes": ["gender", "morality", "voice"],
+      "readingA": "Achebe turns scrutiny back towards the narrator after the men discuss Nanga's treatment of women. Odili's recollection places him within the same field of male desire, making his criticism less comfortably detached.",
+      "readingB": "The remembered friendship complicates an account based only on sexual use. Their shared history suggests familiarity and affection, while Odili's viewpoint still determines which aspects of Elsie the reader encounters.",
+      "verdict": "The double description supports a mixed relationship; judging its fairness requires attention to Elsie's wishes rather than assuming either affection or exploitation settles everything.",
+      "link": "His plan to see her in Bori turns recollection into anticipated action, allowing readers to test whether the friendship matters beyond his immediate pleasure."
+    },
+    {
+      "group": "Elsie, private motives and educational insecurity",
+      "passage": "Odili knows that Elsie intends to marry Ralph, who is in Edinburgh. He still anticipates renewing their sexual relationship during his visit to Bori.",
+      "evidence": "Elsie intends to marry Ralph",
+      "themes": ["morality", "gender", "voice"],
+      "readingA": "The acknowledged marriage plan complicates Odili's moral standing. Achebe lets the narrator disclose knowledge that could count against him, inviting readers to compare his exacting public judgements with the flexibility of his private conduct.",
+      "readingB": "Elsie's existing relationship with Odili suggests that she also makes choices within this arrangement. His desire does not establish that he controls her, although his account gives his expectations more space than her reasoning.",
+      "verdict": "His awareness of Ralph makes the ethical tension specific; Elsie's agency matters, but it does not remove the question of how commitments are treated.",
+      "link": "Nanga's second-marriage plan has just been discussed, so the return to Odili's private life broadens the chapter's scrutiny beyond the politician."
+    },
+    {
+      "group": "Elsie, private motives and educational insecurity",
+      "passage": "Odili thinks his stay in Bori will also let him meet Elsie. Nanga's guest accommodation therefore serves a private purpose alongside the scholarship enquiry.",
       "evidence": "his stay in Bori will also let him meet Elsie",
-      "themes": ["gender", "morality", "power"],
-      "readingA": "南加希望第二任妻子能胜任体面的社交接待，奥迪利则把首都之行与重会埃尔西联系起来。女性分别进入部长的身份经营和叙述者的享乐计划。读者因此发现奥迪利虽然批评南加，却也习惯从男性需要出发安排亲密关系。",
-      "readingB": "两人的欲望仍有具体差别：南加以婚姻配置公共形象，奥迪利想到的是已有亲密历史的朋友。后者没有此处可见的部长式支配资源，但他的留学动机已掺入私人期待。读者既看见相似，也保留对权力程度的区分。",
-      "verdict": "第一种更有力地揭示批评者与被批评者共享的男性视角；第二种限定相似性的范围，指出婚姻与旧情并非同一种关系。重点在叙述暴露的自我中心，而不是把两人所有行为判为等同。",
-      "link": "第1章中年轻女子的身份尚不清楚，本章经安德鲁的谈话转为南加的第二次婚姻计划。与此同时，奥迪利对埃尔西的期待使邀请多了一项私人收益。第3章的实际入住承接这一期待，让读者知道他走进南加家中时带着混合动机，求学并不是唯一原因。"
+      "themes": ["morality", "power", "gender"],
+      "readingA": "The late disclosure changes the reader's understanding of the invitation. Achebe allows educational ambition to appear first, then reveals a personal benefit that helps explain why Odili welcomes hospitality from a man he distrusts.",
+      "readingB": "Mixed motives need not make the educational aim false. The chance to combine further study with seeing an old friend is understandable, though the accommodation makes the minister's favour more attractive than Odili initially admits.",
+      "verdict": "The order of disclosure supports revision rather than total rejection of his account: the scholarship remains relevant, but no longer explains his enthusiasm alone.",
+      "link": "Chapter 3's luxurious guest room intensifies this expectation, making readers see how personal comfort can reinforce a dependence first presented as professional assistance."
+    },
+    {
+      "group": "Elsie, private motives and educational insecurity",
+      "passage": "Odili recalls that Nanga once accepted a teaching nickname associated with missed educational opportunity. In the earlier schooldays, the joke could be shared without the present offence.",
+      "evidence": "once accepted a teaching nickname",
+      "themes": ["voice", "power", "postcolonial"],
+      "readingA": "The return to schooldays makes change in Nanga visible through a particular social habit. Achebe contrasts the approachable teacher who could tolerate a joke with the public figure whose standing has become more carefully defended.",
+      "readingB": "The old nickname may always have touched a real disappointment. Earlier acceptance could conceal discomfort, so Odili's nostalgic comparison need not prove that power alone created the sensitivity.",
+      "verdict": "The changed reaction establishes a difference in behaviour; whether it reveals new arrogance or an older insecurity depends on how Nanga handles reminders of education elsewhere.",
+      "link": "His delight in the honorary American degree supplies that nearby comparison, making the remembered joke part of a continuing concern with academic recognition."
+    },
+    {
+      "group": "Elsie, private motives and educational insecurity",
+      "passage": "Odili puzzles over Nanga's anger when Andrew revives the old nickname. He connects the reaction with the political hostility towards educated people.",
+      "evidence": "Nanga's anger when Andrew revives the old nickname",
+      "themes": ["power", "postcolonial", "voice"],
+      "readingA": "The closing reflection joins personal insecurity to public anti-intellectualism. Achebe lets Odili interpret Nanga's anger as evidence that political attacks on education coexist with a desire for its prestige.",
+      "readingB": "Odili may also read political meaning into an embarrassing personal joke. A powerful man can resent ridicule without every reaction expressing a coherent political attitude, and the interpretation remains the narrator's.",
+      "verdict": "The honorary degree strengthens Odili's interpretation through contrast, although his explanation of Nanga's inner motive remains an inference.",
+      "link": "Chapter 1's attacks on educated ministers make this anger politically resonant; readers end Chapter 2 with Nanga's public confidence complicated by sensitivity about his own educational standing."
     }
   ],
-  "question": "How does Achebe make Nanga’s invitation such a revealing moment in the relationship between the two men?",
-  "answer": "Achebe places Odili's claim to independence beside his acceptance of Nanga's hospitality and help with overseas training. This sequence creates irony: the narrator who distrusts political influence welcomes its personal advantages. Andrew's delight in respectful treatment in London and Nanga's promised honorary degree extend the chapter's concern with status. Education offers genuine opportunity, but foreign recognition also flatters ambition. Odili's hope of seeing Elsie further complicates his stated academic purpose. Readers therefore encounter neither a wholly principled outsider nor a simple hypocrite. His mixed motives make the invitation attractive and unsettling, preparing us to question how accurately he judges his own conduct.",
+  "question": "How does Achebe make Nanga's invitation such a revealing moment in the relationship between the two men?",
+  "answer": "Achebe places Odili's explanation of teaching independence before his willingness to accept Nanga's accommodation and access to the Minister of Overseas Training. This sequence creates irony: the narrator who dislikes dependence welcomes its personal advantages. The invitation remains warm because Nanga is his former teacher, which makes the attraction more convincing than an explicit bargain would be. Andrew's delight in respectful treatment in London and Nanga's promised honorary degree widen the concern with overseas recognition. Yet the distinction between earned training and an honorary award also exposes unequal routes to prestige. Odili's later anticipation of seeing Elsie revises the reader's understanding of his enthusiasm: educational ambition shares space with private pleasure. Because he admits these motives himself, his narrative can seem candid even while his moral authority weakens. The closing contrast between Nanga's academic honour and his anger over an old educational nickname also invites suspicion of the minister's confident public image. Achebe therefore uses order, remembered encounters and contrasts in viewpoint to make the invitation both friendly and ethically unsettling.",
   "checkpoints": [
-    "抓住自主教职与接受部长帮助的相邻安排，分析叙事反差怎样使奥迪利的自我评价受到检验。",
-    "比较安德鲁受到礼遇与南加获得荣誉学位，既指出海外认可的吸引力，也区分尊严需求和权力装饰。",
-    "将奖学金愿望与重会埃尔西的期待一起考虑，说明人物进入南加家中的动机为何复杂，并联系第3章的舒适生活。"
+    "Explain how the order of Odili's independence claim, Nanga's offer and the disclosure about Elsie changes the reader's judgement.",
+    "Compare Andrew's taxi encounter with Nanga's honorary degree, distinguishing everyday respect from public academic prestige.",
+    "Separate what Odili observes from his interpretations of other people's motives, and identify where women's own perspectives are absent."
   ]
 }

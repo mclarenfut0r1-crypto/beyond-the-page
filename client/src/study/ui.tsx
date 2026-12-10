@@ -42,7 +42,7 @@ export function Tag({
   const text = (
     <>
       <i aria-hidden="true" />
-      {t.cn}
+      {t.en}
     </>
   );
   return onClick ? (
@@ -90,7 +90,7 @@ export function Sheet({
               <Dialog.Title>{title}</Dialog.Title>
               <Dialog.Description>{description}</Dialog.Description>
             </div>
-            <Dialog.Close className="icon-button" aria-label="关闭">
+            <Dialog.Close className="icon-button" aria-label="Close dialog">
               <X size={21} />
             </Dialog.Close>
           </div>

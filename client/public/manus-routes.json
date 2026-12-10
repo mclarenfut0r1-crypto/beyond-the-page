@@ -1,1 +1,8 @@
-{"routes":[{"path":"/","title":"章节精读"},{"path":"/themes","title":"主题地图"},{"path":"/practice","title":"考试练习"},{"path":"/workspace","title":"我的笔记"}]}
+{
+  "routes": [
+    { "path": "/", "title": "Close Reading" },
+    { "path": "/themes", "title": "Themes" },
+    { "path": "/practice", "title": "Exam Practice" },
+    { "path": "/workspace", "title": "My Notebook" }
+  ]
+}

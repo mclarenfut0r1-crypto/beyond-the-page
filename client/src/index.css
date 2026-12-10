@@ -10,10 +10,9 @@
   --blue-dark: #1c359b;
   --rule: #e5e0d6;
   --soft: #efede5;
-  --serif: "Libre Caslon Display", Georgia, "Songti SC", serif;
-  --cjk: "Noto Serif SC", "Songti SC", "SimSun", serif;
-  font-family:
-    "DM Sans", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --serif: "Libre Caslon Display", Georgia, serif;
+  --heading: Georgia, serif;
+  font-family: "DM Sans", system-ui, sans-serif;
   font-synthesis: none;
   color: var(--ink);
   background: var(--paper);
@@ -104,7 +103,7 @@ p {
 }
 .brand strong {
   display: block;
-  font: 700 19px/1.22 var(--cjk);
+  font: 700 19px/1.22 var(--heading);
   letter-spacing: 0.06em;
 }
 .brand small {
@@ -484,7 +483,7 @@ p {
   margin: 9px 0 3px;
 }
 .index-title h2 {
-  font: 700 22px/1.4 var(--cjk);
+  font: 700 22px/1.4 var(--heading);
   margin: 0;
 }
 .index-title > span {
@@ -603,7 +602,7 @@ p {
 .reader-top h1,
 .reader-top h2,
 .book-card h2 {
-  font: 700 clamp(24px, 2.6vw, 36px) / 1.26 var(--cjk);
+  font: 700 clamp(24px, 2.6vw, 36px) / 1.26 var(--heading);
   margin: 6px 0 8px;
   letter-spacing: -0.025em;
 }
@@ -712,14 +711,14 @@ p {
   overflow: hidden;
 }
 .passage-head {
-  height: 48px;
+  min-height: 48px;
   border-bottom: 1px solid var(--rule);
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
   background: #f9f7ef;
-  padding: 0 19px;
+  padding: 8px 19px;
   color: #666c82;
   font-size: 10px;
   font-weight: 700;
@@ -732,6 +731,12 @@ p {
   color: #485579;
   font-size: 12px;
   letter-spacing: 0;
+}
+.passage-head > span:first-child svg {
+  flex: none;
+}
+.passage-head > span:last-child {
+  white-space: nowrap;
 }
 .passage-head strong {
   color: #2d4db1;
@@ -820,28 +825,125 @@ p {
   color: #778099;
   font-weight: 500;
 }
-.annot-dots {
+.annotation-steps {
   display: flex;
-  gap: 5px;
+  gap: 4px;
 }
-.annot-dots button {
-  width: 22px;
-  height: 22px;
-  border: 0;
-  background: transparent;
+.annotation-steps .icon-button {
+  width: 33px;
+  height: 33px;
+}
+.annotation-source {
+  margin: 6px 0 3px;
+  color: #556384;
+  font-weight: 700;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+.annotation-index {
   display: grid;
-  place-items: center;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  margin-bottom: 12px;
 }
-.annot-dots button:after {
-  content: "";
-  width: 6px;
-  height: 6px;
+.annotation-index button {
+  min-width: 0;
+  min-height: 60px;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  gap: 2px 7px;
+  align-content: center;
+  text-align: left;
+  padding: 8px;
+  border: 1px solid var(--rule);
   border-radius: 8px;
-  background: #b0c2ed;
+  color: #444f71;
+  background: #fcfaf4;
+  font-size: 11px;
+  line-height: 1.35;
 }
-.annot-dots button.active:after {
-  background: #2c50c2;
-  width: 12px;
+.annotation-index button span {
+  grid-row: 1 / 3;
+  font-family: var(--heading);
+  color: #546dba;
+  font-size: 14px;
+}
+.annotation-index button small {
+  color: #5e6985;
+  font-size: 10px;
+}
+.annotation-index button[aria-pressed="true"] {
+  border-color: #93a9e3;
+  background: #eaf0ff;
+  color: #254aaa;
+}
+.annotation-index button:not(:disabled):hover {
+  border-color: #7394e0;
+}
+.annotation-results {
+  color: #586684;
+  margin: -3px 0 9px;
+  font-size: 11px;
+}
+.drill-text .paper-details .passage-text {
+  font-size: 19px;
+}
+.evidence-row {
+  scroll-margin-top: 12px;
+}
+.desktop-inspector {
+  position: sticky;
+  top: 14px;
+  max-height: calc(100dvh - 28px);
+  overflow-y: auto;
+}
+@media (max-width: 860px) {
+  .annotation-index {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 710px) {
+  .annotation-index button {
+    min-height: 49px;
+  }
+  .annotation-steps .icon-button {
+    width: 43px;
+    height: 43px;
+  }
+  .top-nav a {
+    white-space: normal;
+    line-height: 1.1;
+    text-align: center;
+  }
+  .top-nav svg {
+    flex: none;
+  }
+  .chapter-index .mobile-index {
+    white-space: normal;
+    text-align: left;
+  }
+  .chapter-index .mobile-index svg {
+    flex: none;
+  }
+  .chapter-pager .button {
+    min-height: 38px;
+    font-size: 11px;
+    padding-inline: 7px;
+    gap: 4px;
+  }
+}
+@media (max-width: 370px) {
+  .top-nav a svg {
+    display: none;
+  }
+  .brand strong {
+    font-size: 16px;
+  }
+  .brand small {
+    letter-spacing: 0.09em;
+  }
 }
 .inspector-quote {
   font: 400 25px/1.12 var(--serif);
@@ -945,8 +1047,7 @@ p {
   min-height: 34px;
   padding: 6px 10px;
 }
-.inline-inspector,
-.mobile-inspector-toggle {
+.inline-inspector {
   display: none;
 }
 .chapter-pager {
@@ -1080,11 +1181,8 @@ p {
   color: var(--tone);
   font: 400 41px/1 var(--serif);
 }
-.theme-card .eyebrow {
-  color: var(--tone);
-}
 .theme-card h2 {
-  font: 700 22px/1.35 var(--cjk);
+  font: 700 22px/1.35 var(--heading);
   margin: 3px 0 6px;
 }
 .theme-card p {
@@ -1271,7 +1369,7 @@ select {
 }
 .answer-panel h2,
 .empty h2 {
-  font: 700 22px/1.35 var(--cjk);
+  font: 700 22px/1.35 var(--heading);
   margin: 5px 0 9px;
 }
 .answer-panel p,
@@ -1493,7 +1591,7 @@ select {
   margin-bottom: 13px;
 }
 .modal-title h2 {
-  font: 700 23px/1.25 var(--cjk);
+  font: 700 23px/1.25 var(--heading);
   margin: 0 0 5px;
 }
 .modal-title p {
@@ -1959,10 +2057,6 @@ select {
     display: block;
     margin-top: 10px;
   }
-  .mobile-inspector-toggle {
-    display: inline-flex;
-    margin-top: 6px;
-  }
   .excerpt-tags {
     margin-top: 6px;
   }
@@ -2088,10 +2182,10 @@ select {
     display: block;
   }
   .notebook-print h1 {
-    font: 700 24pt var(--cjk);
+    font: 700 24pt var(--heading);
   }
   .notebook-print h2 {
-    font: 700 15pt var(--cjk);
+    font: 700 15pt var(--heading);
     margin-top: 18pt;
   }
   .notebook-print p {
@@ -2132,9 +2226,6 @@ select {
   padding-inline: 2px;
   color: #3859bc;
 }
-.mobile-read-hint {
-  display: none;
-}
 .annotations-print {
   display: none;
 }
@@ -2147,9 +2238,6 @@ select {
   padding: 4px 2px 0;
 }
 @media (max-width: 710px) {
-  .mobile-read-hint {
-    display: inline;
-  }
   .reading p,
   .comparison p,
   .connections p {
@@ -2176,11 +2264,11 @@ select {
     color: #171a2a;
   }
   .annotations-print h1 {
-    font: 700 22pt var(--cjk);
+    font: 700 22pt var(--heading);
     margin-bottom: 7pt;
   }
   .annotations-print h2 {
-    font: 700 13pt var(--cjk);
+    font: 700 13pt var(--heading);
     margin-top: 15pt;
   }
   .annotations-print h3 {

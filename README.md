@@ -1,9 +1,9 @@
-# 书页之外｜A Man of the People
+# Beyond the Page | A Man of the People
 
-为 Cambridge IGCSE World Literature（0408）Paper 3 写的中文精读指南。原作和考题用英文。书为 2027、2028 和 2029 年的指定阅读。本站为独立学习工具。
+An English-language study site for Cambridge IGCSE World Literature (0408), Paper 3. Achebe's novel is a set text for 2027, 2028 and 2029. This is an independent study resource.
 
-想练选段题，先到「章节精读」点击蓝色高亮。比较两种读法，再用「前后文连接」找作者如何安排信息。然后在「考场练习」打开 Section A 隐藏答案作答，最后按 AO1–AO4 看自己有没有写出作者手法怎样影响读者。Section B 可结合「主题地图」练习全书论证。校内考试请以老师的通知为准。
+In **Close Reading**, choose a chapter and one of its four sections. Each chapter has at least 20 annotations. Select a blue highlight to compare two interpretations, see how it connects to another detail, or add a note. Use **Themes** to find related evidence across chapters and **Exam Practice** to work on Section A and Section B independently before reading the model. Section A also links to a real extract from Cambridge's official specimen.
 
-首章收录少量注明位置的原作短引。其余选段为原创教学改写，用来练习分析人物、场景安排和叙述视角；从改写中找出的词不当作原文。可在「我的笔记」粘贴有权使用的原文，按每两三句为一组做批注。个人选段、笔记、草稿和浏览进度默认用当前浏览器的本地存储，不跨设备同步。用「打印 / PDF」保存副本。只有向导师发送消息时，才会将当前选段及此次聊天交给 AI；关闭对话后不保留其记录。
+Chapter 1 includes three brief, attributed quotations. Other study passages are original paraphrases of chapter details. Use a copy of the novel when analysing Achebe's exact language. In **My Notebook**, paste extracts you have permission to use. The site groups sentences for annotation and preserves the original text. Notes, extracts, drafts and reading progress are stored in your current browser. Use Print / PDF to keep a copy. Sending a question to the tutor shares the current extract and conversation with the AI service; closing the dialogue clears the chat, and useful replies can be saved as notes.
 
-开发：`pnpm dev`；静态类型检查：`pnpm check`；测试：`pnpm test`；构建：`pnpm build`。`/api/tutor` 使用服务端网站凭证接入 Manus 文本模型，开发或发布均不将密钥暴露给浏览器。来源见 `SOURCES.md`。
+Development: `pnpm dev`. Type check: `pnpm check`. Tests: `pnpm test`. Production build: `pnpm build`. The `/api/tutor` route uses server-only Manus credentials. Sources are listed in `SOURCES.md`.

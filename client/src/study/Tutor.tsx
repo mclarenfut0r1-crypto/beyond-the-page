@@ -1,13 +1,14 @@
 import { ArrowUp, LoaderCircle, NotebookPen, Sparkles } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+import { sourceLabels } from "@shared/study";
 import type { Discussion } from "./catalog";
 import { Sheet } from "./ui";
 
 type Message = { role: "user" | "assistant"; content: string };
 const prompts = [
-  "这个瞬间为什么有力量？",
-  "有没有另一种说得通的解读？",
-  "这句怎样承接或反转前文？",
+  "What makes this moment powerful?",
+  "What is another defensible reading?",
+  "How does this detail change what came before?",
 ];
 
 function Reply({ content }: { content: string }) {
@@ -76,7 +77,9 @@ export function Tutor({
       });
       const out = await res.json();
       if (!res.ok || typeof out.reply !== "string")
-        throw new Error(out.error || "导师暂时不可用，请稍后重试。");
+        throw new Error(
+          out.error || "The tutor is unavailable. Please try again later."
+        );
       setHistory(list => [
         ...list,
         user,
@@ -90,7 +93,7 @@ export function Tutor({
           e.message !== "Failed to fetch" &&
           e.name !== "SyntaxError"
           ? e.message
-          : "导师暂时没有回应。你的输入仍在，可以重试。"
+          : "The tutor did not respond. Your question is still here; you can try again."
       );
     } finally {
       setPending(false);
@@ -99,24 +102,27 @@ export function Tutor({
   }
   return (
     <Sheet
-      title="AI 精读导师"
+      title="AI Close-Reading Tutor"
       description={session.title}
       onClose={onClose}
       wide
     >
       <div className="tutor-context">
-        <span className="eyebrow">{session.kind}</span>
+        <span className="eyebrow">{sourceLabels[session.kind]}</span>
         <div lang="en">
           {session.evidence
-            ? `“${session.evidence}”`
+            ? session.kind === "study-paraphrase"
+              ? session.evidence
+              : `“${session.evidence}”`
             : session.passage.slice(0, 160)}
         </div>
       </div>
-      <div className="chat-log" role="log" aria-label="与导师的对话">
+      <div className="chat-log" role="log" aria-label="Tutor conversation">
         <div className="chat-intro">
           <Sparkles size={20} />
           <p>
-            你可以先说说你读到了什么。我们一起找支撑这条解读的词，再看看能不能从另一面读。
+            Tell me what you notice. We can find a detail that supports your
+            reading, then test a different one.
           </p>
         </div>
         {history.map((m, i) => (
@@ -132,7 +138,7 @@ export function Tutor({
                       className="text-button"
                       onClick={() => onSave(m.content)}
                     >
-                      <NotebookPen size={14} /> 保存为批注
+                      <NotebookPen size={14} /> Save as a note
                     </button>
                   </div>
                 )}
@@ -144,7 +150,7 @@ export function Tutor({
           <>
             <div className="message user">{submitted}</div>
             <div className="message assistant waiting">
-              <LoaderCircle size={16} /> 导师正在读这段文字…
+              <LoaderCircle size={16} /> Reading your question…
             </div>
           </>
         )}
@@ -167,18 +173,18 @@ export function Tutor({
         className="chat-form"
       >
         <textarea
-          aria-label="向导师提问"
+          aria-label="Ask the tutor"
           maxLength={10000}
           value={draft}
           disabled={pending}
           onChange={e => setDraft(e.target.value)}
-          placeholder="输入一个问题，或粘贴你的英文分析草稿…"
+          placeholder="Ask a question or paste your draft…"
           rows={3}
         />
         <button
           className="button primary"
           disabled={pending || !draft.trim()}
-          aria-label="发送给导师"
+          aria-label="Send to tutor"
         >
           <ArrowUp size={19} />
         </button>
@@ -189,8 +195,10 @@ export function Tutor({
         </p>
       )}
       <p className="fine-print">
-        发送时会把当前选段和本次对话交给 AI
-        分析。请核对引文，避免输入私人信息。关闭窗口后不保留对话，可把有用的回复保存为批注。
+        Sending a message shares the current extract and chat with the AI
+        service. Check quotations against your copy and leave out personal
+        information. Closing the dialogue clears the chat. You can save a reply
+        as a note.
       </p>
     </Sheet>
   );

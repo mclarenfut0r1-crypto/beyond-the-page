@@ -18,7 +18,9 @@ import {
   Sparkles,
 } from "lucide-react";
 import {
+  annotationCount,
   bookURL,
+  chapterDiscussion,
   chapterName,
   criticismURL,
   encyclopediaURL,
@@ -49,10 +51,10 @@ import { useLocal, ExtLink, Sheet } from "../study/ui";
 const heroArt =
   "/manus-storage/public/async-images/Mj1bSnYn4DsMqAhUBqgTH4/image-1.webp";
 const nav = [
-  { path: "/", name: "章节精读", Icon: BookOpen },
-  { path: "/themes", name: "主题地图", Icon: Layers3 },
-  { path: "/practice", name: "考场练习", Icon: GraduationCap },
-  { path: "/workspace", name: "我的笔记", Icon: NotebookPen },
+  { path: "/", name: "Close Reading", Icon: BookOpen },
+  { path: "/themes", name: "Themes", Icon: Layers3 },
+  { path: "/practice", name: "Exam Practice", Icon: GraduationCap },
+  { path: "/workspace", name: "My Notebook", Icon: NotebookPen },
 ];
 function scrollToReader() {
   setTimeout(
@@ -171,20 +173,12 @@ export default function Home() {
     if (selected === p.id) setSelected("");
   }
   function openTutor() {
-    setTutor({
-      title: `${chapterName(scene.chapter)} · ${scene.title}`,
-      kind: scene.original ? "原作短引" : "原创场景改写",
-      evidence:
-        scene.blocks[currentBlock]?.evidence || scene.blocks[0].evidence,
-      notebook: { key: chapterKey, tags: scene.blocks[currentBlock]?.themes },
-      passage: scene.blocks.map(b => b.passage).join("\n"),
-      context: `${scene.before}\n${scene.after}`,
-    });
+    setTutor(chapterDiscussion(scene, currentBlock));
   }
   return (
     <div className="site">
       <a className="skip" href="#main">
-        跳到主要内容
+        Skip to main content
       </a>
       <header className="site-header">
         <div className="frame header-inner">
@@ -195,11 +189,11 @@ export default function Home() {
           >
             <img src="/margin.svg" width={39} height={39} alt="" />
             <span>
-              <strong>书页之外</strong>
-              <small>THE MARGIN NOTES</small>
+              <strong>Beyond the Page</strong>
+              <small>WORLD LITERATURE</small>
             </span>
           </Link>
-          <nav className="top-nav" aria-label="主要导航">
+          <nav className="top-nav" aria-label="Main navigation">
             {nav.map(({ path: p, name, Icon }) => (
               <Link
                 key={p}
@@ -215,7 +209,7 @@ export default function Home() {
           </nav>
           <button className="button header-tutor outline" onClick={openTutor}>
             <Sparkles size={16} />
-            <span>AI 精读导师</span>
+            <span>AI Tutor</span>
           </button>
         </div>
       </header>
@@ -240,23 +234,23 @@ export default function Home() {
                 <div className="hero-meta">
                   <span>CHINUA ACHEBE</span>
                   <i /> <span>1966</span>
-                  <i /> <span>政治讽刺小说</span>
+                  <i /> <span>POLITICAL SATIRE</span>
                 </div>
                 <p>
-                  同一句话，可以有几种读法？
-                  <br className="narrow-break" />{" "}
-                  从短引出发，练习用证据解释作品的力量。
+                  How else could you read the same moment?
+                  <br className="narrow-break" /> Use precise evidence to
+                  explain how Achebe shapes your response.
                 </p>
                 <div className="button-set">
                   <button className="button ivory" onClick={scrollToReader}>
-                    开始精读 <ArrowDown size={17} />
+                    Start reading <ArrowDown size={17} />
                   </button>
                   <Link
                     className="button hero-secondary"
                     href="/practice"
                     onClick={() => window.scrollTo(0, 0)}
                   >
-                    <Shuffle size={16} /> 随机抽题
+                    <Shuffle size={16} /> Draw a question
                   </Link>
                 </div>
               </div>
@@ -264,40 +258,46 @@ export default function Home() {
                 <span /> THE ANATA ASSEMBLY · 01
               </div>
             </section>
-            <section className="edition-bar" aria-label="学习指南概要">
+            <section
+              className="edition-bar"
+              aria-label="Study guide at a glance"
+            >
               <div>
                 <LibraryBig size={18} />
                 <strong>13</strong>
-                <span>章关键场景</span>
+                <span>chapters</span>
               </div>
               <div>
                 <Highlighter size={18} />
-                <strong>5</strong>
-                <span>条主题线索</span>
+                <strong>{annotationCount}</strong>
+                <span>annotations</span>
               </div>
               <div>
                 <GraduationCap size={19} />
                 <strong>AO1–AO4</strong>
-                <span>考试能力</span>
+                <span>exam skills</span>
               </div>
               <button className="text-button" onClick={() => setSyllabus(true)}>
-                Cambridge 大纲指南 <ArrowUpRight size={16} />
+                Cambridge syllabus guide <ArrowUpRight size={16} />
               </button>
             </section>
-            <section className="study-grid" aria-label="逐章精读">
+            <section
+              className="study-grid"
+              aria-label="Close reading by chapter"
+            >
               <aside
                 className={`chapter-index ${indexOpen ? "expanded" : ""}`}
-                aria-label="章节目录"
+                aria-label="Chapters"
               >
                 <div className="index-head">
                   <div className="eyebrow">
-                    <span className="index-stripe" /> TABLE OF CONTENTS
+                    <span className="index-stripe" /> READING INDEX
                   </div>
                   <div className="index-title">
-                    <h2>章节目录</h2>
+                    <h2>Chapters</h2>
                     <span>01—13</span>
                   </div>
-                  <p>每章一个关键阅读节点</p>
+                  <p>Twenty annotations per chapter</p>
                 </div>
                 <button
                   className="mobile-index button outline"
@@ -329,17 +329,17 @@ export default function Home() {
                 </ol>
                 <div className="index-progress">
                   <span>
-                    已浏览 <strong>{visited.length} / 13</strong>
+                    Visited <strong>{visited.length} / 13</strong>
                   </span>
                   <progress
                     value={visited.length}
                     max={13}
-                    aria-label="已浏览章节"
+                    aria-label="Chapters visited"
                   />
                 </div>
               </aside>
               <Reader
-                key={scene.chapter}
+                key={`${scene.chapter}:${entry}`}
                 scene={scene}
                 filter={filter}
                 setFilter={setFilter}
@@ -352,29 +352,36 @@ export default function Home() {
                 onEdit={n => editNote(chapterKey, n.quote, n.themes, n.at, n)}
               />
             </section>
-            <section className="book-card" aria-label="关于本书">
+            <section className="book-card" aria-label="About the novel">
               <div>
                 <img
                   src="/penguin-cover.jpg"
-                  alt="Penguin Books 版 A Man of the People 封面"
+                  alt="Cover of the Penguin edition of A Man of the People"
                   loading="lazy"
                 />
               </div>
               <div>
                 <div className="eyebrow">ABOUT THE BOOK</div>
-                <h2>谁才是“人民的人”？</h2>
+                <h2>Who speaks for the people?</h2>
                 <p>
-                  <strong>Odili Samalu（奥迪利）</strong>是讲故事的年轻教师；
-                  <strong>Chief Nanga（南加）</strong>
-                  是他的旧老师、文化部长，也是书名所指的人物。小说写的是一个未命名、刚独立的西非国家，与尼日利亚的历史相呼应。
+                  <strong>Odili Samalu</strong>, a young teacher, tells the
+                  story. <strong>Chief Nanga</strong>, his former teacher and
+                  now Minister of Culture, is the man of the title. The novel
+                  takes place in an unnamed, recently independent West African
+                  country and draws on Nigerian political history.
                 </p>
                 <p>
-                  把本页当作章节和主题索引。精确分析措辞时，请对照正版，或将你有权使用的选段导入「我的笔记」。网站收录少量原作短引，不提供整本小说。
+                  Use this guide to locate scenes and compare readings. To
+                  analyse Achebe’s exact wording, use your copy of the novel or
+                  add an extract you have permission to use to My Notebook. The
+                  site reproduces only a few short quotations.
                 </p>
                 <div className="button-set">
-                  <ExtLink href={bookURL}>Penguin 正版书与电子书</ExtLink>
-                  <ExtLink href={encyclopediaURL}>Britannica 作者介绍</ExtLink>
-                  <ExtLink href={criticismURL}>David Carroll 文学评论</ExtLink>
+                  <ExtLink href={bookURL}>Penguin editions</ExtLink>
+                  <ExtLink href={encyclopediaURL}>Britannica biography</ExtLink>
+                  <ExtLink href={criticismURL}>
+                    David Carroll’s commentary
+                  </ExtLink>
                 </div>
               </div>
             </section>
@@ -387,9 +394,11 @@ export default function Home() {
                 <div className="eyebrow">
                   <Layers3 size={17} /> THEMATIC INDEX
                 </div>
-                <h1>主题地图</h1>
+                <h1>Themes</h1>
                 <p>
-                  从同一主题回到不同章节，观察读者的判断在哪里改变。全书论述可用这里串起证据。
+                  Follow a theme across chapters. Compare how later scenes
+                  change your reading of an earlier one, then use those
+                  connections in a Section B essay.
                 </p>
               </div>
               <Link
@@ -397,7 +406,7 @@ export default function Home() {
                 className="button outline"
                 onClick={() => window.scrollTo(0, 0)}
               >
-                用主题练题 <ArrowRight size={16} />
+                Practise an exam question <ArrowRight size={16} />
               </Link>
             </div>
             <div className="theme-stack">
@@ -417,8 +426,7 @@ export default function Home() {
                   >
                     <div className="theme-number">0{i + 1}</div>
                     <div>
-                      <div className="eyebrow">{t.en}</div>
-                      <h2>{t.cn}</h2>
+                      <h2>{t.en}</h2>
                       <p>{t.description}</p>
                       <div className="chapter-chips">
                         {matches.map(({ s, block }) => (
@@ -467,31 +475,37 @@ export default function Home() {
           <div>
             <img src="/margin.svg" width={26} height={26} alt="" />
             <span>
-              书页之外 <small>· 独立学习工具，非 Cambridge 官方网站</small>
+              Beyond the Page{" "}
+              <small>
+                · Independent study guide. Not affiliated with Cambridge.
+              </small>
             </span>
           </div>
           <button className="text-button" onClick={() => setSyllabus(true)}>
-            <CircleHelp size={16} /> 0408 考试指南
+            <CircleHelp size={16} /> 0408 exam guide
           </button>
         </div>
       </footer>
       {syllabus && (
         <Sheet
           title="Cambridge IGCSE World Literature"
-          description="0408 · Paper 3 Set Text · 官方考纲对照"
+          description="0408 · Paper 3 Set Text · Syllabus guide"
           onClose={() => setSyllabus(false)}
           wide
         >
           <div className="syllabus-intro">
             <p>
-              《A Man of the People》是 2027、2028 和 2029 年的指定阅读；2030
-              年换书。正式 Paper 3 为闭卷，共 90 分钟、50 分。Section A
-              给出原作选段；Section B 从全书切入。各答 1 题，每题 25 分。新版
-              Section A 还明确要求说明选段在全书中的位置。
+              A Man of the People is a set text for 2027, 2028 and 2029. Paper 3
+              is closed book and lasts 90 minutes. Answer one extract-based
+              question in Section A and one whole-text essay in Section B, each
+              worth 25 marks. From 2028, Section A explicitly asks you to show
+              where the extract fits in the work.
             </p>
             <p>
-              站内原创题不是 Cambridge 真题。正式评分把四个 AO
-              放在同一篇答案中综合判断。评分细则里的示例不是唯一读法；能用文本说通的另一种解释也可以得分。
+              Site-written questions are for practice. Cambridge considers the
+              four assessment objectives together when marking an answer. An
+              interpretation can earn credit if the text supports it, even when
+              it differs from the examples in the mark scheme.
             </p>
           </div>
           <div className="objective-list">
@@ -507,13 +521,17 @@ export default function Home() {
             ))}
           </div>
           <div className="syllabus-links">
-            <ExtLink href={official0408}>Cambridge 课程页面</ExtLink>
-            <ExtLink href={syll2027}>2025–2027 大纲</ExtLink>
-            <ExtLink href={syll2030}>2028–2030 大纲</ExtLink>
-            <ExtLink href={specimen2027Format}>2027 卷制参考样卷</ExtLink>
-            <ExtLink href={specimen2028}>2028 新版样卷（含本书）</ExtLink>
-            <ExtLink href={specimenMark}>新版官方评分细则</ExtLink>
-            <ExtLink href={pastPapers}>官方试卷索引</ExtLink>
+            <ExtLink href={official0408}>Cambridge subject page</ExtLink>
+            <ExtLink href={syll2027}>2025–2027 syllabus</ExtLink>
+            <ExtLink href={syll2030}>2028–2030 syllabus</ExtLink>
+            <ExtLink href={specimen2027Format}>
+              Specimen for the 2027 format
+            </ExtLink>
+            <ExtLink href={specimen2028}>
+              2028 specimen with an Achebe extract
+            </ExtLink>
+            <ExtLink href={specimenMark}>Official 2028 mark scheme</ExtLink>
+            <ExtLink href={pastPapers}>Official past papers</ExtLink>
           </div>
         </Sheet>
       )}

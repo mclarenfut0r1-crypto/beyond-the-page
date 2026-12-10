@@ -1,45 +1,217 @@
 {
   "chapter": 4,
-  "title": "电话与美国访客",
-  "en": "The Call and the Americans",
-  "description": "首都生活的第一整天，奥迪利在部长家中看见贫富落差，又听见修路背后的算盘。美国访客的到来改变了谈话气氛，却延续了谁有资格发言、谁受到优待的问题。以下英文均为原创场景改写，分析依据情节与叙事安排。",
-  "before": "第 3 章中，奥迪利来到博里，受到南加热情接待。两人拜访主管海外培训的科科，本想谈奖学金，却碰上科科误以为咖啡有毒的闹剧。回到南加家后，奥迪利从南加夫人口中得知埃德娜将成为第二位妻子，并因豪宅的舒适而想象自己永久担任部长。",
-  "after": "第 5 章转入美国夫妇安排的晚宴：约翰临时回美国，南加因女律师阿基洛来访而另作安排，奥迪利独自赴宴。他纠正外国宾客对本地手势的误解，随后与琼发生亲密关系；琼驾车带他看博里的贫富区域，使他的批判意识与民族自尊发生冲突。",
-  "source": "https://www.supersummary.com/a-man-of-the-people/summary/",
+  "title": "Hospitality, Roads and Foreign Visitors",
+  "description": "During Odili's first full day in Bori, domestic comfort frames an overheard political bargain and a visit from two Americans. The chapter tests his critical independence while exposing unequal living conditions, selective respect and the cultural assumptions behind everyday work. All passages below are original study paraphrases, not quotations from the novel.",
+  "before": "In Chapter 3, Odili arrives in Bori and receives Nanga's warm welcome. Their visit to Chief Koko fails to advance the scholarship discussion because Koko mistakenly fears that his coffee is poisoned. Back at the house, Odili learns about Edna's intended marriage to Nanga and imagines keeping a ministerial position permanently.",
+  "after": "In Chapter 5, Odili attends Jean's dinner without Nanga, who stays to entertain the visiting barrister Agnes Akilo. Odili corrects a foreign guest's interpretation of a local gesture, becomes intimate with Jean, and reacts defensively during their drive through Bori.",
+  "source": "https://www.supersummary.com/a-man-of-the-people/chapter-3-6/",
   "blocks": [
     {
-      "passage": "Odili welcomes the news that Mrs Nanga will leave, imagining a visit from Elsie without the hostess nearby. A newspaper notice about excrement pails then brings his childhood poverty into the comfort of the minister's house.",
+      "group": "Morning comfort and uncomfortable memories",
+      "passage": "Nanga wakes Odili at eight before leaving for the office. Odili repeatedly wonders how his host manages an early start after returning home at two.",
+      "evidence": "manages an early start",
+      "themes": ["power", "voice"],
+      "readingA": "Nanga's energy gives his authority a practical basis: he works while his guest rests. Achebe allows this attractive detail before exposing the road scheme, preventing corruption from becoming a simple portrait of laziness.",
+      "readingB": "Odili's repeated amazement shows how easily personal vitality impresses him. His attention to stamina may substitute for asking what the minister actually accomplishes at work.",
+      "verdict": "The early departure establishes effort, but the later call tests its purpose; activity alone cannot establish public service.",
+      "link": "Nanga's return at lunchtime leads directly to the road discussion, turning the impressive worker into a decision-maker whose priorities readers can assess."
+    },
+    {
+      "group": "Morning comfort and uncomfortable memories",
+      "passage": "Mrs Nanga explains that the children must visit Anata so that they retain their native language. Their father's insistence connects village visits with cultural continuity.",
+      "evidence": "retain their native language",
+      "themes": ["postcolonial", "power"],
+      "readingA": "The family arrangement presents Nanga as protective of local belonging. Achebe gives him a cultural commitment that complicates any assumption that wealth has made him wholly indifferent to his community.",
+      "readingB": "This concern is confined to his children's upbringing. It may coexist comfortably with unequal treatment of local professionals, since preserving language does not require sharing decision-making power.",
+      "verdict": "The educational motive deserves weight, but its limited scope makes it a qualification of Nanga's character rather than a defence of his politics.",
+      "link": "His later preference for European collaborators makes readers compare respect for local culture at home with respect for local expertise in government."
+    },
+    {
+      "group": "Morning comfort and uncomfortable memories",
+      "passage": "Odili welcomes Mrs Nanga's impending departure because he hopes to entertain Elsie. Even his private apartment does not remove his concern about the hostess's presence.",
+      "evidence": "the hostess's presence",
+      "themes": ["gender", "morality", "power"],
+      "readingA": "Odili recognises a married woman's likely discomfort and avoids openly imposing on her. The admission gives his first-person account an awkward honesty rather than presenting him as consistently virtuous.",
+      "readingB": "He treats her departure chiefly as an opportunity for himself. Achebe exposes a male guest who accepts domestic privilege while regarding the woman sustaining that household as an obstacle to pleasure.",
+      "verdict": "His concern changes his preferred circumstances, not his intentions; convenience therefore carries more weight than consideration in this moment.",
+      "link": "The final attempt to hire a cook answers the household's practical need, contrasting Odili's anticipated freedom with the work Mrs Nanga normally supplies."
+    },
+    {
+      "group": "Morning comfort and uncomfortable memories",
+      "passage": "Odili examines Nanga's library but finds nothing that interests him. He turns instead to the daily newspapers.",
+      "evidence": "finds nothing that interests him",
+      "themes": ["voice", "power"],
+      "readingA": "The guest's inspection quietly measures a minister's household against an educated observer's expectations. Achebe sets material abundance beside a disappointing reading experience, making intellectual authority seem less secure than political status.",
+      "readingB": "The judgement also belongs to Odili's particular tastes. His lack of interest may expose educated condescension as much as it reveals anything decisive about Nanga's relationship with books.",
+      "verdict": "The detail establishes Odili's disappointment, while his move to the newspaper provides firmer grounds for criticism than his private literary preferences.",
+      "link": "The newspaper immediately supplies the sanitation notice, shifting the reader from a guest's cultural assessment to a concrete inequality outside the luxurious household."
+    },
+    {
+      "group": "Morning comfort and uncomfortable memories",
+      "passage": "A newspaper notice about excrement pails interrupts Odili's enjoyment of the minister's house. It recalls his childhood poverty and the buckets he avoided using while serving his half-sister's household.",
       "evidence": "his childhood poverty",
-      "themes": ["morality", "power", "gender"],
-      "readingA": "报纸上的粪桶告示把贫困带进舒适的部长住宅，奥迪利又想到自己的童年。叙事让公共卫生的不平等具有身体记忆，而非抽象统计；他仍能感到惊讶和厌恶，因此享受特权尚未完全抹去他的社会敏感。",
-      "readingB": "同一早晨，他先为女主人即将离开而高兴，盘算如何接待埃尔西，再因贫困景象感到不适。他看见制度的不公，却已把部长提供的空间用于自己的欲望。读者因而察觉，他的道德判断与实际受益并未同步。",
-      "verdict": "第一读抓住贫困记忆带来的真实感受；第二读覆盖了早晨两件事的并置，更能解释为何读者既相信他的观察，又怀疑他与特权的距离。",
-      "link": "这段承接第 3 章末尾奥迪利想永久当部长的念头：舒适先引发向往，粪桶告示随后打断享受，使他的自我形象出现裂缝。南加夫人的离开也为本章末招聘厨师提供家庭背景，并为后续接待埃尔西腾出空间；读者由此发现，家庭安排与政治特权共同支撑男性的便利。"
+      "themes": ["morality", "power", "voice"],
+      "readingA": "The memory gives inequality a bodily history for the narrator. Achebe brings an unpleasant childhood experience into present comfort, so Odili's criticism arises from remembered vulnerability rather than distant observation.",
+      "readingB": "His surprise reveals how quickly luxury can make ordinary deprivation seem remote. The notice restores an awareness that his pleasurable stay has temporarily weakened.",
+      "verdict": "Memory supports genuine sensitivity, but the interruption also reveals how dependent that sensitivity is on being reminded of other lives.",
+      "link": "Chapter 3 ends with his wish to remain a minister indefinitely; this return to bucket sanitation makes readers question the social cost of that attractive fantasy."
     },
     {
-      "passage": "On the telephone, Nanga presses Kobino to finish the road before the election despite an expert's advice to wait. His ten new luxury buses give the public project a private urgency, while Odili catches a reference to keeping something out of the press.",
+      "group": "The road call and competing priorities",
+      "passage": "Nanga returns for lunch in an irritated mood and telephones T. C. Kobino, the Minister of Public Construction. Odili listens from inside the household.",
+      "evidence": "listens from inside the household",
+      "themes": ["voice", "power"],
+      "readingA": "Hospitality becomes a means of access to political business. Achebe places Odili near a conversation citizens would not normally hear, allowing the private setting to expose how public decisions are pursued.",
+      "readingB": "The same access depends on Nanga's generosity. Odili can observe critically because he occupies a privileged position provided by the man he judges, making independence less straightforward than his intelligence suggests.",
+      "verdict": "His position strengthens the account's immediacy while complicating his moral distance; proximity and complicity operate together.",
+      "link": "The morning sanitation notice shows those outside ministerial comfort, whereas this lunchtime scene gives the accommodated guest access to the interests shaping their infrastructure."
+    },
+    {
+      "group": "The road call and competing priorities",
+      "passage": "Kobino's road project faces expert advice to delay work for soil testing. Nanga presses for faster paving rather than accepting that timetable.",
+      "evidence": "delay work for soil testing",
+      "themes": ["power", "morality"],
+      "readingA": "The disagreement stages a conflict between technical judgement and ministerial urgency. Achebe makes a routine construction procedure consequential by showing how easily a powerful colleague can treat it as an obstruction.",
+      "readingB": "A politician might reasonably demand progress on a useful road. The pressure becomes troubling because the chapter supplies private and electoral reasons for speed rather than an account of residents' needs.",
+      "verdict": "The expert's timetable gains force from the motives that follow; urgency needs more than an assertion of authority to justify overriding it.",
+      "link": "Nanga's disclosure of the bus order turns this procedural disagreement into a conflict of interest, changing how readers interpret his impatience."
+    },
+    {
+      "group": "The road call and competing priorities",
+      "passage": "Nanga wants the road completed before the election. The timing makes a visible public improvement useful to his political campaign.",
+      "evidence": "completed before the election",
+      "themes": ["power", "morality"],
+      "readingA": "The deadline makes infrastructure part of electoral persuasion. Achebe reveals how a tangible benefit can bind voters to the politician who claims credit for delivering it.",
+      "readingB": "Electoral pressure can also make representatives responsive: voters may genuinely need the road and welcome its completion. This reading distinguishes a useful outcome from the minister's reasons for choosing its timetable.",
+      "verdict": "The public benefit remains possible, but the disregard for technical advice makes the promised improvement less reassuring than its visibility suggests.",
+      "link": "The ten luxury buses add commercial advantage to electoral advantage, showing readers why a project can serve several constituencies while concentrating its largest rewards."
+    },
+    {
+      "group": "The road call and competing priorities",
+      "passage": "Nanga has ordered ten luxury buses to operate on the road. His investment gives the public project a private urgency.",
       "evidence": "a private urgency",
-      "themes": ["power", "morality", "voice"],
-      "readingA": "南加要赶在选举前修好路，十辆新订的豪华巴士又将使用这条路线。两个时间需求把公共工程与他的政治收益、商业收益连在一起。电话使读者旁听利益运作，看见部长如何把专业建议降为碍事的程序。",
-      "readingB": "修路本身也可能让居民受益，选举压力能促使部长推进工程。但南加把等待土壤检测的建议视为阻碍，又偏爱与欧洲人合作，显示他选择专家的标准取决于服从程度。读者看见效率的说辞怎样掩盖问责的缺席。",
-      "verdict": "第一读有巴士订单与选举期限的直接支撑，解释力更强；第二读保留工程的公共用途，帮助说明滥权为何能借有用的成果获得认可。",
-      "link": "电话把此前豪宅呈现的权力成果转成可旁听的决策过程。奥迪利听到压下新闻的暗示，却还不知道具体内容，局部信息让读者先感到警惕。紧随其后的美国来客带来轻松社交，使刚暴露的利益冲突迅速被魅力遮住，读者却已难以只把南加看成热情主人。"
+      "themes": ["morality", "power"],
+      "readingA": "The bus order supplies a concrete connection between office and personal profit. Achebe lets the disclosure follow the demand for speed, so readers can reassess an apparently public-minded intervention.",
+      "readingB": "The buses might provide transport as well as income. That possibility helps explain why self-interested development can win approval without requiring the public to misunderstand its practical usefulness.",
+      "verdict": "Ownership is the decisive feature: Nanga stands to benefit from a timetable he pressures another minister to adopt, regardless of the road's wider value.",
+      "link": "The earlier sanitation notice makes the allocation of public attention more disturbing: one profitable route receives urgent advocacy while basic deprivation remains ordinary."
     },
     {
-      "passage": "Jean addresses Nanga as Micah and flirts with him while John tells Odili that America has chosen not to conquer weaker countries. Odili questions John's claim and notices the familiarity Nanga permits his white visitor.",
+      "group": "The road call and competing priorities",
+      "passage": "During the call, Odili hears Nanga favour European collaborators and refer to keeping something out of the press. The guest does not learn what that concealed matter is.",
+      "evidence": "does not learn what that concealed matter is",
+      "themes": ["voice", "postcolonial", "power"],
+      "readingA": "The partial overhearing creates suspicion without complete disclosure. Achebe limits readers to Odili's access, making control of publicity part of the political process they witness.",
+      "readingB": "The preference for Europeans shifts emphasis from secrecy to unequal credibility. Nanga's resistance to local advice suggests that expertise is valued partly according to who offers it and how accommodating it proves.",
+      "verdict": "The secrecy supports distrust, but its unspecified object prevents readers from confidently identifying the suppressed story with the buses alone.",
+      "link": "Jean's unusually familiar treatment of Nanga immediately extends the question of European privilege from professional collaboration to social permission."
+    },
+    {
+      "group": "American visitors and unequal permissions",
+      "passage": "Jean addresses Nanga as Micah, and he accepts her ease cheerfully. Odili notices the familiarity Nanga permits his white visitor but would resent from an African.",
       "evidence": "the familiarity Nanga permits his white visitor",
       "themes": ["postcolonial", "power", "voice"],
-      "readingA": "琼直呼南加的教名，部长愉快接受这种亲近；奥迪利意识到本地人很难获得同样待遇。称呼的差别揭露权威的选择性：南加对同胞要求尊敬，却愿意让白人越过礼节，读者因此看见殖民等级在私人社交中延续。",
-      "readingB": "琼的随意称呼也显示南加善于适应不同宾客，把正式身份转成社交魅力。与此同时，约翰以美国克制征服欲来证明国家的善意，奥迪利却提出异议。两场谈话让读者比较魅力与论辩各自如何争取认可。",
-      "verdict": "第一读更贴合奥迪利明确注意到的种族差别；第二读把两组谈话放在同一社交场景中，扩大了对争取认可的理解，但对南加的灵活解释较宽。",
-      "link": "南加在电话中偏爱欧洲人，此处又接受白人宾客的特殊亲近，前后呼应使个人习惯显出制度背景。章末应聘厨师只会做欧洲菜，而南加偏爱本地菜，又使这种崇外关系变得不整齐。第 5 章奥迪利在外国宾客面前解释本地手势，延续了本章争夺解释权的过程；他的自信也让读者继续留意知识与自尊的纠缠。"
+      "readingA": "The unequal permission makes racial hierarchy visible in an apparently friendly encounter. Achebe exposes a minister who guards his dignity against compatriots but accepts a white guest's departure from respectful distance.",
+      "readingB": "Nanga may enjoy Jean's attention and adapt his manner to a particular visitor. This emphasis makes his pleasure and social flexibility important rather than reducing every response to a fixed political rule.",
+      "verdict": "Odili's explicit comparison with African visitors gives the racial reading greater weight, though flirtation helps explain why the privilege is welcomed.",
+      "link": "His preference for Europeans during the road call makes the social exception look less isolated, deepening readers' doubts about equal treatment."
+    },
+    {
+      "group": "American visitors and unequal permissions",
+      "passage": "Jean flirts with Nanga while her husband John talks to Odili. Two conversations develop within the same visit.",
+      "evidence": "Two conversations develop",
+      "themes": ["gender", "voice", "power"],
+      "readingA": "The arrangement places sociable attraction beside political argument. Achebe shows Nanga continuing to charm a visitor while Odili exercises the intellectual confidence that distinguishes him from his host.",
+      "readingB": "Odili's attention to Jean's behaviour also invites scrutiny of his own interest in sexual encounters. The visitor's flirtation can appear unusually conspicuous through a narrator already planning a rendezvous with Elsie.",
+      "verdict": "The split interaction establishes contrasting forms of influence, but Odili's perspective also affects which behaviour becomes prominent for readers.",
+      "link": "Chapter 5 brings Jean and Odili together intimately, making his present observation part of a developing personal involvement rather than detached social commentary."
+    },
+    {
+      "group": "American visitors and unequal permissions",
+      "passage": "John advises the government on its public image in America. His social conversation therefore takes place alongside a professional interest in international reputation.",
+      "evidence": "public image in America",
+      "themes": ["postcolonial", "voice", "power"],
+      "readingA": "The advisory role suggests that independence still requires foreign mediation. Achebe introduces a visitor whose expertise concerns how the country appears elsewhere, drawing attention to the power of external approval.",
+      "readingB": "Advice on reputation can be practical diplomacy rather than domination. The more revealing question is whether such expertise helps communicate public realities or merely improves the government's presentation.",
+      "verdict": "John's role establishes dependence on an outside audience; the chapter's earlier secrecy makes polished representation especially open to suspicion.",
+      "link": "Nanga's reference to preventing publication concerns the domestic press, while John's work concerns American opinion; together they make readers examine who controls different audiences' knowledge."
+    },
+    {
+      "group": "American visitors and unequal permissions",
+      "passage": "John defends America's racial progress by claiming that there have been no lynchings for ten years. His claim makes a particular form of violence the measure of improvement.",
+      "evidence": "the measure of improvement",
+      "themes": ["postcolonial", "voice", "morality"],
+      "readingA": "John presents national progress through a reassuring claim about the past decade. Achebe lets a foreign visitor defend his own society, challenging the assumption that outsiders only evaluate the African country.",
+      "readingB": "The chosen measure narrows the discussion to one extreme manifestation of racism. A reader may question whether the absence John asserts would settle broader inequalities or unequal social treatment.",
+      "verdict": "The important feature is John's selected criterion, not independent confirmation of his assertion; its narrowness invites a fuller account of racial relations.",
+      "link": "Jean's privileged familiarity with Nanga has just exposed unequal permissions in the room, making John's reassuring national account harder to accept as the whole story."
+    },
+    {
+      "group": "American visitors and unequal permissions",
+      "passage": "John presents America as the first powerful country to refrain from conquest despite having the means. Odili challenges its claim to be first.",
+      "evidence": "challenges its claim to be first",
+      "themes": ["voice", "postcolonial", "power"],
+      "readingA": "Odili refuses to let John's nationality confer unquestioned historical authority. Achebe gives the African listener an active role in testing the visitor's self-congratulatory account of power.",
+      "readingB": "The disagreement targets historical uniqueness more directly than the moral adequacy of American conduct. Odili's intellectual competitiveness may lead him towards correcting a claim rather than examining the whole argument.",
+      "verdict": "His objection demonstrates independence, but its precise focus leaves room to question how far that independence extends beyond winning the exchange.",
+      "link": "At Jean's Chapter 5 dinner, Odili again corrects foreign interpretations and enjoys the attention; readers can compare cultural confidence with the pleasure of appearing authoritative."
+    },
+    {
+      "group": "The cook's application and cultural status",
+      "passage": "A young man applies to cook for Nanga while Mrs Nanga is away. Her planned absence now appears as a problem of household provision.",
+      "evidence": "a problem of household provision",
+      "themes": ["gender", "power"],
+      "readingA": "The application reveals the practical labour beneath luxurious hospitality. Achebe returns from international discussion to food, reminding readers that ministerial ease depends on someone maintaining the household.",
+      "readingB": "Nanga's search for paid help may be sensible provision rather than an exceptional failure. The sharper contrast lies with Odili, who initially understands the same absence mainly through his own anticipated pleasure.",
+      "verdict": "The need for replacement establishes Mrs Nanga's importance concretely; the contrast in responses makes domestic labour more visible than either man's comfort initially allows.",
+      "link": "Odili's earlier relief at the hostess's departure now looks selective, since the reader sees a responsibility his plans had left out."
+    },
+    {
+      "group": "The cook's application and cultural status",
+      "passage": "The applicant advertises his ability to prepare European dishes, including steak and kidney pie. He expects that repertoire to recommend him to a minister.",
+      "evidence": "expects that repertoire to recommend him",
+      "themes": ["postcolonial", "power"],
+      "readingA": "The application turns cooking knowledge into a claim to social advancement. Achebe shows foreign cuisine functioning as a presumed qualification for employment in an elite household.",
+      "readingB": "The repertoire may reflect the applicant's actual professional training rather than deliberate contempt for local food. His mistake could be failing to discover this employer's tastes before presenting his skills.",
+      "verdict": "The foreign dishes establish his employment strategy, but his later attitude towards local cooking supplies the stronger evidence of a cultural hierarchy.",
+      "link": "Nanga's rejection overturns the applicant's expectation, making readers reconsider how reliably European associations confer advantage even within this privileged house."
+    },
+    {
+      "group": "The cook's application and cultural status",
+      "passage": "The applicant says that his wife prepares African food for him. Local cooking remains her responsibility even though he seeks paid work as a cook.",
+      "evidence": "his wife prepares African food",
+      "themes": ["gender", "postcolonial", "morality"],
+      "readingA": "The detail separates prestigious paid expertise from ordinary female labour. Achebe exposes a gendered distinction within cooking: a man can seek status through foreign dishes while leaving familiar food to his wife.",
+      "readingB": "A household division of skills could explain who cooks particular meals. Yet the applicant's account becomes harder to treat as neutral when Odili connects his reluctance with ideas about manliness.",
+      "verdict": "The occupational contradiction carries most weight: the applicant claims cooking as his profession while distancing himself from part of that work at home.",
+      "link": "Mrs Nanga's absence has already created the vacancy, so the applicant's wife recalls another woman whose everyday contribution enables a man's comfort."
+    },
+    {
+      "group": "The cook's application and cultural status",
+      "passage": "Nanga rejects the applicant because he prefers local dishes such as bitterleaf and egusi. European cooking skills fail to secure the position.",
+      "evidence": "prefers local dishes",
+      "themes": ["postcolonial", "power"],
+      "readingA": "Nanga's preference gives local food practical value within the elite household. Achebe complicates the earlier evidence of deference to white visitors by showing that the minister does not simply prefer everything foreign.",
+      "readingB": "Personal appetite demands little political commitment. Nanga can enjoy familiar food while denying local specialists authority or accepting racial exceptions in social behaviour.",
+      "verdict": "The rejection qualifies a sweeping account of cultural alienation, but it does not outweigh the unequal decisions made earlier in the chapter.",
+      "link": "The family's concern for native language offers a parallel: readers see genuine attachments to local life that coexist with preferences for European authority."
+    },
+    {
+      "group": "The cook's application and cultural status",
+      "passage": "Odili connects the applicant's attitude with a wider belief that cooking local food is unmanly. The chapter closes by turning a failed job application into social criticism.",
+      "evidence": "a failed job application into social criticism",
+      "themes": ["voice", "gender", "postcolonial"],
+      "readingA": "Odili extends a small domestic incident into a judgement about cultural values. Achebe ends the chapter with everyday behaviour rather than another grand political claim, showing hierarchy operating beyond government offices.",
+      "readingB": "The generalisation also reveals the narrator's readiness to judge others. His insight into men's dismissal of domestic work sits awkwardly beside his own earlier use of Mrs Nanga's departure for sexual convenience.",
+      "verdict": "The applicant supports Odili's diagnosis, while the morning scene prevents readers from granting the critic automatic exemption from the attitudes he identifies.",
+      "link": "Chapter 5 again joins intellectual confidence with sexual opportunity, encouraging readers to keep assessing the gap between Odili's perceptive commentary and his personal conduct."
     }
   ],
   "question": "How does Achebe use Odili's position as a guest in Chapter 4 to expose the workings of power and complicate his character?",
-  "answer": "Achebe makes hospitality a vantage point from which Odili observes power while enjoying its rewards. The newspaper notice about excrement pails interrupts domestic comfort with memories of poverty, exposing inequality without making the narrator morally detached. His pleasure at Mrs Nanga's departure reveals how readily he uses privilege for sexual convenience. The overheard telephone call connects road building to electoral advantage and Nanga's buses, giving readers access to interests hidden behind public service. The American visit then reveals unequal permissions within seemingly friendly conversation. These shifts invite readers to trust Odili's observations while questioning whether his critical intelligence can resist the comforts he accepts.",
+  "answer": "Achebe makes hospitality a vantage point from which Odili observes power while enjoying its rewards. The newspaper notice about excrement pails interrupts domestic comfort with a childhood memory, exposing inequality through the narrator's experience. Yet his pleasure at Mrs Nanga's departure shows how readily he uses the household for sexual convenience. The overheard telephone call then connects road building to electoral advantage and Nanga's buses. Its private setting gives the reader access to motives behind a public improvement, while the unidentified matter withheld from the press preserves the limits of Odili's knowledge. The American visit shifts attention to unequal social permissions: Jean's familiar address contrasts with the respect Nanga would demand from Africans. Odili challenges John's historical claim, demonstrating independence, but the final cook episode also invites scrutiny of his authority as a critic. His diagnosis of gendered cooking values follows his own disregard for the hostess's labour. Through these contrasts and the order of events, Achebe encourages readers to value Odili's observations without assuming that insight makes him morally detached from privilege.",
   "checkpoints": [
-    "分析粪桶告示如何打断豪宅生活，并把奥迪利的社会敏感与享受特权并置。",
-    "用选举期限、巴士订单和专业建议说明公共工程如何服务私人利益，注意旁听电话的叙事位置。",
-    "比较琼获得的称呼自由与约翰的国家自我辩护，说明社交亲近如何延续权力差别。"
+    "Explain how the sanitation notice and childhood memory interrupt Odili's pleasure in ministerial comfort.",
+    "Distinguish the road's possible public benefit from Nanga's electoral and commercial motives, and explain the effect of Odili overhearing the call.",
+    "Compare Nanga's treatment of Jean with his local food preferences, then test Odili's social criticism against his response to Mrs Nanga's departure."
   ]
 }

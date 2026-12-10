@@ -1,45 +1,217 @@
 {
   "chapter": 13,
-  "title": "暴力之后，谁来伸冤",
-  "en": "Violence and Its Aftermath",
-  "description": "竞选集会把异议者变成挨打的罪人，医院将候选人隔离在选举之外。结尾让私人爱情获得出路，却以麦克斯之死追问：一个国家为何只能依靠孤身者报仇？以下英文均为原创场景改写，分析针对小说事件与叙事安排。",
-  "before": "第十二章中，麦克斯为奥迪利宣布参选，并承认收下科科的钱；奥迪利反感这种竞选手段。埃德娜拒绝他的来访，他的父亲则因接待反对党而被撤职、重税压迫，险遭逮捕。第十三章从村里宣布一致支持南加开始。",
-  "after": "这是小说最后一章，没有下一章。军方拘捕旧政府成员并禁止所有政党；奥迪利筹备与埃德娜结婚，打算借用仍由自己保管的党款支付费用，并计划办学校纪念麦克斯。最后的反思将注意力从婚姻转回尤妮丝独自复仇与公众责任的缺席。",
-  "source": "https://www.supersummary.com/a-man-of-the-people/summary/",
+  "title": "The Rally, the Coup and Eunice's Revenge",
+  "description": "Odili's campaign ends in violence and exclusion. His reconciliation with Edna offers personal hope, but Max's death, military intervention and the public's changing loyalties leave the country's moral future unsettled. The passages below are original study paraphrases, not quotations from Achebe.",
+  "before": "Chapter 12 ends with Odili's father punished for supporting the opposition and Odili sending Edna an insulting letter after her rejection. Chapter 13 begins with Urua's elders announcing that the whole village will support Nanga.",
+  "after": "Chapter 13 ends the novel. There is no following chapter: Odili's marriage plans and proposed memorial school are followed by a final judgement on Eunice's solitary revenge and the absence of collective responsibility.",
+  "source": "https://www.supersummary.com/a-man-of-the-people/chapter-9-13/",
   "blocks": [
     {
-      "passage": "At Nanga's rally, Josiah exposes the disguised Odili, and Nanga offers him the microphone only to snatch it away when he begins to answer. Edna tries to shield Odili from the blows, while the policemen quietly leave.",
-      "evidence": "offers him the microphone only to snatch it away",
-      "themes": ["power", "voice", "gender"],
-      "readingA": "南加先让奥迪利当众回答，再夺走话筒并动手，显示发言机会完全由掌权者控制。他把竞选挑战说成学生辜负恩师，观众遂以嘲笑和拳头代替判断。警察退场使这种羞辱获得制度性的默许，读者看到民主仪式如何容纳暴力。",
-      "readingB": "奥迪利独自乔装赴会，被认出后又因遭骂小偷而转身，暴露了自尊对行动的牵引。真正承担风险的是冲上前保护他的埃德娜。场景因此也检验他的英雄想象：敢于顶撞南加值得同情，却与埃德娜直接救人的勇气形成落差。",
-      "verdict": "读法 A 最能解释话筒、群体与警察形成的权力链条；读法 B 把范围收窄到人物对照，使奥迪利的受难不自动成为毫无瑕疵的英雄证明。",
-      "link": "本章开头，传令者宣布村民已经一致支持南加，却没有召集他们讨论；集会随后把这种被替代的选择变成被夺走的回答。南加重提师生关系，也呼应第一章他公开认出并拥抱奥迪利的欢迎仪式：相似的亲昵称呼如今用于羞辱。埃德娜从台上遮脸到冲出阻挡，使读者重新认识先前被男性当作竞争目标的她。"
+      "group": "Urua's imposed allegiance and Odili's return to Anata",
+      "passage": "The Crier announces that Urua will support Nanga unanimously. Instead of inviting discussion, he reports a decision already made by the elders and councillors.",
+      "evidence": "reports a decision already made",
+      "themes": ["voice", "power"],
+      "readingA": "Achebe changes the function of a familiar village announcement: an occasion for participation becomes a command. The order of decision and announcement makes the claim of unanimity look manufactured.",
+      "readingB": "The elders may see agreement as protection for a vulnerable village rather than simple enthusiasm for Nanga. Their authority becomes troubling because practical survival requires them to speak for people whose individual choices disappear.",
+      "verdict": "The absence of consultation supports the first reading; the surrounding pressure explains why submission might feel necessary without making it freely chosen.",
+      "link": "Max's public speech in Chapter 12 allowed competing responses. This announcement replaces that contested discussion with a single authorised position, narrowing the reader's expectations of a meaningful election."
     },
     {
-      "passage": "In hospital, Odili learns that his nomination papers were intercepted and that his arrest kept a replacement from reaching him. Max is killed while investigating ballot fraud, and Eunice shoots Chief Koko before collapsing over Max's body.",
+      "group": "Urua's imposed allegiance and Odili's return to Anata",
+      "passage": "Water pipes removed from Urua return after the village's support for Nanga is announced. A public service becomes conditional on political obedience.",
+      "evidence": "Water pipes removed from Urua return",
+      "themes": ["power", "postcolonial", "morality"],
+      "readingA": "The removal and return make government power visible through an ordinary necessity. Achebe shows how control of development can compel allegiance more effectively than an argument about policy.",
+      "readingB": "The villagers' concern for water also exposes the limits of Odili's moral campaign. A reader can understand their immediate need even while recognising that accepting the condition strengthens the minister's hold over them.",
+      "verdict": "The timing of the pipes' return establishes coercion; the practical benefit prevents the villagers from becoming merely foolish supporters in the reader's judgement.",
+      "link": "Chapter 12's argument that the villagers benefit from government spending now acquires a harsher meaning. What looked like a share of national prosperity is revealed as something that can be withdrawn."
+    },
+    {
+      "group": "Urua's imposed allegiance and Odili's return to Anata",
+      "passage": "Odili's father refuses to sign a statement distancing himself from his son's campaign, although signing would remove the financial penalty. Odili begins to reconsider his earlier contempt for him.",
+      "evidence": "refuses to sign a statement",
+      "themes": ["morality", "power"],
+      "readingA": "Achebe tests the father's character through a costly decision rather than another political argument. His refusal gives personal loyalty a firmness that Odili's educated judgement had failed to recognise.",
+      "readingB": "The father remains a defender of his own consistency, not necessarily a convert to opposition politics. His courage can coexist with the materialistic assumptions that previously frustrated Odili.",
+      "verdict": "The threatened penalty makes the refusal morally weighty, but its family setting limits any claim that he has adopted Odili's whole programme.",
+      "link": "His earlier criticism of Odili for rejecting Nanga's money makes this refusal surprising. Readers must revise their assessment of him rather than divide the family neatly into corrupt father and principled son."
+    },
+    {
+      "group": "Urua's imposed allegiance and Odili's return to Anata",
+      "passage": "Odili attends Nanga's inaugural campaign meeting in disguise and leaves his bodyguards behind. He enters a hostile public space without his usual protection.",
+      "evidence": "leaves his bodyguards behind",
+      "themes": ["morality", "power", "voice"],
+      "readingA": "The solitary visit gives Odili's resistance courage: he approaches the spectacle of power without bringing an armed counterforce. Achebe places a vulnerable individual against a gathering organised around the minister.",
+      "readingB": "Disguise and isolation also suggest a poorly judged adventure. Odili's willingness to enter danger can be driven by curiosity and pride as well as political commitment, making sympathy more complicated.",
+      "verdict": "The disguise shows that he anticipates risk; leaving protection behind makes his judgement questionable even when his opponent's violence remains indefensible.",
+      "link": "Earlier campaign attacks forced Odili to accept armed bodyguards. This departure removes that uneasy protection and makes the reader recognise how quickly personal defiance can become physical helplessness."
+    },
+    {
+      "group": "Urua's imposed allegiance and Odili's return to Anata",
+      "passage": "Josiah recognises Odili despite the disguise and alerts Nanga. The trader once rejected by the village now helps the minister identify a political opponent.",
+      "evidence": "Josiah recognises Odili despite the disguise",
+      "themes": ["morality", "power"],
+      "readingA": "Josiah's reappearance connects local wrongdoing with national power. Achebe gives the disgraced trader a useful role within Nanga's campaign, suggesting that political patronage can accommodate behaviour a community previously punished.",
+      "readingB": "His action also follows a personal grievance: Odili rejected his offer to join the opposition campaign. The exposure therefore shows how private resentment can become effective political assistance.",
+      "verdict": "Both motives matter because the campaign supplies an opportunity for retaliation. Josiah's usefulness to Nanga is more revealing than any claim that he acts from sincere allegiance.",
+      "link": "The Chapter 9 boycott of Josiah once demonstrated collective moral action. His place at this rally weakens that earlier reassurance and prepares readers for the ending's comparison between village and nation."
+    },
+    {
+      "group": "The rally turns an opponent into a victim",
+      "passage": "Odili tries to leave, but turns back when Nanga publicly calls him a thief. An accusation draws him into the confrontation he was attempting to escape.",
+      "evidence": "turns back when Nanga publicly calls him a thief",
+      "themes": ["voice", "morality", "power"],
+      "readingA": "Nanga uses public accusation to determine the terms of the encounter. Achebe shows that naming an opponent as a criminal can mobilise a crowd before any evidence or answer is heard.",
+      "readingB": "Odili's return also exposes the force of injured pride. His need to reject the accusation overrules the safer choice, so the narrator's vulnerability includes an emotional weakness as well as political disadvantage.",
+      "verdict": "The sequence from attempted departure to return supports both readings. Nanga supplies the provocation, while Odili's reaction explains why it succeeds.",
+      "link": "Odili's anger over Elsie earlier helped launch his revenge against Nanga. This renewed response to public humiliation keeps readers alert to the personal impulses within his political resistance."
+    },
+    {
+      "group": "The rally turns an opponent into a victim",
+      "passage": "Nanga presents Odili to the audience as a disappointing former pupil. Their old teacher–student relationship becomes a reason to discredit Odili's challenge.",
+      "evidence": "a disappointing former pupil",
+      "themes": ["power", "voice"],
+      "readingA": "Achebe makes an apparently personal relationship serve public domination. By casting disagreement as ingratitude, Nanga encourages the audience to judge the challenger through obligations to a benefactor rather than political evidence.",
+      "readingB": "The accusation also exploits a real history of attraction and dependence. Odili accepted Nanga's hospitality, so the minister's performance gains force from an uncomfortable connection the narrator cannot simply erase.",
+      "verdict": "The former-pupil role explains Nanga's persuasive tactic, while Odili's earlier acceptance of favours gives that tactic a disturbing plausibility.",
+      "link": "Nanga's recognition of Odili at the opening school visit seemed warm and flattering. Its return as public ridicule changes how readers remember that welcome and the hierarchy beneath it."
+    },
+    {
+      "group": "The rally turns an opponent into a victim",
+      "passage": "Odili tries to answer through the microphone, but Nanga strikes him before he can complete his response. A campaign platform becomes the setting for silencing a rival.",
+      "evidence": "strikes him before he can complete his response",
+      "themes": ["voice", "power", "morality"],
+      "readingA": "Achebe places the attempted answer immediately before the assault, exposing the limits of the meeting's apparent openness. Nanga controls the encounter most clearly when speech might challenge his version of events.",
+      "readingB": "The interruption can also make readers feel the gap between Odili's imagined public exposure of Nanga and his actual powerlessness. His confidence in explaining the truth cannot protect his body or secure an audience.",
+      "verdict": "The unfinished response is the decisive feature: violence prevents a test of competing claims, rather than following a completed debate.",
+      "link": "The Crier earlier announced a settled decision without discussion. The rally repeats that exclusion through physical force, making suppressed participation visible at both village and campaign levels."
+    },
+    {
+      "group": "The rally turns an opponent into a victim",
+      "passage": "Edna tries to stop Nanga from attacking Odili, and Nanga pushes her aside. Her intervention breaks with the submission expected of his intended wife.",
+      "evidence": "Edna tries to stop Nanga",
+      "themes": ["gender", "morality", "power"],
+      "readingA": "Achebe gives Edna an action that interrupts the men's competition over her. She becomes a person making a dangerous ethical choice, rather than merely the reward each man hopes to possess.",
+      "readingB": "Nanga's ability to push her aside shows the limits of that intervention. Her courage exposes coercion within the proposed marriage, but she cannot by herself control a violent public gathering.",
+      "verdict": "Her attempt matters even though it fails. Its risk challenges Odili's earlier assumptions about her more directly than a declaration of affection would.",
+      "link": "Edna's rejection in Chapter 12 prompted Odili's insulting letter. Her defence of him forces readers to distinguish the harshness of that encounter from her willingness to protect someone in danger."
+    },
+    {
+      "group": "The rally turns an opponent into a victim",
+      "passage": "The police walk away while Odili is beaten by Nanga's supporters. Those expected to restrain public violence withdraw at the moment protection is needed.",
+      "evidence": "The police walk away",
+      "themes": ["power", "morality", "postcolonial"],
+      "readingA": "The withdrawal makes institutional complicity visible through absence. Achebe does not need an official order to show how the minister benefits when the law ceases to protect his opponent.",
+      "readingB": "Their departure may also reveal fear of the crowd and the campaign's private force. That emphasis makes the scene evidence of weakened state authority as well as selective protection for powerful individuals.",
+      "verdict": "Either motive leaves the same victim exposed, but the later arrest of Odili strengthens the reading that official authority operates selectively.",
+      "link": "Edna intervenes while the police withdraw. This immediate contrast directs respect towards an unprotected individual and away from the institution charged with preserving order."
+    },
+    {
+      "group": "Hospital exclusion, Max's death and spreading disorder",
+      "passage": "Odili regains consciousness in hospital and learns what happened during his incapacity from other people. His campaign's outcome reaches him as news rather than experience.",
+      "evidence": "reaches him as news rather than experience",
+      "themes": ["voice", "power"],
+      "readingA": "Achebe changes the first-person narrator from participant to listener. Readers share Odili's delayed understanding, so the sudden enlargement from personal injury to political defeat feels disorientating.",
+      "readingB": "The reported information also limits Odili's authority as a witness. His account remains emotionally compelling, but readers must distinguish what he directly endured from what others later told him.",
+      "verdict": "The shift in access is more important than treating every report as equally immediate. It connects narrative limitation to the physical removal of a candidate from public life.",
+      "link": "At the rally Odili could still attempt an answer. In hospital even his knowledge depends on visitors, extending the loss of agency beyond the beating itself."
+    },
+    {
+      "group": "Hospital exclusion, Max's death and spreading disorder",
+      "passage": "Odili learns that his arrest kept a replacement from reaching him after thugs intercepted his first nomination paper. His candidacy is blocked before it can reach the Electoral Office.",
       "evidence": "his arrest kept a replacement from reaching him",
-      "themes": ["power", "morality", "gender"],
-      "readingA": "住院没有让奥迪利脱离政治迫害：拘押阻断补签提名，先前文件也已被暴徒夺走。选举尚未由选票决定，他已被移出竞争。麦克斯查票被杀进一步揭露程序的危险，读者从受伤身体看到权力如何制造无人竞争的胜利。",
-      "readingB": "奥迪利只能事后听别人讲麦克斯的死亡，读者也失去即时见证；尤妮丝的行动却突然终结这种被动。她先开枪再伏尸哭泣，把哀痛转成有后果的选择。私人忠诚获得力量，同时也使伸冤依赖杀人，留下难以安放的道德不适。",
-      "verdict": "读法 A 把拘押与凶杀放进操纵选举的同一机制，事件依据更直接；读法 B 解释转述结构和尤妮丝的情感次序，较能说明结尾为何带来敬意与不安。",
-      "link": "集会上警察离开，医院里警察却留下看守伤者，保护与拘捕的职责被倒置。麦克斯此前曾亲自带来新的提名纸却遭阻拦，他随后查票遇害，使改革者连最低限度的程序参与也无法保住。尤妮丝开枪后的哭泣为最后一段独自复仇的判断提供事件基础，读者必须带着这场死亡衡量后来的英雄称号。"
+      "themes": ["power", "voice", "morality"],
+      "readingA": "Achebe connects physical intimidation with apparently routine paperwork. The missing nomination shows that an election can be decided through control of access and deadlines before voters have a meaningful choice.",
+      "readingB": "The arrest gives this exclusion an official appearance. Allegations about weapons turn the injured challenger into a suspect, allowing the machinery of law to conceal the campaign's earlier violence.",
+      "verdict": "The intercepted first paper and obstructed replacement make exclusion systematic. The official charge deepens the injustice because it changes the victim's public status.",
+      "link": "The police abandoned Odili at the rally but authority subsequently confines him in hospital. Readers see protection withheld and restraint imposed on the same person."
     },
     {
-      "passage": "After the coup, the army honours Max, and people who tolerated the old rulers suddenly condemn them. As Odili's marriage plans advance, his account ends by remembering that Eunice alone avenged Max without demanding payment.",
+      "group": "Hospital exclusion, Max's death and spreading disorder",
+      "passage": "Odili learns that Max was killed by Chief Koko's vehicle while investigating electoral fraud. The friend who organised the opposition campaign cannot survive the attempt to scrutinise voting.",
+      "evidence": "while investigating electoral fraud",
+      "themes": ["morality", "power", "postcolonial"],
+      "readingA": "Max's death makes the cost of political scrutiny concrete. Achebe places lethal force beside the ordinary expectation that votes should be checked, exposing how far democratic procedure has been corrupted.",
+      "readingB": "For Odili, the reported death also transforms a morally disputed friend into an irreplaceable loss. Readers may now reconsider Max's compromises without forgetting the courage of his continued opposition.",
+      "verdict": "The context of investigation supports respect for Max's commitment. It does not erase the earlier question of whether accepting Koko's money weakened his moral position.",
+      "link": "Chapter 12 centred on Max's acceptance of Koko's bribe. Koko's involvement in his death turns that uneasy political connection into a fatal one and complicates retrospective judgement."
+    },
+    {
+      "group": "Hospital exclusion, Max's death and spreading disorder",
+      "passage": "Eunice shoots Chief Koko after Max is killed and is arrested. Her response gives personal grief an immediate, violent consequence.",
+      "evidence": "Eunice shoots Chief Koko",
+      "themes": ["gender", "morality", "power"],
+      "readingA": "Achebe gives decisive action to the woman whose partnership Odili previously admired. Eunice's response makes loyalty active and costly when public institutions have failed to protect Max.",
+      "readingB": "The shooting also makes justice morally disturbing. Retaliation answers murder with another killing, and her arrest shows that private courage cannot provide a secure public system of accountability.",
+      "verdict": "The direct relationship between loss and retaliation explains the act's emotional force. Its violence prevents admiration from becoming an uncomplicated endorsement of revenge.",
+      "link": "Edna tried to interrupt an assault without killing anyone. Comparing the women's interventions lets readers distinguish protective courage from vengeance while recognising the failure of official protection behind both."
+    },
+    {
+      "group": "Hospital exclusion, Max's death and spreading disorder",
+      "passage": "Nanga can no longer control his own thugs as raids spread through markets and villages. Other marauding groups join the violence across the country.",
+      "evidence": "can no longer control his own thugs",
+      "themes": ["power", "postcolonial", "morality"],
+      "readingA": "Achebe makes the minister's method of maintaining power contribute to the government's collapse. Violence used against opponents escapes its sponsors, turning apparent electoral strength into a source of instability.",
+      "readingB": "The spreading raids also prevent the collapse from appearing as a disciplined popular movement. Disorder removes the rulers, but it offers no clear programme for responsible collective government.",
+      "verdict": "The loss of control explains the regime's vulnerability; the marauders' opportunism makes a simple story of national moral awakening unconvincing.",
+      "link": "At the rally the crowd and thugs seemed to extend Nanga's authority. Their later independence reverses that impression and prepares readers to question who actually brings about political change."
+    },
+    {
+      "group": "Personal hopes and the final judgement on responsibility",
+      "passage": "Edna visits Odili in hospital, and he apologises for the hurtful letter she never received. He acknowledges that she alone tried to stop Nanga's attack.",
+      "evidence": "he apologises for the hurtful letter",
+      "themes": ["gender", "morality", "voice"],
+      "readingA": "Achebe makes reconciliation depend on Odili revising his treatment of Edna. His apology recognises harm in his own conduct, giving personal recovery a moral task beyond simply escaping Nanga.",
+      "readingB": "The undelivered letter gives him an unexpectedly easier route to reconciliation. His good fortune can make readers question how fully he has faced the consequences of the contempt he expressed.",
+      "verdict": "Acknowledging Edna's intervention supports genuine change, while the missing letter limits the cost of that change. The scene offers hope without making self-correction effortless.",
+      "link": "His Chapter 12 insult dismissed Edna through her education. Her courage at the rally supplies a different standard of worth and exposes the inadequacy of that earlier judgement."
+    },
+    {
+      "group": "Personal hopes and the final judgement on responsibility",
+      "passage": "The army takes power, arrests Nanga and abolishes political parties. Max receives official recognition, and Odili plans a school in his memory.",
+      "evidence": "abolishes political parties",
+      "themes": ["postcolonial", "power", "voice"],
+      "readingA": "Nanga's arrest offers relief, but the ban on parties interrupts the democratic project that brought Odili and Max into opposition. Achebe separates the fall of corrupt rulers from the establishment of accountable political choice.",
+      "readingB": "Official recognition and the proposed school give Max's death a constructive aftermath. Education may preserve his example locally even when organised national politics has been closed down.",
+      "verdict": "The ban makes the political ending uncertain; the school remains a plan rather than proof of national renewal. Hope survives on a smaller scale.",
+      "link": "Odili began as a teacher and later sought electoral office. Returning to education suggests another form of service, but readers must weigh it against his forced exclusion from campaigning."
+    },
+    {
+      "group": "Personal hopes and the final judgement on responsibility",
+      "passage": "Odili and Edna gain their fathers' approval to marry. Odili intends to use remaining party funds to meet the financial demands attached to the marriage.",
+      "evidence": "use remaining party funds",
+      "themes": ["morality", "gender", "power"],
+      "readingA": "Achebe complicates romantic satisfaction through the source of its funding. Odili's private happiness remains connected to political money, making the ending less clean than a simple reward for integrity.",
+      "readingB": "The payment can also be understood as a practical attempt to release Edna from the financial obligation binding her to Nanga. Odili confronts an existing constraint rather than inventing it.",
+      "verdict": "The purpose explains his choice but leaves the use of collective funds ethically uncomfortable. Readers must weigh Edna's freedom against Odili's responsibility for the money.",
+      "link": "Odili condemned Max's use of Koko's payment in Chapter 12. His own proposed borrowing returns that dispute to his doorstep and tests how consistently he applies his moral standard."
+    },
+    {
+      "group": "Personal hopes and the final judgement on responsibility",
+      "passage": "After the regime falls, people readily condemn the politicians they previously tolerated. Odili contrasts this late judgement with the village's earlier collective rejection of Josiah.",
+      "evidence": "people readily condemn the politicians they previously tolerated",
+      "themes": ["morality", "postcolonial", "voice"],
+      "readingA": "Achebe uses the timing of public condemnation to expose opportunism. People can claim moral insight once opposition is safe, although their earlier conduct helped sustain the rulers.",
+      "readingB": "The village comparison also asks whether responsibility is easier when a wrongdoer and victim are locally identifiable. National wrongdoing can feel remote even when its consequences reach every community.",
+      "verdict": "Late condemnation supports the charge of expediency, while the comparison widens the problem beyond individual hypocrisy to the difficulty of shared national responsibility.",
+      "link": "Josiah's exposure of Odili at the rally showed that a locally disgraced man could serve national power. The callback now challenges readers to ask why the community's earlier moral resistance did not expand."
+    },
+    {
+      "group": "Personal hopes and the final judgement on responsibility",
+      "passage": "The account closes by recalling that Eunice alone avenged Max without demanding payment. Odili's final attention moves away from marriage and public honours towards an individual's costly loyalty.",
       "evidence": "Eunice alone avenged Max without demanding payment",
-      "themes": ["morality", "power", "postcolonial", "voice"],
-      "readingA": "结尾以尤妮丝不求报酬的复仇，反衬公众随政权变动而改口。麦克斯被追认为英雄，没有抹去旁观者当时的沉默。叙述把私人忠诚留下的行动与事后的集体赞美分开，读者获得的满足因此很有限：有人报仇，国家却没有共同承担责任。",
-      "readingB": "奥迪利也从政变获益：埃德娜父亲接受婚事，他还准备借用党款付钱。爱情的圆满嵌在政党被禁的结局里，让他的道德位置仍有裂缝。末尾赞扬尤妮丝的无偿行动，可以读成他努力寻找的衡量标准，也照见他自己的妥协。",
-      "verdict": "读法 A 紧扣末段对公众失责的明确判断，是结尾较稳的主线；读法 B 利用婚姻、党款和禁党的并置，扩大到叙述者的自我牵涉，保留了讽刺余地。",
-      "link": "本章中，选举雇来的暴徒脱离控制，为军方夺权创造机会；因此新政权的到来没有完成奥迪利的民主竞选。末段又回看第九章村民抵制乔赛亚：当时村庄能共同拒绝损害盲人的商人，如今乔赛亚却能登台告密，公众事后才谴责旧官员。这个首尾回环把婚姻带来的宽慰打断，令读者追问地方共同体的责任为何无法扩展到国家。"
+      "themes": ["morality", "gender", "voice"],
+      "readingA": "Achebe reserves the closing judgement for action undertaken without reward. Eunice's loyalty exposes the inadequacy of public praise that follows a death but did nothing to prevent it.",
+      "readingB": "The narrator's admiration also leaves revenge as his strongest example of responsibility. Readers can be troubled that the final moral distinction rests on a killing rather than on lawful collective justice.",
+      "verdict": "The final placement gives Eunice exceptional weight, but the violence of her act keeps the ending unsettled. Commitment is honoured within a society that has failed to protect it.",
+      "link": "Odili's marriage plans involve party money, and Max's official honour arrives after the coup. Eunice's unpurchased response challenges both forms of late satisfaction and prevents the novel from closing on comfortable success."
     }
   ],
-  "question": "How does Achebe make the relationship between public violence and personal responsibility so powerful at this point in the novel?",
-  "answer": "Achebe turns the campaign rally into a public punishment: Nanga permits Odili to answer, then removes the microphone and attacks him. The departing police expose institutional complicity, while Edna's intervention contrasts personal courage with collective submission. Hospital confinement and intercepted nomination papers show that power controls participation before votes are counted. The ending complicates relief at Nanga's fall. Military intervention enables Odili's marriage but abolishes political parties, and public condemnation arrives only after the regime collapses. By returning to Eunice's solitary revenge, Odili's narration leaves readers disturbed that loyalty can act where collective responsibility fails, and that justice takes a violent, private form.",
+  "question": "How does Achebe make the relationship between public violence and personal responsibility so powerful in the final chapter?",
+  "answer": "Achebe begins with a public announcement that reports a decision rather than inviting discussion. The return of Urua's water pipes after its declaration of support shows how material needs can enforce obedience. At the rally, Nanga turns his former relationship with Odili into a means of humiliation and strikes him before he can complete his response. The sequence makes violence a method of controlling public speech. Edna's intervention contrasts with the police withdrawal, directing respect towards individual courage rather than official protection. Odili's hospital confinement then changes the first-person account: he learns about blocked nomination papers and Max's death through reports, so readers share his loss of control. The ending offers reconciliation and Nanga's arrest, but the ban on political parties limits political hope. Odili's proposed use of party funds also complicates his private happiness. Achebe returns finally to Eunice's unpaid revenge, contrasting committed action with belated public condemnation. Readers are left admiring loyalty while questioning a society in which responsibility takes such a solitary, violent form.",
   "checkpoints": [
-    "分析话筒被夺与警察离开的事件次序，说明异议如何从可发言变成可殴打。",
-    "比较奥迪利的医院隔离与麦克斯的查票遇害，解释选举程序怎样被暴力预先封闭。",
-    "把婚姻进展、军方禁党和公众改口并读，再以尤妮丝的独自复仇衡量结尾的满足与不安。"
+    "Explain how the Crier's announcement, the returned water pipes and the interrupted rally response restrict political choice in different ways.",
+    "Distinguish Odili's direct experience from the events he learns about in hospital, and explain how that change affects the reader.",
+    "Weigh Edna's protection, the father's refusal and Eunice's revenge against the coup and marriage plans without treating the ending as an uncomplicated victory."
   ]
 }

@@ -14,6 +14,7 @@ import {
 import { useRef, useState, type FormEvent } from "react";
 import {
   chapterName,
+  openingAttribution,
   scenes,
   splitPassage,
   themes,
@@ -61,14 +62,14 @@ export function SourceNotes({
             <blockquote>{note.quote}</blockquote>
             <button
               className="icon-button"
-              aria-label="编辑批注"
+              aria-label="Edit note"
               onClick={() => onEdit(note)}
             >
               <PencilLine size={16} />
             </button>
             <button
               className="icon-button delete"
-              aria-label="删除批注"
+              aria-label="Delete note"
               onClick={() => onRemove(note)}
             >
               <Trash2 size={16} />
@@ -128,13 +129,13 @@ export function Workspace({
       .join("\n\n");
     onTutor({
       title: p.title,
-      kind: "用户导入原文",
+      kind: "student-extract",
       passage: around,
       evidence: quote,
       notebook: { key: `passage:${p.id}`, at },
-      context: `第 ${index + 1} 组。来源：${p.meta || "用户未填写"}。仅根据所给文本判断，不猜测缺失的前后情节。`,
+      context: `Group ${index + 1}. Source: ${p.meta || "not supplied"}. Work from the extract without guessing the missing context.`,
       prompt:
-        "请按 0408 Paper 3 Section A 精读这一组选段：选关键短引，给两种有依据的解读，对比哪种更强，说明此处与相邻句的联系和读者效果。",
+        "Read this extract as a 0408 Paper 3 Section A task. Choose a short quotation and compare two defensible interpretations. Explain how the surrounding sentences change its effect.",
     });
   };
   function capture(node: HTMLParagraphElement, start: number, index: number) {
@@ -177,7 +178,7 @@ export function Workspace({
         <mark
           key={n.id}
           style={{ background: themes[n.themes[0] || "voice"].light }}
-          title={n.themes.map(t => themes[t].cn).join(" · ")}
+          title={n.themes.map(t => themes[t].en).join(" · ")}
         >
           {text.slice(from, to)}
         </mark>
@@ -205,8 +206,11 @@ export function Workspace({
           <div className="eyebrow">
             <NotebookPen size={15} /> READING NOTEBOOK
           </div>
-          <h1>我的笔记</h1>
-          <p>用自己的英文选段练 AO1–AO4。批注默认只存在当前浏览器。</p>
+          <h1>My Notebook</h1>
+          <p>
+            Practise AO1–AO4 on your own extracts. Notes are saved in this
+            browser.
+          </p>
         </div>
         <div className="button-set">
           <button
@@ -214,7 +218,7 @@ export function Workspace({
             disabled={!passages.length && !savedChapters.length}
             onClick={() => window.print()}
           >
-            <Printer size={16} /> 打印 / PDF
+            <Printer size={16} /> Print / PDF
           </button>
           <button
             className="button primary"
@@ -227,21 +231,24 @@ export function Workspace({
               })
             }
           >
-            <Plus size={17} /> 导入选段
+            <Plus size={17} /> Import an extract
           </button>
         </div>
       </div>
       {storageError && (
         <p className="error" role="alert">
-          浏览器未能保存这些改动。离开前请打印或复制备份。
+          This browser could not save your changes. Print or copy them before
+          leaving.
         </p>
       )}
       {!current ? (
         <div className="empty workspace-empty">
           <FilePlus2 size={34} />
-          <h2>从一小段原文开始</h2>
+          <h2>Start with a short extract</h2>
           <p>
-            粘贴你有权使用的英文内容。原文会每两到三句分组（保留原有段落），可直接标注并向导师提问。
+            Paste an English extract you have permission to use. The site keeps
+            your paragraphs and groups the text into two or three sentences
+            where possible. Annotate a group or discuss it with the tutor.
           </p>
           <button
             className="button primary"
@@ -254,14 +261,14 @@ export function Workspace({
               })
             }
           >
-            <Plus size={17} /> 新建私人选段
+            <Plus size={17} /> Add a private extract
           </button>
         </div>
       ) : (
         <>
           <div className="workspace-toolbar">
             <label>
-              选段{" "}
+              Extract{" "}
               <select
                 value={current.id}
                 onChange={e => {
@@ -281,11 +288,11 @@ export function Workspace({
                 className="button outline"
                 onClick={() => setEdit(current)}
               >
-                <PencilLine size={16} /> 编辑原文
+                <PencilLine size={16} /> Edit text
               </button>
               <button
                 className="icon-button delete"
-                aria-label="移除选段"
+                aria-label="Remove extract"
                 onClick={() => setConfirm(current)}
               >
                 <Trash2 size={17} />
@@ -298,7 +305,8 @@ export function Workspace({
               {current.meta && ` · ${current.meta}`}
             </p>
             <small>
-              选中一小段英文再点「标记所选文字」，或直接给整组加批注。
+              Select a short phrase and choose Highlight selection, or add a
+              note to the whole group.
             </small>
           </div>
           {chunks.map((chunk, i) => (
@@ -308,7 +316,7 @@ export function Workspace({
             >
               <div className="eyebrow">
                 {String(i + 1).padStart(2, "0")} /{" "}
-                {String(chunks.length).padStart(2, "0")} · 导入原文
+                {String(chunks.length).padStart(2, "0")} · Imported extract
               </div>
               <p
                 className="passage-text"
@@ -332,7 +340,7 @@ export function Workspace({
                       setFocus(null);
                     }}
                   >
-                    <Highlighter size={16} /> 标记所选文字
+                    <Highlighter size={16} /> Highlight selection
                   </button>
                 )}
                 <button
@@ -346,7 +354,7 @@ export function Workspace({
                     )
                   }
                 >
-                  <NotebookPen size={16} /> 给本组加批注
+                  <NotebookPen size={16} /> Annotate this group
                 </button>
                 <button
                   className="button outline"
@@ -361,7 +369,7 @@ export function Workspace({
                     )
                   }
                 >
-                  <Sparkles size={16} /> AI 精读本组
+                  <Sparkles size={16} /> Discuss this group with AI
                 </button>
               </div>
             </article>
@@ -371,7 +379,7 @@ export function Workspace({
             open={currentNotes.length > 0 ? true : undefined}
           >
             <summary>
-              <NotebookPen size={17} /> 此选段的批注{" "}
+              <NotebookPen size={17} /> Notes on this extract{" "}
               <span>{currentNotes.length}</span>
               <ChevronDown size={16} />
             </summary>
@@ -383,7 +391,7 @@ export function Workspace({
               />
             ) : (
               <p className="muted">
-                还没有批注。先挑一个最能支撑你观点的词组。
+                No notes yet. Choose a short phrase that supports your reading.
               </p>
             )}
           </details>
@@ -391,7 +399,7 @@ export function Workspace({
       )}
       <details open className="paper-details">
         <summary>
-          <BookOpen size={17} /> 章节精读笔记{" "}
+          <BookOpen size={17} /> Chapter notes{" "}
           <span>
             {savedChapters.reduce((sum, s) => sum + s.list.length, 0)}
           </span>
@@ -407,7 +415,7 @@ export function Workspace({
                 className="text-button"
                 onClick={() => onChapter(s.chapter)}
               >
-                回到章节
+                Back to chapter
               </button>
             </div>
             <SourceNotes
@@ -423,12 +431,12 @@ export function Workspace({
         ))}
         {!savedChapters.length && (
           <p className="muted">
-            在章节精读里点击蓝色高亮，再用「我的批注」保存自己的想法。
+            In Close Reading, select a blue highlight, then choose Add my note.
           </p>
         )}
       </details>
       <div className="print-only notebook-print">
-        <h1>A Man of the People｜个人精读笔记</h1>
+        <h1>A Man of the People | My Reading Notes</h1>
         <p>Cambridge IGCSE World Literature (0408) · Paper 3</p>
         {passages.map(p => (
           <section key={p.id}>
@@ -438,7 +446,7 @@ export function Workspace({
             {(notes[`passage:${p.id}`] ?? []).map(n => (
               <div className="print-note" key={n.id}>
                 <strong>{n.quote}</strong>
-                <div>{n.themes.map(t => themes[t].cn).join(" · ")}</div>
+                <div>{n.themes.map(t => themes[t].en).join(" · ")}</div>
                 <p>{n.text}</p>
               </div>
             ))}
@@ -449,15 +457,18 @@ export function Workspace({
             <h2>
               {chapterName(s.chapter)} · {s.title}
             </h2>
-            <p>
-              {s.original
-                ? "原作短引：Chinua Achebe，《A Man of the People》第 1 章"
-                : "以下高亮出自原创场景改写"}
-            </p>
+            {list.some(n =>
+              s.blocks.some(b => b.original && b.evidence === n.quote)
+            ) && <p>{openingAttribution}</p>}
             {list.map(n => (
               <div className="print-note" key={n.id}>
+                <div>
+                  {s.blocks.some(b => b.original && b.evidence === n.quote)
+                    ? "Achebe quotation"
+                    : "Study detail"}
+                </div>
                 <strong>{n.quote}</strong>
-                <div>{n.themes.map(t => themes[t].cn).join(" · ")}</div>
+                <div>{n.themes.map(t => themes[t].en).join(" · ")}</div>
                 <p>{n.text}</p>
               </div>
             ))}
@@ -468,19 +479,19 @@ export function Workspace({
         <Sheet
           title={
             passages.some(p => p.id === edit.id)
-              ? "编辑这段原文"
-              : "导入自己的选段"
+              ? "Edit this extract"
+              : "Import your own extract"
           }
-          description="只添加你有权用于学习的文字。文本不会自动发送给 AI。"
+          description="Add only text you have permission to use. The site does not send it to AI automatically."
           onClose={() => setEdit(null)}
           wide
         >
           <form className="field-form" onSubmit={submit}>
             <label>
-              选段标题
+              Extract title
               <input
                 autoFocus
-                placeholder="如：第 3 章 · 部长的宅邸"
+                placeholder="e.g. Chapter 3 · The minister’s house"
                 maxLength={100}
                 required
                 value={edit.title}
@@ -488,19 +499,19 @@ export function Workspace({
               />
             </label>
             <label>
-              章节、页码或版本（可选）
+              Chapter, page or edition (optional)
               <input
-                placeholder="如：Penguin Books 版，第 3 章"
+                placeholder="e.g. Penguin Books edition, Chapter 3"
                 maxLength={180}
                 value={edit.meta}
                 onChange={e => setEdit({ ...edit, meta: e.target.value })}
               />
             </label>
             <label>
-              英文原文
+              English text
               <textarea
                 rows={8}
-                placeholder="在这里粘贴一段英文…"
+                placeholder="Paste the English extract here…"
                 maxLength={20000}
                 required
                 value={edit.text}
@@ -509,13 +520,13 @@ export function Workspace({
             </label>
             <div className="form-foot">
               <span className="fine-print">
-                {edit.text.length.toLocaleString()} / 20,000 字符
+                {edit.text.length.toLocaleString()} / 20,000 characters
               </span>
               <button
                 className="button primary"
                 disabled={!edit.title.trim() || !edit.text.trim()}
               >
-                <Check size={16} /> 保存选段
+                <Check size={16} /> Save extract
               </button>
             </div>
           </form>
@@ -523,13 +534,13 @@ export function Workspace({
       )}
       {confirm && (
         <Sheet
-          title="移除这段选段？"
-          description="这会一起移除当前浏览器里该选段的批注。"
+          title="Remove this extract?"
+          description="This also removes the notes on this extract from this browser."
           onClose={() => setConfirm(null)}
         >
           <div className="form-foot">
             <button className="button outline" onClick={() => setConfirm(null)}>
-              取消
+              Cancel
             </button>
             <button
               className="button danger"
@@ -539,20 +550,20 @@ export function Workspace({
                 setFocus(null);
               }}
             >
-              移除选段
+              Remove extract
             </button>
           </div>
         </Sheet>
       )}
       {remove && (
         <Sheet
-          title="删除这条批注？"
-          description="其他批注和选段不会改变。"
+          title="Delete this note?"
+          description="Your other notes and extracts will stay as they are."
           onClose={() => setRemove(null)}
         >
           <div className="form-foot">
             <button className="button outline" onClick={() => setRemove(null)}>
-              取消
+              Cancel
             </button>
             <button
               className="button danger"
@@ -561,7 +572,7 @@ export function Workspace({
                 setRemove(null);
               }}
             >
-              删除批注
+              Delete note
             </button>
           </div>
         </Sheet>
@@ -583,8 +594,8 @@ export function NoteEditor({
   const [tags, setTags] = useState(note.themes);
   return (
     <Sheet
-      title={note.id ? "编辑个人批注" : "写一条批注"}
-      description="试写出证据如何支撑你的解释，以及另一种可行读法。"
+      title={note.id ? "Edit your note" : "Write a note"}
+      description="Explain how the evidence supports your reading. What could someone read differently?"
       onClose={onClose}
     >
       <form
@@ -604,7 +615,7 @@ export function NoteEditor({
           {note.quote}
         </blockquote>
         <div>
-          <label>主题（可多选）</label>
+          <label>Themes (choose any)</label>
           <div className="tags">
             {themeIds.map(t => (
               <Tag
@@ -621,7 +632,7 @@ export function NoteEditor({
           </div>
         </div>
         <label>
-          我的分析
+          My analysis
           <textarea
             autoFocus
             rows={6}
@@ -629,12 +640,12 @@ export function NoteEditor({
             value={draft}
             required
             onChange={e => setDraft(e.target.value)}
-            placeholder="AO1：我选的证据… AO2 / AO3：它怎样改变读者的判断？"
+            placeholder="AO1: Which detail supports your idea? AO2 / AO3: How does it change the reader’s judgement?"
           />
         </label>
         <div className="form-foot">
           <button className="button primary" disabled={!draft.trim()}>
-            <Check size={16} /> 保存批注
+            <Check size={16} /> Save note
           </button>
         </div>
       </form>

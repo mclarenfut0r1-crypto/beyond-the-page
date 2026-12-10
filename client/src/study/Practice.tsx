@@ -126,37 +126,39 @@ export function Practice({
   }
   function feedback() {
     const context = specimen
-      ? `Section A 官方样卷引导题：${question}。${specimen.context}`
+      ? `Section A specimen practice. Question: ${question}\n${specimen.context}`
       : essay
-        ? `Section B 全书论述。题目：${question}。参考场景：${essay.plan}`
-        : `Section A 选段题。题目：${question}。${scene ? `前情：${scene.before} 后续：${scene.after}` : "此选段由用户导入。"}`;
+        ? `Section B whole-text essay. Question: ${question}\nSuggested scenes: ${essay.plan}`
+        : `Section A extract practice. Question: ${question}\n${scene ? `Before: ${scene.before} After: ${scene.after}` : "The student supplied the extract."}`;
     onTutor({
       title: specimen
-        ? "Cambridge 样卷 · 第 1 题"
+        ? "Cambridge specimen · Question 1"
         : essay
-          ? "Section B · 全书论述"
-          : scene
-            ? `练习 · ${scene.title}`
-            : `练习 · ${privatePassage?.title}`,
-      kind: specimen
-        ? "原作短引"
-        : essay
-          ? "原创场景改写"
-          : scene?.original
-            ? "原作短引"
-            : scene
-              ? "原创场景改写"
-              : "用户导入原文",
+          ? "Section B · Whole-text essay"
+          : `Practice · ${scene?.title ?? privatePassage?.title ?? "Extract"}`,
+      kind:
+        specimen || (scene && scene.chapter === 1)
+          ? "achebe-quotation"
+          : scene || essay
+            ? "study-paraphrase"
+            : "student-extract",
       evidence: "",
       passage: specimen
         ? specimen.evidence.join("\n")
         : scene
-          ? scene.blocks.map(b => b.passage).join("\n")
+          ? scene.blocks
+              .filter(b => scene.chapter !== 1 || b.original)
+              .map(b => b.passage)
+              .join("\n")
           : privatePassage?.text || "",
       context,
-      prompt: `请依 AO1–AO4 对照题目点评我的英语草稿。指出我最强的一处，举出一个跳步，示范改写 1–2 句。不要给官方预估分。\n\n${draft}`,
+      prompt: `Give AO1–AO4 feedback on my draft. Point out its strongest observation and one gap in the reasoning, then revise one or two sentences. Do not give an official mark.\n\n${draft}`,
     });
   }
+  const practiceBlocks = scene?.blocks.filter(
+    b => scene.chapter !== 1 || b.original
+  );
+  const practiceGroups = [...new Set(practiceBlocks?.map(b => b.group))];
   return (
     <div className="practice page-card">
       <div className="reader-top">
@@ -164,22 +166,25 @@ export function Practice({
           <div className="eyebrow">
             <GraduationCap size={17} /> CAMBRIDGE IGCSE 0408 / PAPER 3
           </div>
-          <h1>考场练习</h1>
-          <p>随机抽题。先独立写，再对照分析要点和英文示范。</p>
+          <h1>Exam Practice</h1>
+          <p>
+            Draw a question. Write your own response before you reveal the study
+            points and model paragraph.
+          </p>
         </div>
         <button className="button outline" onClick={onSyllabus}>
-          AO1–AO4 与大纲 <ArrowRight size={15} />
+          AO1–AO4 and syllabus <ArrowRight size={15} />
         </button>
       </div>
       <div className="practice-bar">
-        <div className="segmented" aria-label="选择题型">
+        <div className="segmented" aria-label="Choose a question type">
           <button
             aria-pressed={!essay}
             onClick={() => {
               if (essay) draw("scene");
             }}
           >
-            A · 选段分析
+            A · Extract analysis
           </button>
           <button
             aria-pressed={!!essay}
@@ -187,17 +192,17 @@ export function Practice({
               if (!essay) draw("essay");
             }}
           >
-            B · 全书论述
+            B · Whole-text essay
           </button>
         </div>
         <button className="button primary" onClick={() => draw()}>
-          <Shuffle size={17} /> 随机换题
+          <Shuffle size={17} /> Draw another question
         </button>
       </div>
       {!essay && (
         <div className="practice-source">
           <label>
-            选段来源{" "}
+            Extract source{" "}
             <select
               value={source}
               onChange={e => {
@@ -213,44 +218,53 @@ export function Practice({
                   choose({ kind: "scene", id: String(random(scenes).chapter) });
               }}
             >
-              <option value="book">站内练习选段</option>
+              <option value="book">Site practice material</option>
               <option value="mine" disabled={!passages.length}>
-                我导入的原文
+                My imported extracts
               </option>
             </select>
           </label>
           {!passages.length && (
-            <small>在「我的笔记」导入原文后，可随机抽取自己的选段。</small>
+            <small>
+              Add an extract in My Notebook to draw from your own text.
+            </small>
           )}
           <button
             className="text-button"
             onClick={() => choose({ kind: "specimen", id: "2028-1" })}
           >
-            练官方样卷选段 <ArrowRight size={14} />
+            Practise the official specimen <ArrowRight size={14} />
           </button>
         </div>
       )}
       <div className="practice-question">
         <div className="eyebrow">
           {essay ? "SECTION B · ESSAY" : "SECTION A · EXTRACT-BASED"}
-          <span> / {specimen ? "官方样卷 · 引导题" : "原创练习题"}</span>
+          <span>
+            {" "}
+            /{" "}
+            {specimen ? "Specimen-based prompt" : "Original practice question"}
+          </span>
         </div>
         <h2 lang="en">{question}</h2>
         <p>
-          正式卷每题 25 分；这里的一段英文示范不是整篇答案。
-          {!essay && "正式卷给的是原文。"}
+          Each exam question is worth 25 marks. The model below shows one
+          paragraph of an answer.
+          {!essay && " The exam supplies the original extract."}
         </p>
       </div>
       {specimen && (
         <article className="drill-text">
           <div className="eyebrow">
-            <BookOpen size={15} /> CAMBRIDGE 官方样卷 · 第 1 题
+            <BookOpen size={15} /> CAMBRIDGE SPECIMEN · QUESTION 1
           </div>
           <p className="specimen-hint">
-            先读官方 PDF 第 2–3
-            页的完整小说选段及题目，再回本站作答。本站不复制试卷全文。
+            Read the full extract and question on PDF pages 2–3, then return
+            here to write your answer.
           </p>
-          <ExtLink href={specimen2028}>打开官方原文和题目</ExtLink>
+          <ExtLink href={specimen2028}>
+            Open the official extract and question
+          </ExtLink>
         </article>
       )}
       {(scene || privatePassage) && (
@@ -258,19 +272,33 @@ export function Practice({
           <div className="eyebrow">
             <BookOpen size={15} />
             {privatePassage
-              ? "用户导入原文"
-              : scene?.original
-                ? "原作短引 · 非连续"
-                : "原创场景改写 · 非原文"}
+              ? "Your imported extract"
+              : scene?.chapter === 1
+                ? "Achebe quotations · Separate fragments"
+                : "Study paraphrases · Not quotations"}
           </div>
           {scene
-            ? scene.blocks.map((b, i) => (
-                <p className="passage-text" lang="en" key={i}>
-                  {scene.original ? `“${b.passage}”` : b.passage}
-                </p>
+            ? practiceGroups.map((group, groupNumber) => (
+                <details
+                  className="paper-details"
+                  key={`${scene.chapter}:${group}`}
+                  open={groupNumber === 0 ? true : undefined}
+                >
+                  <summary>
+                    {group}
+                    <ChevronDown size={16} />
+                  </summary>
+                  {practiceBlocks
+                    ?.filter(b => b.group === group)
+                    .map(b => (
+                      <p className="passage-text" key={b.evidence}>
+                        {b.original ? `“${b.passage}”` : b.passage}
+                      </p>
+                    ))}
+                </details>
               ))
             : splitPassage(privatePassage!.text).map(c => (
-                <p className="passage-text" lang="en" key={c.start}>
+                <p className="passage-text" key={c.start}>
                   {c.text}
                 </p>
               ))}
@@ -285,7 +313,7 @@ export function Practice({
         <div className="timer">
           <Clock3 size={17} />
           <strong>{format}</strong>
-          <span>单题练习 · 建议 45 分钟</span>
+          <span>One question · 45 minutes</span>
         </div>
         <div className="button-set">
           <button
@@ -295,11 +323,15 @@ export function Practice({
               end !== null ? setEnd(null) : setEnd(Date.now() + left * 1000)
             }
           >
-            {end !== null ? "暂停" : left === seconds ? "开始计时" : "继续"}
+            {end !== null
+              ? "Pause"
+              : left === seconds
+                ? "Start timer"
+                : "Resume"}
           </button>
           <button
             className="icon-button"
-            aria-label="重置倒计时"
+            aria-label="Reset timer"
             onClick={resetTimer}
           >
             <RotateCcw size={17} />
@@ -308,11 +340,12 @@ export function Practice({
       </div>
       {!left && (
         <p className="muted" role="status">
-          练习时间到。你的草稿仍保留，可以对照要点复盘。
+          Time is up. Your draft is still here. Use the study points to review
+          it.
         </p>
       )}
       <label className="draft-label">
-        我的英文作答 <span>{count} 词</span>
+        My response <span>{count} words</span>
         <textarea
           rows={8}
           maxLength={9500}
@@ -324,30 +357,34 @@ export function Practice({
       <div className="button-set review-actions">
         <button className="button primary" onClick={() => setShow(!show)}>
           {show ? <EyeOff size={17} /> : <Eye size={17} />}{" "}
-          {show ? "收起参考分析" : "查看参考分析"}
+          {show ? "Hide study notes" : "Reveal study notes"}
         </button>
         <button
           className="button outline"
           disabled={!draft.trim()}
           onClick={feedback}
         >
-          <Sparkles size={16} /> 请导师点评草稿
+          <Sparkles size={16} /> Get feedback on my draft
         </button>
         {scene && (
           <button
             className="text-button"
             onClick={() => onStudy(scene.chapter)}
           >
-            回到本章精读 <ArrowRight size={15} />
+            Read the chapter notes <ArrowRight size={15} />
           </button>
         )}
       </div>
       {show && (
         <div className="answer-panel">
           <div className="eyebrow">
-            <CheckCircle2 size={16} /> 回看自己的答案
+            <CheckCircle2 size={16} /> Review your response
           </div>
-          <h2>{privatePassage ? "先依据原文自查" : "分析要点与示范"}</h2>
+          <h2>
+            {privatePassage
+              ? "Check your response against the extract"
+              : "Study points and model"}
+          </h2>
           {(scene || specimen) && (
             <ul>
               {(scene?.checkpoints || specimen!.checkpoints).map(c => (
@@ -358,7 +395,8 @@ export function Practice({
           {essay && <p>{essay.plan}</p>}
           {privatePassage && (
             <p>
-              你的选段没有预写示范。可以把草稿交给导师，让它根据这段文字提出另一种读法。
+              There is no pre-written model for your extract. Ask the tutor to
+              test a different reading against the words you supplied.
             </p>
           )}
           {(scene || essay || specimen) && (
@@ -366,10 +404,12 @@ export function Practice({
               {scene?.answer || essay?.model || specimen?.answer}
             </blockquote>
           )}
-          {specimen && <ExtLink href={specimenMark}>对照官方评分细则</ExtLink>}
+          {specimen && (
+            <ExtLink href={specimenMark}>Open the official mark scheme</ExtLink>
+          )}
           <details open className="paper-details">
             <summary>
-              按 AO1–AO4 自查 <span>{checked.length}/4</span>
+              Self-check against AO1–AO4 <span>{checked.length}/4</span>
               <ChevronDown size={16} />
             </summary>
             <div className="ao-checks">

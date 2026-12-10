@@ -1,60 +1,51 @@
-import { opening } from "./opening";
+import type { SourceKind } from "@shared/study";
 
 export const themes = {
   power: {
-    cn: "权力与腐败",
     en: "Power & Corruption",
     color: "#2455c8",
     light: "#d4e2ff",
     faint: "#eef3ff",
     description:
-      "关注礼物、款待与交易怎样模糊公职和私情。问一问：谁可以拒绝？拒绝要付出什么？",
-    chapters: [1, 4, 7, 11, 12, 13],
+      "Notice when hospitality, a gift or a favour crosses into public business. Who can afford to refuse?",
   },
   voice: {
-    cn: "叙述与反讽",
     en: "Voice & Irony",
     color: "#4678d0",
     light: "#dceaff",
     faint: "#f0f6ff",
     description:
-      "区分奥迪利怎么讲、当时的他怎么想、读者现在知道什么。尤其留意他判断别人时无意透露的自身弱点。",
-    chapters: [1, 3, 5, 6, 8, 13],
+      "Separate what Odili thought at the time from what he says in hindsight. Where does his account invite you to judge him differently from how he judges himself?",
   },
   morality: {
-    cn: "道德与共谋",
     en: "Morality & Complicity",
     color: "#236b9e",
     light: "#d4ecfa",
     faint: "#eff8fd",
     description:
-      "把不同人物面对类似诱惑的选择放一起。拒绝金钱、接受帮助、利用权势，分别会怎样改变我们对人物的判断？",
-    chapters: [2, 3, 8, 9, 11, 12],
+      "Compare the choices people make when offered money, help or protection. The cost of holding to a principle can differ from one character to another.",
   },
   gender: {
-    cn: "性别与能动性",
     en: "Gender & Agency",
     color: "#4b56a0",
     light: "#e5e8ff",
     faint: "#f2f3ff",
     description:
-      "留意谁说话、谁替别人说话。把奥迪利对埃尔茜或埃德娜动机的推断，与她们实际能决定的事分开。",
-    chapters: [2, 5, 6, 7, 9, 10, 13],
+      "Ask who speaks, who acts and who gets spoken for. Compare what Elsie or Edna can decide with what Odili assumes each woman wants.",
   },
   postcolonial: {
-    cn: "后殖民身份",
     en: "Postcolonial Identity",
     color: "#316b83",
     light: "#dceef4",
     faint: "#eff7fa",
     description:
-      "观察独立后的官员怎样使用本地认同、英语或海外声望。要从当前选段的语言或行动出发，再联系历史背景。",
-    chapters: [1, 2, 4, 5, 6, 13],
+      "Notice when politicians appeal to local loyalties, foreign recognition or different ways of speaking. Start with the detail in the extract before bringing in history.",
   },
 } as const;
 export type Theme = keyof typeof themes;
 export const themeIds = Object.keys(themes) as Theme[];
 export type Block = {
+  group: string;
   passage: string;
   evidence: string;
   themes: Theme[];
@@ -62,11 +53,11 @@ export type Block = {
   readingB: string;
   verdict: string;
   link: string;
+  original?: true;
 };
 export type Scene = {
   chapter: number;
   title: string;
-  en: string;
   description: string;
   before: string;
   after: string;
@@ -75,8 +66,6 @@ export type Scene = {
   question: string;
   answer: string;
   checkpoints: string[];
-  original?: boolean;
-  location?: string;
 };
 export type Note = {
   id: string;
@@ -93,7 +82,7 @@ export type PrivatePassage = {
 };
 export type Discussion = {
   title: string;
-  kind: string;
+  kind: SourceKind;
   passage: string;
   evidence: string;
   context: string;
@@ -104,8 +93,12 @@ const loaded: Record<string, Scene> = import.meta.glob("./scene-*.json", {
   import: "default",
   eager: true,
 });
-export const scenes: Scene[] = [opening, ...Object.values(loaded)].sort(
+export const scenes = Object.values(loaded).sort(
   (a, b) => a.chapter - b.chapter
+);
+export const annotationCount = scenes.reduce(
+  (count, scene) => count + scene.blocks.length,
+  0
 );
 export const bookURL =
   "https://www.penguinrandomhouse.com/books/407/a-man-of-the-people-by-chinua-achebe/";
@@ -113,9 +106,28 @@ export const encyclopediaURL =
   "https://www.britannica.com/biography/Chinua-Achebe";
 export const criticismURL =
   "https://link.springer.com/chapter/10.1057/9780230375215_5";
+export const openingAttribution =
+  "Chinua Achebe, A Man of the People, Chapter 1, opening paragraph. The excerpts are not consecutive. Page numbers vary by edition.";
+
 export function chapterName(n: number) {
-  return `第 ${String(n).padStart(2, "0")} 章`;
+  return `Chapter ${String(n).padStart(2, "0")}`;
 }
+
+export function chapterDiscussion(scene: Scene, index: number): Discussion {
+  const block = scene.blocks[index] ?? scene.blocks[0];
+  const nearby = block.original
+    ? scene.blocks.filter(b => b.original)
+    : scene.blocks.filter(b => b.group === block.group && !b.original);
+  return {
+    title: `${chapterName(scene.chapter)} · ${scene.title}`,
+    kind: block.original ? "achebe-quotation" : "study-paraphrase",
+    passage: nearby.map(b => b.passage).join("\n"),
+    evidence: block.evidence,
+    notebook: { key: `chapter:${scene.chapter}`, tags: block.themes },
+    context: `Scene: ${block.group}\nBefore: ${scene.before}\nAfter: ${scene.after}\nReading note: ${block.link}`,
+  };
+}
+
 export function useableThemes(list: unknown): Theme[] {
   return Array.isArray(list)
     ? [
@@ -128,6 +140,7 @@ export function useableThemes(list: unknown): Theme[] {
       ]
     : [];
 }
+
 export function splitPassage(text: string): { text: string; start: number }[] {
   const paragraphs = Array.from(
     text.matchAll(/\S[\s\S]*?(?=\r?\n\s*\r?\n|$)/g)
