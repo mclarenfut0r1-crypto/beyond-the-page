@@ -547,6 +547,10 @@ export default function Home() {
               </small>
             </span>
           </div>
+          <p className="site-credit">
+            <span>Created by</span>
+            <strong>Steven Yu</strong>
+          </p>
           <button className="text-button" onClick={() => setSyllabus(true)}>
             <CircleHelp size={16} /> 0408 exam guide
           </button>

@@ -1009,6 +1009,27 @@ p {
   font-size: 11px;
   font-weight: 400;
 }
+.site-credit {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
+  margin: 0;
+  padding: 5px 13px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.site-credit strong {
+  color: var(--ink);
+  font: italic 700 15px/1 var(--serif);
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
 .page-card {
   max-width: 970px;
   margin: 29px auto 32px;
@@ -1891,6 +1912,13 @@ select {
   }
   .site-footer small {
     display: block;
+  }
+  .site-credit {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    padding-block: 2px 0;
+    border: 0;
   }
   .site-footer {
     margin-top: 18px;
