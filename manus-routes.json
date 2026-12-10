@@ -1,0 +1,24 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Close Reading"
+    },
+    {
+      "path": "/themes",
+      "title": "Themes"
+    },
+    {
+      "path": "/practice",
+      "title": "Exam Practice"
+    },
+    {
+      "path": "/workspace",
+      "title": "My Notebook"
+    },
+    {
+      "path": "/classroom",
+      "title": "Classroom"
+    }
+  ]
+}
