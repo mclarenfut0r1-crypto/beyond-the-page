@@ -19,12 +19,14 @@ Manus server, managed MySQL database and model service.
 
 ## Publish
 
-The built files are committed to the `gh-pages` branch and served by GitHub Pages at:
+The `Deploy GitHub Pages` workflow builds the site on every push to `main`, uploads the
+static output as a Pages artifact and deploys it with GitHub's own Pages token. The live
+address is:
 
 <https://mclarenfut0r1-crypto.github.io/beyond-the-page/>
 
-The `main` branch keeps the source and this note. The Manus-hosted edition is not modified
-by this deployment.
+The `gh-pages` branch keeps a prebuilt copy for reference. The Manus-hosted edition is not
+modified by this deployment.
 
 ## What works in the static edition
 
