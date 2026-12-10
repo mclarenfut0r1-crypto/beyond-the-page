@@ -3,41 +3,41 @@ import type { SourceKind } from "@shared/study";
 export const themes = {
   power: {
     en: "Power & Corruption",
-    color: "#2455c8",
-    light: "#d4e2ff",
-    faint: "#eef3ff",
+    color: "#873313",
+    light: "#DCC4BC",
+    faint: "#E2DAD7",
     description:
       "Notice when hospitality, a gift or a favour crosses into public business. Who can afford to refuse?",
   },
   voice: {
     en: "Voice & Irony",
-    color: "#4678d0",
-    light: "#dceaff",
-    faint: "#f0f6ff",
+    color: "#713B2B",
+    light: "#D8CEC7",
+    faint: "#E1DCDA",
     description:
       "Separate what Odili thought at the time from what he says in hindsight. Where does his account invite you to judge him differently from how he judges himself?",
   },
   morality: {
     en: "Morality & Complicity",
-    color: "#236b9e",
-    light: "#d4ecfa",
-    faint: "#eff8fd",
+    color: "#303030",
+    light: "#C9C9C9",
+    faint: "#DFDFDF",
     description:
       "Compare the choices people make when offered money, help or protection. The cost of holding to a principle can differ from one character to another.",
   },
   gender: {
     en: "Gender & Agency",
-    color: "#4b56a0",
-    light: "#e5e8ff",
-    faint: "#f2f3ff",
+    color: "#444444",
+    light: "#D2D2D2",
+    faint: "#E4E4E4",
     description:
       "Ask who speaks, who acts and who gets spoken for. Compare what Elsie or Edna can decide with what Odili assumes each woman wants.",
   },
   postcolonial: {
     en: "Postcolonial Identity",
-    color: "#316b83",
-    light: "#dceef4",
-    faint: "#eff7fa",
+    color: "#55483F",
+    light: "#D2CBC5",
+    faint: "#E0DDDA",
     description:
       "Notice when politicians appeal to local loyalties, foreign recognition or different ways of speaking. Start with the detail in the extract before bringing in history.",
   },

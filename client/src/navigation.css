@@ -1,0 +1,112 @@
+/* The navigation is one recessed track, with a raised key for the current page. */
+.site .site-header {
+  background: var(--paper, #dedede);
+  border-bottom: 1px solid rgb(23 23 23 / 12%);
+  box-shadow: 0 1px 0 rgb(255 255 255 / 46%);
+}
+.site .header-inner {
+  height: 80px;
+  grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
+  gap: clamp(14px, 2vw, 32px);
+}
+.site .brand { gap: 11px; }
+.site .brand img {
+  width: 41px;
+  height: 41px;
+  border-radius: 12px;
+  box-shadow: 3px 3px 6px rgb(23 23 23 / 22%), -3px -3px 6px rgb(255 255 255 / 70%);
+}
+.site .brand strong {
+  color: var(--ink, #171717);
+  font: 700 20px/1.12 'DM Sans', system-ui, sans-serif;
+  letter-spacing: -.055em;
+}
+.site .brand small {
+  margin-top: 5px;
+  color: var(--muted, #4d4d4d);
+  font-size: 8.5px;
+  letter-spacing: .185em;
+}
+.site .top-nav {
+  align-self: center;
+  align-items: stretch;
+  gap: 2px;
+  padding: 5px;
+  border-radius: 100px;
+  background: var(--paper, #dedede);
+  box-shadow: inset 2px 2px 5px rgb(23 23 23 / 14%), inset -2px -2px 4px rgb(255 255 255 / 76%);
+}
+.site .top-nav a {
+  min-height: 34px;
+  padding: 4px clamp(9px, 1.05vw, 17px);
+  gap: 7px;
+  border-radius: 100px;
+  color: var(--muted, #4d4d4d);
+  font-size: 12.5px;
+  font-weight: 600;
+  transition: background 140ms, color 140ms;
+}
+.site .top-nav a.active::after { content: none; }
+.site .top-nav a:hover { background: rgb(255 255 255 / 24%); color: var(--ink, #171717); }
+.site .top-nav a.active {
+  color: var(--ink, #171717);
+  background: var(--paper, #dedede);
+  box-shadow: 2px 2px 4px rgb(23 23 23 / 23%), -2px -2px 4px rgb(255 255 255 / 82%);
+  font-weight: 700;
+}
+.site .top-nav a.active svg { color: var(--ink, #171717); fill: rgb(242 86 35 / 28%); }
+.site .header-tutor.button {
+  background: var(--ink, #171717) !important;
+  color: var(--paper, #dedede) !important;
+  border: 1px solid rgb(23 23 23 / 45%) !important;
+  border-radius: 100px;
+  min-height: 40px;
+  padding-inline: 17px;
+  box-shadow: 3px 3px 6px rgb(23 23 23 / 19%), -3px -3px 6px rgb(255 255 255 / 72%);
+}
+.site .header-tutor.button:hover { background: #303030 !important; }
+.site .header-tutor.button:active { box-shadow: inset 2px 2px 5px rgb(0 0 0 / 60%); }
+.site .header-tutor svg { color: var(--accent, #f25623); }
+@media (min-width: 761px) and (max-width: 920px) {
+  .site .header-inner { gap: 10px; }
+  .site .top-nav a { font-size: 11.5px; gap: 4px; padding-inline: 8px; }
+  .site .brand strong { font-size: 17px; }
+  .site .brand { gap: 8px; }
+  .site .brand img { width: 36px; height: 36px; }
+  .site .header-tutor.button { padding-inline: 11px; }
+}
+@media (max-width: 760px) {
+  .site .header-inner {
+    height: auto;
+    grid-template-columns: 1fr auto;
+    row-gap: 9px;
+    padding: 13px 0;
+  }
+  .site .brand { padding: 0; }
+  .site .brand img { width: 36px; height: 36px; }
+  .site .brand strong { font-size: 18px; }
+  .site .brand small { font-size: 8px; }
+  .site .header-tutor.button { min-height: 36px; padding-inline: 12px; }
+  .site .top-nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    height: auto;
+    margin: 0;
+    padding: 4px;
+  }
+  .site .top-nav a {
+    justify-content: center;
+    padding: 5px 3px;
+    gap: 4px;
+    font-size: clamp(10.5px, 2.65vw, 12px);
+    text-align: center;
+    line-height: 1.15;
+    white-space: normal;
+  }
+  .site .top-nav a svg { width: 13px; flex: none; }
+}
+@media (max-width: 380px) {
+  .site .top-nav a svg { display: none; }
+}

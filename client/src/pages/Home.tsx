@@ -1,7 +1,6 @@
 import { useState, type CSSProperties } from "react";
 import { useLocation, Link } from "wouter";
 import {
-  ArrowDown,
   ArrowRight,
   ArrowUpRight,
   BookMarked,
@@ -14,7 +13,6 @@ import {
   Layers3,
   LibraryBig,
   NotebookPen,
-  Shuffle,
   Sparkles,
 } from "lucide-react";
 import {
@@ -47,9 +45,8 @@ import { Workspace, NoteEditor } from "../study/Workspace";
 import { Practice } from "../study/Practice";
 import { Tutor } from "../study/Tutor";
 import { useLocal, ExtLink, Sheet } from "../study/ui";
+import { StudyHero } from "../components/StudyHero";
 
-const heroArt =
-  "/manus-storage/public/async-images/Mj1bSnYn4DsMqAhUBqgTH4/image-1.webp";
 const nav = [
   { path: "/", name: "Close Reading", Icon: BookOpen },
   { path: "/themes", name: "Themes", Icon: Layers3 },
@@ -216,48 +213,7 @@ export default function Home() {
       <main className="frame" id="main">
         {path === "/" && (
           <>
-            <section className="hero" aria-labelledby="book-title">
-              <div
-                className="hero-art"
-                aria-hidden="true"
-                style={{ backgroundImage: `url(${heroArt})` }}
-              />
-              <div className="hero-inner">
-                <div className="hero-kicker">
-                  <i /> CAMBRIDGE IGCSE <span /> WORLD LITERATURE 0408
-                </div>
-                <h1 id="book-title" lang="en">
-                  A Man of
-                  <br />
-                  the People<span>.</span>
-                </h1>
-                <div className="hero-meta">
-                  <span>CHINUA ACHEBE</span>
-                  <i /> <span>1966</span>
-                  <i /> <span>POLITICAL SATIRE</span>
-                </div>
-                <p>
-                  How else could you read the same moment?
-                  <br className="narrow-break" /> Use precise evidence to
-                  explain how Achebe shapes your response.
-                </p>
-                <div className="button-set">
-                  <button className="button ivory" onClick={scrollToReader}>
-                    Start reading <ArrowDown size={17} />
-                  </button>
-                  <Link
-                    className="button hero-secondary"
-                    href="/practice"
-                    onClick={() => window.scrollTo(0, 0)}
-                  >
-                    <Shuffle size={16} /> Draw a question
-                  </Link>
-                </div>
-              </div>
-              <div className="hero-corner">
-                <span /> THE ANATA ASSEMBLY · 01
-              </div>
-            </section>
+            <StudyHero onStartReading={scrollToReader} />
             <section
               className="edition-bar"
               aria-label="Study guide at a glance"
