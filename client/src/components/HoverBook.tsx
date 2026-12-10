@@ -140,7 +140,15 @@ export function HoverBook({
       style.setProperty("--f-open", String(m.t));
       style.setProperty("--f-cover", `${f.cover}deg`);
       style.setProperty("--f-content", String(f.content));
-      f.leaves.forEach((a, i) => style.setProperty(`--f-leaf-${i}`, `${a}deg`));
+      style.setProperty("--f-cover-order", String(f.coverPose.order));
+      style.setProperty("--f-cover-front", f.coverPose.front);
+      style.setProperty("--f-cover-back", f.coverPose.back);
+      f.leaves.forEach((a, i) => {
+        style.setProperty(`--f-leaf-${i}`, `${a}deg`);
+        style.setProperty(`--f-leaf-order-${i}`, String(f.leafPoses[i].order));
+        style.setProperty(`--f-leaf-front-${i}`, f.leafPoses[i].front);
+        style.setProperty(`--f-leaf-back-${i}`, f.leafPoses[i].back);
+      });
       el.dataset.phase = m.dir < 0 ? "closing" : m.t === 1 ? "open" : "opening";
       portal.current.style.setProperty("--hb-dim", String(ease(m.t / 0.8)));
       if (m.t === 0 && m.dir === -1) {

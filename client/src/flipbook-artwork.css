@@ -79,12 +79,11 @@
   height: 100%;
   transform-origin: 0 50%;
   transform-style: preserve-3d;
-  /* Fade only once the stationary printed index is revealed. Retains real
-     backs during the entire flip; decorative faces cannot intercept input. */
-  opacity: calc(1 - var(--f-content, 0));
+  /* Group opacity/filter would flatten the two faces and defeat culling.
+     Sheets stay opaque; the angle-driven stack physically occludes printing. */
 }
 .folio-art__cover {
-  z-index: 10;
+  z-index: var(--f-cover-order, 100);
   transform: rotateY(var(--f-cover, 0deg));
 }
 .folio-art__cover-front,
@@ -97,6 +96,7 @@
 }
 .folio-art__cover-front {
   display: flex;
+  visibility: var(--f-cover-front, visible);
   flex-direction: column;
   padding: 8.75cqh 5.1cqw 5.7cqh 6.45cqw;
   background: linear-gradient(
@@ -159,6 +159,7 @@
 }
 .folio-art__cover-back {
   transform: rotateY(180deg) translateZ(0.7px);
+  visibility: var(--f-cover-back, hidden);
   background: linear-gradient(90deg, #ed632d, #ce461c);
   padding: 2.3%;
   box-shadow: inset -4px 0 8px #84290f50;
@@ -224,9 +225,11 @@
 }
 .folio-art__face--front {
   transform: translateZ(0.35px);
+  visibility: var(--folio-front-visible, visible);
 }
 .folio-art__face--back {
   transform: rotateY(180deg) translateZ(0.35px);
+  visibility: var(--folio-back-visible, hidden);
   border-radius: 5px 1px 1px 8px;
   background: linear-gradient(
     90deg,
@@ -236,17 +239,24 @@
     #cbbb9f 99%
   );
 }
-.folio-art__leaf--1 .folio-art__face,
-.folio-art__leaf--4 .folio-art__face {
-  filter: brightness(0.985);
-}
 .folio-art__leaf--2 .folio-art__face,
 .folio-art__leaf--5 .folio-art__face {
   border-bottom-right-radius: 14px;
 }
-.folio-art__leaf--3 .folio-art__face,
-.folio-art__leaf--6 .folio-art__face {
-  filter: brightness(1.015);
+.folio-art__leaf--6 {
+  top: 1.7%;
+  height: 96.5%;
+  width: 48.4%;
+}
+.folio-art__leaf--6 .folio-art__face--back {
+  border: 0;
+}
+.folio-art__leaf--6 .folio-art__face--back::after {
+  display: none;
+}
+.folio-art__leaf--6 .folio-art__page--left {
+  inset: 0;
+  width: 100%;
 }
 .folio-art__ghost-print {
   position: absolute;
@@ -279,14 +289,10 @@
   background: #a38d662a;
 }
 
-/* Printed index sits above animated decoration, and remains perfectly flat.
-   Both entire pages scroll independently at phone sizes / shallow heights. */
+/* Do not give the nav a stacking context: its right page is behind every leaf,
+   while its left page belongs to the final turning back. No visual handoff. */
 .folio-art__index {
-  position: absolute;
-  inset: 0;
-  z-index: 20;
-  opacity: var(--f-content, 0);
-  pointer-events: none;
+  display: contents;
 }
 .folio-art__page {
   position: absolute;
@@ -316,6 +322,7 @@
 }
 .folio-art__page--right {
   left: 50%;
+  z-index: 2;
   border-radius: 0 4px 6px 0;
   background: linear-gradient(
     90deg,
@@ -430,6 +437,8 @@
 .folio-art__chapters button:disabled,
 .folio-art__close:disabled {
   cursor: default;
+  /* Readiness changes input only, never the printed ink at the last frame. */
+  opacity: 1;
 }
 .folio-art__close {
   position: absolute;

@@ -219,7 +219,7 @@ export default function Home() {
             className="brand"
             onClick={() => window.scrollTo(0, 0)}
           >
-            <img src="/margin.svg" width={39} height={39} alt="" />
+            <img src="/icons/portrait-180.png" width={39} height={39} alt="" />
             <span>
               <strong>Beyond the Page</strong>
               <small>WORLD LITERATURE</small>

@@ -19,23 +19,38 @@ export function over(point: Point, box: Box, slop = 0) {
     point.y <= box.y + box.h + slop
   );
 }
+/** Front stack peels top-first; the back stack builds bottom-first.
+ * Switch ordering only at the edge-on pose (zero projected page area).
+ * Explicit face visibility also avoids thin-edge backface raster glitches. */
+export function sheetPose(angle: number, index: number) {
+  const back = angle < -90;
+  return {
+    order: back ? 10 + index : 90 - index,
+    front: angle > -90 ? "visible" : "hidden",
+    back: back ? "visible" : "hidden",
+  } as const;
+}
 export function atFrame(start: Box, end: Box, t: number) {
   const e = ease(t / 0.89);
   const w = start.w * (1 - e) + end.w * e;
   const h = start.h * (1 - e) + end.h * e;
   const x = start.x + (end.x - start.x) * e;
   const y = start.y + (end.y - start.y) * e;
+  const cover = -180 * ease((t - 0.03) / 0.38);
+  const leaves = Array.from(
+    { length: 7 },
+    (_, i) => -180 * ease((t - (0.115 + i * 0.077)) / 0.39)
+  );
   return {
     x,
     y,
     w,
     h,
     angle: -8 * (1 - e),
-    cover: -180 * ease((t - 0.03) / 0.38),
+    cover,
+    coverPose: { ...sheetPose(cover, -1), order: cover < -90 ? 3 : 100 },
     content: ease((t - 0.66) / 0.32),
-    leaves: Array.from(
-      { length: 7 },
-      (_, i) => -180 * ease((t - (0.115 + i * 0.077)) / 0.39)
-    ),
+    leaves,
+    leafPoses: leaves.map(sheetPose),
   };
 }

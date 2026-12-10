@@ -21,3 +21,6 @@
 - [x] Orange bubbles rise on saving a note and reveal its content and precise known locator when popped.
 - [x] In-site source PDF reader with a private authorized import, page-linked editing and annotated PDF export.
 - [x] Personal cloud notebooks, private by default, opt-in class/public notes, and clickable peer notebooks without sharing the source PDF.
+
+- [x] Eliminate the brief cover/index flash during page turns, including rapid hover reversals.
+- [x] Show the same portrait as the favicon in the top-left site header.
